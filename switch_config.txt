@@ -1,0 +1,32 @@
+! SW1 — Cisco 2960
+enable
+configure terminal
+hostname SW1
+vlan 10
+ name HOSPITAL_FIRST_RESPONDERS
+vlan 20
+ name RESCUE_RELIEF
+vlan 30
+ name PUBLIC_USERS
+interface range fastEthernet 0/1-2
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+exit
+interface range fastEthernet 0/3-4
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+exit
+interface range fastEthernet 0/5-6
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+exit
+interface gigabitEthernet 0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+exit
+end
+write memory
