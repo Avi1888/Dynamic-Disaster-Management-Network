@@ -1,0 +1,11 @@
+﻿User-reported live Mininet pingall output (received 2026-11-20; execution timestamp not supplied):
+h1 -> X X X X X X X
+h2 -> X X X X X X X
+p1 -> X X X X X X X
+p2 -> X X X X X X X
+r1 -> X X X X X X X
+r2 -> X X X X X X X
+srv1 -> X X X X X X X
+srv2 -> X X X X X X X
+*** Results: 100% dropped (0/56 received)
+This is a user-provided result. No independent probe JSON or command transcript was included.

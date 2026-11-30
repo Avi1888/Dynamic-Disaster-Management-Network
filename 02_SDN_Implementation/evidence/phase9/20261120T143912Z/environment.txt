@@ -1,0 +1,11 @@
+﻿Phase 9 environment check
+Observation date: 2026-11-20 (UTC clock context)
+Ubuntu WSL: running (WSL 2).
+sdn-ryu Python: Python 3.9.25.
+Ryu: ryu-manager 4.34.
+Mininet: 2.3.0.
+Open vSwitch tools: ovs-vsctl 3.7.1; ovs-ofctl 3.7.1; OpenFlow protocol support 0x1:0x6.
+openvswitch-switch service: active.
+Read-only ovs-vsctl show: failed with unix:/var/run/openvswitch/db.sock: database connection failed (Permission denied).
+Before controller launch, no listeners were observed on TCP 6653, 8080, or 6633.
+sudo -n true: sudo: interactive authentication is required.

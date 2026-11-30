@@ -1,0 +1,6 @@
+﻿Phase 9 continuation controller start
+Started through scripts/start_controller.sh in the sdn-ryu environment at 2026-11-20 14:47:43 UTC.
+Ryu output: loading app controller/emergency_controller.py; loading Ryu topology and OFP handler; EmergencySDNController instantiated; Routing algorithm selected: DIJKSTRA; OVS QoS actions enabled; WSGI at http://127.0.0.1:8080.
+GET http://127.0.0.1:8080/emergency/status at 2026-11-20 14:48:35 GMT -> HTTP 200, {"emergency_mode":"OFF"}.
+Listeners confirmed at 127.0.0.1:6653 (OpenFlow) and 127.0.0.1:8080 (REST).
+No switches are connected yet. Live Mininet checks remain pending.

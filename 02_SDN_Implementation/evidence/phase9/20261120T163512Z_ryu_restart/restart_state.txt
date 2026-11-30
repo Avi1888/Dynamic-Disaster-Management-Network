@@ -1,0 +1,7 @@
+timestamp_utc=20261120T163512Z
+old_ryu_pid=2150
+mininet_pid=5187
+old_command=/home/mahati/miniconda3/envs/sdn-ryu/bin/python /home/mahati/miniconda3/envs/sdn-ryu/bin/ryu-manager --observe-links --ofp-listen-host 127.0.0.1 --ofp-tcp-listen-port 6653 --wsapi-host 127.0.0.1 --wsapi-port 8080 controller/emergency_controller.py
+mininet_command=python3 topology/disaster_topology.py
+new_ryu_pid=6620
+log_file=evidence/phase9/20261120T163512Z_ryu_restart/ryu.log

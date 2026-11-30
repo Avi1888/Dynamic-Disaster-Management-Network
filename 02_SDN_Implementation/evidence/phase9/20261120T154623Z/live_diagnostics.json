@@ -1,0 +1,714 @@
+{
+  "controller_status": {
+    "body": "{\"emergency_mode\":\"OFF\"}\n",
+    "status": 200
+  },
+  "flow_tables_after_ping": {
+    "s1": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s1"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3427.188s, table=0, n_packets=2726, n_bytes=163560, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=229.474s, table=0, n_packets=4, n_bytes=224, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:5\n cookie=0xd15a5701, duration=228.482s, table=0, n_packets=18, n_bytes=812, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0x0, duration=3427.195s, table=0, n_packets=2889, n_bytes=121338, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3427.195s, table=0, n_packets=1838423, n_bytes=163181634, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s2": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s2"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2592.048s, table=0, n_packets=4085, n_bytes=245100, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=228.490s, table=0, n_packets=12, n_bytes=560, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0x0, duration=2591.955s, table=0, n_packets=51065, n_bytes=2144730, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2591.955s, table=0, n_packets=2388843, n_bytes=212039374, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s3": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s3"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3427.200s, table=0, n_packets=4093, n_bytes=245580, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=229.488s, table=0, n_packets=4, n_bytes=224, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0x0, duration=3427.204s, table=0, n_packets=3453, n_bytes=145026, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3427.204s, table=0, n_packets=2411723, n_bytes=214084968, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s4": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s4"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2592.063s, table=0, n_packets=5453, n_bytes=327180, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=268.601s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0x0, duration=2591.968s, table=0, n_packets=35639, n_bytes=1496838, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2591.968s, table=0, n_packets=3080677, n_bytes=273468606, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s5": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s5"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3427.215s, table=0, n_packets=4102, n_bytes=246120, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=3427.215s, table=0, n_packets=3593, n_bytes=150906, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3427.215s, table=0, n_packets=2589997, n_bytes=229920022, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s6": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s6"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2592.078s, table=0, n_packets=4089, n_bytes=245340, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=229.512s, table=0, n_packets=4, n_bytes=224, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0x0, duration=2591.992s, table=0, n_packets=3516, n_bytes=147672, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2591.992s, table=0, n_packets=2546782, n_bytes=226076192, priority=0 actions=CONTROLLER:65535\n"
+    }
+  },
+  "flow_tables_before_ping": {
+    "s1": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s1"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3356.834s, table=0, n_packets=2619, n_bytes=157140, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=159.120s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:5\n cookie=0xd15a5701, duration=158.128s, table=0, n_packets=14, n_bytes=588, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0x0, duration=3356.841s, table=0, n_packets=2806, n_bytes=117852, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3356.841s, table=0, n_packets=1838402, n_bytes=163179576, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s2": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s2"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2521.691s, table=0, n_packets=3926, n_bytes=235560, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=158.133s, table=0, n_packets=8, n_bytes=336, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0x0, duration=2521.598s, table=0, n_packets=51047, n_bytes=2143974, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2521.598s, table=0, n_packets=2388837, n_bytes=212038786, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s3": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s3"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3356.839s, table=0, n_packets=3934, n_bytes=236040, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=159.127s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0x0, duration=3356.843s, table=0, n_packets=3432, n_bytes=144144, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3356.843s, table=0, n_packets=2411716, n_bytes=214084282, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s4": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s4"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2521.698s, table=0, n_packets=5241, n_bytes=314460, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=198.236s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0x0, duration=2521.603s, table=0, n_packets=35618, n_bytes=1495956, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2521.603s, table=0, n_packets=3080670, n_bytes=273467920, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s5": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s5"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=3356.846s, table=0, n_packets=3942, n_bytes=236520, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=3356.846s, table=0, n_packets=3572, n_bytes=150024, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=3356.846s, table=0, n_packets=2589990, n_bytes=229919336, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s6": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s6"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=2521.704s, table=0, n_packets=3930, n_bytes=235800, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=159.138s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0x0, duration=2521.618s, table=0, n_packets=3489, n_bytes=146538, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=2521.618s, table=0, n_packets=2546776, n_bytes=226075604, priority=0 actions=CONTROLLER:65535\n"
+    }
+  },
+  "hosts": [
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mINCOMPLETE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mh1-eth0 \u001b[0mFAILED \r\n",
+      "interface": "h1-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.1",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: h1-eth0    inet \u001b[1;35m10.0.0.1\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global h1-eth0\\       valid_lft forever preferred_lft forever\r\n2: h1-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:1\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mh1-eth0@if7: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:01\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:01",
+      "name": "h1"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:06 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mh2-eth0 \u001b[0mFAILED \r\n",
+      "interface": "h2-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.4",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: h2-eth0    inet \u001b[1;35m10.0.0.4\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global h2-eth0\\       valid_lft forever preferred_lft forever\r\n2: h2-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:2\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mh2-eth0@if8: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:02\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:02",
+      "name": "h2"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:06 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mp1-eth0 \u001b[0mFAILED \r\n",
+      "interface": "p1-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.3",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: p1-eth0    inet \u001b[1;35m10.0.0.3\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global p1-eth0\\       valid_lft forever preferred_lft forever\r\n2: p1-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:3\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mp1-eth0@if9: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:03\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:03",
+      "name": "p1"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:06 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mp2-eth0 \u001b[0mFAILED \r\n",
+      "interface": "p2-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.6",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: p2-eth0    inet \u001b[1;35m10.0.0.6\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global p2-eth0\\       valid_lft forever preferred_lft forever\r\n2: p2-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:4\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mp2-eth0@if10: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:04\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:04",
+      "name": "p2"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:06 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mr1-eth0 \u001b[0mFAILED \r\n",
+      "interface": "r1-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.2",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: r1-eth0    inet \u001b[1;35m10.0.0.2\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global r1-eth0\\       valid_lft forever preferred_lft forever\r\n2: r1-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:5\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mr1-eth0@if11: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:05\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:05",
+      "name": "r1"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36mr2-eth0 \u001b[0mFAILED \r\n",
+      "interface": "r2-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.5",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: r2-eth0    inet \u001b[1;35m10.0.0.5\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global r2-eth0\\       valid_lft forever preferred_lft forever\r\n2: r2-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:6\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36mr2-eth0@if12: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:06\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:06",
+      "name": "r2"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:06 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:08 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.8 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36msrv1-eth0 \u001b[0mFAILED \r\n",
+      "interface": "srv1-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.7",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: srv1-eth0    inet \u001b[1;35m10.0.0.7\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global srv1-eth0\\       valid_lft forever preferred_lft forever\r\n2: srv1-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:7\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36msrv1-eth0@if31: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:07\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:07",
+      "name": "srv1"
+    },
+    {
+      "arp_neigh": "\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:01 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:05 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:03 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:02 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:04 \u001b[0mSTALE \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mlladdr \u001b[1;33m00:00:00:00:00:07 \u001b[0mSTALE \r\n",
+      "arp_neigh_after_ping": "\u001b[1;35m10.0.0.1 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.2 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.3 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.4 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.5 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.6 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n\u001b[1;35m10.0.0.7 \u001b[0mdev \u001b[1;36msrv2-eth0 \u001b[0mFAILED \r\n",
+      "interface": "srv2-eth0",
+      "interface_port": null,
+      "ip": "10.0.0.8",
+      "ip_addr": "1: lo    inet \u001b[1;35m127.0.0.1\u001b[0m/8 scope host lo\\       valid_lft forever preferred_lft forever\r\n1: lo    inet6 \u001b[1;94m::1\u001b[0m/128 scope host proto kernel_lo \\       valid_lft forever preferred_lft forever\r\n2: srv2-eth0    inet \u001b[1;35m10.0.0.8\u001b[0m/24 brd \u001b[1;35m10.0.0.255 \u001b[0mscope global srv2-eth0\\       valid_lft forever preferred_lft forever\r\n2: srv2-eth0    inet6 \u001b[1;94mfe80::200:ff:fe00:8\u001b[0m/64 scope link proto kernel_ll \\       valid_lft forever preferred_lft forever\r\n",
+      "ip_link": "1: \u001b[1;36mlo: \u001b[0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback \u001b[1;33m00:00:00:00:00:00\u001b[0m brd \u001b[1;33m00:00:00:00:00:00\u001b[0m\r\n2: \u001b[1;36msrv2-eth0@if32: \u001b[0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state \u001b[1;32mUP \u001b[0mmode DEFAULT group default qlen 1000\\    link/ether \u001b[1;33m00:00:00:00:00:08\u001b[0m brd \u001b[1;33mff:ff:ff:ff:ff:ff\u001b[0m link-netnsid 0\r\n",
+      "mac": "00:00:00:00:00:08",
+      "name": "srv2"
+    }
+  ],
+  "links": [
+    {
+      "intf1": "h1-eth0",
+      "intf2": "s1-eth1",
+      "node1": "h1",
+      "node2": "s1",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "h2-eth0",
+      "intf2": "s2-eth1",
+      "node1": "h2",
+      "node2": "s2",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "p1-eth0",
+      "intf2": "s1-eth3",
+      "node1": "p1",
+      "node2": "s1",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "p2-eth0",
+      "intf2": "s4-eth1",
+      "node1": "p2",
+      "node2": "s4",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "r1-eth0",
+      "intf2": "s1-eth2",
+      "node1": "r1",
+      "node2": "s1",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "r2-eth0",
+      "intf2": "s3-eth1",
+      "node1": "r2",
+      "node2": "s3",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s1-eth4",
+      "intf2": "s2-eth2",
+      "node1": "s1",
+      "node2": "s2",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s1-eth5",
+      "intf2": "s3-eth2",
+      "node1": "s1",
+      "node2": "s3",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s2-eth3",
+      "intf2": "s4-eth2",
+      "node1": "s2",
+      "node2": "s4",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s2-eth4",
+      "intf2": "s5-eth2",
+      "node1": "s2",
+      "node2": "s5",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s3-eth3",
+      "intf2": "s4-eth3",
+      "node1": "s3",
+      "node2": "s4",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s3-eth4",
+      "intf2": "s6-eth2",
+      "node1": "s3",
+      "node2": "s6",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s4-eth4",
+      "intf2": "s5-eth3",
+      "node1": "s4",
+      "node2": "s5",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s4-eth5",
+      "intf2": "s6-eth3",
+      "node1": "s4",
+      "node2": "s6",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "s5-eth4",
+      "intf2": "s6-eth4",
+      "node1": "s5",
+      "node2": "s6",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "srv1-eth0",
+      "intf2": "s5-eth1",
+      "node1": "srv1",
+      "node2": "s5",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    },
+    {
+      "intf1": "srv2-eth0",
+      "intf2": "s6-eth1",
+      "node1": "srv2",
+      "node2": "s6",
+      "port1": null,
+      "port1_up": true,
+      "port2": null,
+      "port2_up": true
+    }
+  ],
+  "ovs_commands": {
+    "bridges_and_stp": {
+      "command": [
+        "ovs-vsctl",
+        "--columns=name,stp_enable,stp_status",
+        "list",
+        "Bridge"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 1,
+      "stderr": "ovs-vsctl: Bridge does not contain a column whose name matches \"stp_status\"\n",
+      "stdout": ""
+    },
+    "ovs_show": {
+      "command": [
+        "ovs-vsctl",
+        "show"
+      ],
+      "duration_seconds": 0.008,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "eb185974-e96c-4073-a319-3034247767c7\n    Bridge s3\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s3-eth2\n            Interface s3-eth2\n        Port s3-eth4\n            Interface s3-eth4\n        Port s3\n            Interface s3\n                type: internal\n        Port s3-eth1\n            Interface s3-eth1\n        Port s3-eth3\n            Interface s3-eth3\n    Bridge s1\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s1-eth4\n            Interface s1-eth4\n        Port s1-eth1\n            Interface s1-eth1\n        Port s1-eth3\n            Interface s1-eth3\n        Port s1-eth2\n            Interface s1-eth2\n        Port s1\n            Interface s1\n                type: internal\n        Port s1-eth5\n            Interface s1-eth5\n    Bridge s5\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s5-eth4\n            Interface s5-eth4\n        Port s5-eth1\n            Interface s5-eth1\n        Port s5\n            Interface s5\n                type: internal\n        Port s5-eth2\n            Interface s5-eth2\n        Port s5-eth3\n            Interface s5-eth3\n    Bridge s6\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s6\n            Interface s6\n                type: internal\n        Port s6-eth2\n            Interface s6-eth2\n        Port s6-eth3\n            Interface s6-eth3\n        Port s6-eth1\n            Interface s6-eth1\n        Port s6-eth4\n            Interface s6-eth4\n    Bridge s2\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s2-eth4\n            Interface s2-eth4\n        Port s2-eth2\n            Interface s2-eth2\n        Port s2-eth3\n            Interface s2-eth3\n        Port s2\n            Interface s2\n                type: internal\n        Port s2-eth1\n            Interface s2-eth1\n    Bridge s4\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s4-eth3\n            Interface s4-eth3\n        Port s4-eth1\n            Interface s4-eth1\n        Port s4-eth5\n            Interface s4-eth5\n        Port s4-eth2\n            Interface s4-eth2\n        Port s4-eth4\n            Interface s4-eth4\n        Port s4\n            Interface s4\n                type: internal\n    ovs_version: \"3.7.1\"\n"
+    },
+    "ports": {
+      "command": [
+        "ovs-vsctl",
+        "--columns=name,ofport,link_state,admin_state,mac_in_use",
+        "list",
+        "Interface"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "name                : s2-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"ba:dc:cf:5c:6c:61\"\n\nname                : s1-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"66:e7:5f:8b:ac:9a\"\n\nname                : s2\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"a2:07:2f:dd:18:49\"\n\nname                : s4-eth5\nofport              : 5\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"c6:c7:c8:14:16:41\"\n\nname                : s2-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"ce:93:e6:3c:a7:f5\"\n\nname                : s1-eth5\nofport              : 5\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"92:f8:32:15:45:29\"\n\nname                : s3\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"66:93:9c:22:d6:48\"\n\nname                : s6-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"4a:5c:34:7f:80:6d\"\n\nname                : s1\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"6e:38:ae:25:67:46\"\n\nname                : s6-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"5e:57:d1:35:0d:df\"\n\nname                : s4-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"a6:93:e5:96:f3:ea\"\n\nname                : s4-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"ee:0f:b5:f0:0f:9f\"\n\nname                : s5\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"d2:cc:99:99:04:41\"\n\nname                : s1-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"46:14:e4:af:dd:9d\"\n\nname                : s6-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"22:81:ec:db:89:8c\"\n\nname                : s4-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"6e:52:4a:01:03:4c\"\n\nname                : s2-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"ba:9e:54:48:07:d5\"\n\nname                : s6-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"66:d4:d1:6b:da:ca\"\n\nname                : s2-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"26:4d:a6:e9:b1:f8\"\n\nname                : s5-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"3e:eb:89:c0:7a:ea\"\n\nname                : s5-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"7e:35:9d:e1:cd:17\"\n\nname                : s4\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"fe:7e:bc:e3:69:40\"\n\nname                : s4-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"aa:bf:dd:70:7f:14\"\n\nname                : s6\nofport              : 65534\nlink_state          : down\nadmin_state         : down\nmac_in_use          : \"62:a5:9a:d3:55:41\"\n\nname                : s3-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"fa:4e:ee:3c:15:fb\"\n\nname                : s1-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"16:ba:15:4a:16:a4\"\n\nname                : s1-eth3\nofport              : 3\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"4a:0a:07:67:bb:ac\"\n\nname                : s5-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"e2:d0:94:37:fa:d8\"\n\nname                : s5-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"36:38:fd:a4:a4:a4\"\n\nname                : s3-eth4\nofport              : 4\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"da:36:4c:a5:87:a0\"\n\nname                : s3-eth2\nofport              : 2\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"b2:77:2c:a5:c2:37\"\n\nname                : s3-eth1\nofport              : 1\nlink_state          : up\nadmin_state         : up\nmac_in_use          : \"2e:48:59:a5:16:8a\"\n"
+    },
+    "qos": {
+      "command": [
+        "ovs-vsctl",
+        "list",
+        "QoS"
+      ],
+      "duration_seconds": 0.008,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "_uuid               : 984bf190-3a3d-448f-8a38-cccb4a1f4e97\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=1eeb199e-7c1b-427f-ad3e-6b2e42b47ff7, 2=fe3e9abd-f8ba-4822-9b1c-e97d889303dd, 3=77837e82-1885-4fc7-bb05-3117b83ff945}\ntype                : linux-htb\n\n_uuid               : 7863a180-9c57-4e7a-af9a-45e5b146e114\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=14773bb1-b194-4960-af32-72f0f41e91df, 2=4239777f-51c5-4cde-860a-8ad50c65ae81, 3=feb2bbfe-38cf-4ea0-bff7-a6d2313b7527}\ntype                : linux-htb\n\n_uuid               : e34de891-5047-4b06-8375-93674aee4165\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth5}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=ec570856-751a-4a3d-b3f5-033285aa0731, 2=559014c2-2e98-435f-ae37-5ba385c895f3, 3=b5a1d63d-a391-462b-b5ac-7c5e6b328034}\ntype                : linux-htb\n\n_uuid               : d3eba9c1-8a7b-4e36-a946-ac35bb0c7c13\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=e4b81f0b-dbcc-4dcc-9710-a3aa63c9d1e8, 2=8e10b27e-dbec-4324-84bf-df23a9f94491, 3=1a7b2acf-f7eb-4a4b-a0c4-87ef344bff40}\ntype                : linux-htb\n\n_uuid               : 84792cb1-84e9-4661-a42b-e5cc12b7fffd\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth5}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=327b39ae-604c-47db-b94d-09bef94b9b90, 2=219cf88f-de12-4550-ba71-ceb06180d4df, 3=9479164a-707a-4418-8f16-896d67747e4c}\ntype                : linux-htb\n\n_uuid               : 403cadf2-ba7c-4a8e-aff1-3066534535bd\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=b32826af-9ed4-4e03-80f5-c0f9a7572c4e, 2=4c6457dd-99ee-4be1-860a-649495b3d571, 3=3b58ef04-c7e4-4bc6-90b3-660ed91ed7d7}\ntype                : linux-htb\n\n_uuid               : 21acaca2-5cdb-43c8-b9b1-4707c3b31726\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=59d59542-4730-4614-aa5e-cc188201d880, 2=722fe745-9191-4ba4-aba9-837bff5e5484, 3=077b0f56-3713-4b1c-8a1e-1ceba5055fe9}\ntype                : linux-htb\n\n_uuid               : 3e85d7e2-f81e-4bdc-9ce8-41d26c56e216\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=fad3e935-2173-4e08-a4b0-ce99f23fce9e, 2=e07d22cc-095b-4826-82d3-86cec7a0ebf7, 3=f7311fc7-6433-442f-b2e1-e93372c91057}\ntype                : linux-htb\n\n_uuid               : e0fa47c2-0bb8-4598-9395-c00652e790da\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=d9a482c6-7f45-4be1-9103-3036479ca6b9, 2=b1529bac-5761-48a6-9ba1-01270894ebeb, 3=ef7ba1d1-5c15-4c43-9cf3-c0c96a718795}\ntype                : linux-htb\n\n_uuid               : cfe94074-aeb9-446f-b392-06c0592415b3\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=bb2cf754-c176-41dd-82c8-25d245bdd36f, 2=fc35f87d-02ef-48ae-8bc1-f79268da86a1, 3=b4b40950-835e-4f9d-bb00-c141d5c70bb3}\ntype                : linux-htb\n\n_uuid               : 7819cba5-55b7-48d4-86f4-1c29fac137e8\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=c3483544-b5c3-4ef2-a697-b95763821bdb, 2=659b5b47-7d02-4c0e-888d-ea2e6fe75fc0, 3=9350f689-293e-4b7e-b584-a60fcf4554db}\ntype                : linux-htb\n\n_uuid               : a7a76606-25d6-43b7-9095-3b1860c1f105\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=d4199b35-83c3-407d-b9bc-de32d6f37352, 2=db9119c2-8099-4f11-b15c-f49cbe98481b, 3=714ec161-ff75-429a-b0b2-fed8e9abb666}\ntype                : linux-htb\n\n_uuid               : 9079ec46-936d-4451-afb6-7e31e87eaad8\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=35db14be-33e0-4986-b9b7-e3ca965bb5f2, 2=5b16bb54-ea25-46e0-b522-e38d0fe9b272, 3=d9c5d70e-98f8-4d1c-acb6-56ff4859b607}\ntype                : linux-htb\n\n_uuid               : 0c69ee77-e6d9-4f2d-96cc-d47ff3d41dcf\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=5addf366-c524-4fee-92de-92191dcd3574, 2=f6f3002c-76e2-4d36-b8b3-52364cdbb786, 3=17594994-854e-4589-a412-66a8e49ce7bb}\ntype                : linux-htb\n\n_uuid               : 5decd8a7-5a37-4ebe-9a85-9ca750245225\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=a1dce25d-5c5a-49ee-a8e0-463d66c6eb8b, 2=5f5d43c4-090b-4de0-bffb-05739cc6b107, 3=cf188b07-334d-4cbf-99dd-131927b4738e}\ntype                : linux-htb\n\n_uuid               : 42c9e638-634b-4ad5-b54f-8387acea672b\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=9973438a-46b1-43e9-be49-f164d913efe8, 2=f4116b86-ce16-4a80-87db-74e0e1ac3edd, 3=1a85e1f4-7626-45e1-92ae-b4a88ee54945}\ntype                : linux-htb\n\n_uuid               : 44533718-70fd-4514-a7f4-e2c859d9feab\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=246c99e3-5fb1-4aab-9335-2a7abd7a8322, 2=a9756d4f-67b9-4db3-abe0-4fcd240d701e, 3=a72790c7-a903-453c-8e0e-eae995b966bd}\ntype                : linux-htb\n\n_uuid               : e9de6489-bf72-4a30-836e-a63d119f9b36\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=7128e5c4-8d3f-4dae-a701-e1f0752539b3, 2=7e266258-44a5-4c6c-a901-fb0d347472fc, 3=9242c7cd-fb77-4e2e-b614-8bfceaed31f6}\ntype                : linux-htb\n\n_uuid               : 06348969-a87c-4adc-8da2-9200a2003ec7\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=f570d034-e95e-496d-9df3-f1cfddc43de9, 2=ca4d8fe2-8391-4f0c-927a-1b6a70ad6722, 3=00c8796c-be7c-44e2-8176-cbdcd956ed58}\ntype                : linux-htb\n\n_uuid               : b3f6fcf9-de9b-437d-a8c6-c2e4b2745be7\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=87fa8af4-7d11-4dc3-9a32-ba75f4865505, 2=97e09ae3-3079-4769-ad99-83158ae4be02, 3=6f2d2c76-5ae7-46f1-83de-c5f1238b8d22}\ntype                : linux-htb\n\n_uuid               : 3b9d0359-51b3-434d-961b-bee12e2026e2\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth3}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=08cbb0b2-c18e-4c8d-8965-9c51cadb698c, 2=d22e386d-27f2-44e3-90a5-ff072f63508e, 3=bd2ab91b-0aa0-4506-8206-0ef3e2a5ffed}\ntype                : linux-htb\n\n_uuid               : 8b21e0cc-2257-4781-a3ed-ad6ccb2acdba\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=625c6b26-2b33-4182-af9b-a755ce1ca557, 2=a4de865c-b6b3-4b40-9a59-cab476b64966, 3=e0c05547-3a77-4654-98db-ff87461b234c}\ntype                : linux-htb\n\n_uuid               : 90e715fd-6bae-490a-bb94-331ceef961a2\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth4}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=f243f0d3-9f1e-47ff-8430-0f5ceb5649c4, 2=c4481070-5bf6-438d-9c9d-fa93918fada1, 3=65d06b9d-bbc8-4a0b-86dc-55e36e6ba099}\ntype                : linux-htb\n\n_uuid               : af37b62d-e2b6-48eb-be3a-5095373700b3\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=d76bdf03-3ef7-49d0-9728-7c8c4d4ea4ec, 2=fba94b98-71b0-4e2d-bcf3-5903db9d0ef5, 3=d3fe9311-0246-4279-95c5-540b77384f7c}\ntype                : linux-htb\n\n_uuid               : 0dc43f3d-0a57-43fe-8dce-eccc8cb12055\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth2}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=6cd164ba-9519-4520-a628-30599bafc8c0, 2=7519084b-5a9d-4ce6-b9ff-02ca755fcc3e, 3=87b2cf1b-07d4-49b6-890f-ef2e585d68ac}\ntype                : linux-htb\n\n_uuid               : 13f5986e-6e8c-4d7a-ad30-464ebda2c5af\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth1}\nother_config        : {max-rate=\"100000000\"}\nqueues              : {1=eafc245b-3498-4a3d-a33b-45b4f3437d09, 2=eb7a556b-7f79-4f91-87bc-cb3dd4acc669, 3=992b7397-5136-40c1-9138-3c6d21d1b58a}\ntype                : linux-htb\n"
+    },
+    "queues": {
+      "command": [
+        "ovs-vsctl",
+        "list",
+        "Queue"
+      ],
+      "duration_seconds": 0.008,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "_uuid               : db9119c2-8099-4f11-b15c-f49cbe98481b\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 559014c2-2e98-435f-ae37-5ba385c895f3\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 59d59542-4730-4614-aa5e-cc188201d880\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 77837e82-1885-4fc7-bb05-3117b83ff945\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : d76bdf03-3ef7-49d0-9728-7c8c4d4ea4ec\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 3b58ef04-c7e4-4bc6-90b3-660ed91ed7d7\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 5f5d43c4-090b-4de0-bffb-05739cc6b107\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : c3483544-b5c3-4ef2-a697-b95763821bdb\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 7128e5c4-8d3f-4dae-a701-e1f0752539b3\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 722fe745-9191-4ba4-aba9-837bff5e5484\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : f4116b86-ce16-4a80-87db-74e0e1ac3edd\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : d9a482c6-7f45-4be1-9103-3036479ca6b9\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : cf188b07-334d-4cbf-99dd-131927b4738e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : a72790c7-a903-453c-8e0e-eae995b966bd\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 659b5b47-7d02-4c0e-888d-ea2e6fe75fc0\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : f7311fc7-6433-442f-b2e1-e93372c91057\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : e0c05547-3a77-4654-98db-ff87461b234c\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 9350f689-293e-4b7e-b584-a60fcf4554db\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 9479164a-707a-4418-8f16-896d67747e4c\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 9973438a-46b1-43e9-be49-f164d913efe8\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 7519084b-5a9d-4ce6-b9ff-02ca755fcc3e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : e4b81f0b-dbcc-4dcc-9710-a3aa63c9d1e8\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : e07d22cc-095b-4826-82d3-86cec7a0ebf7\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 9242c7cd-fb77-4e2e-b614-8bfceaed31f6\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : d9c5d70e-98f8-4d1c-acb6-56ff4859b607\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 1a7b2acf-f7eb-4a4b-a0c4-87ef344bff40\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 219cf88f-de12-4550-ba71-ceb06180d4df\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : a9756d4f-67b9-4db3-abe0-4fcd240d701e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : b4b40950-835e-4f9d-bb00-c141d5c70bb3\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : ef7ba1d1-5c15-4c43-9cf3-c0c96a718795\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : d3fe9311-0246-4279-95c5-540b77384f7c\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : f243f0d3-9f1e-47ff-8430-0f5ceb5649c4\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 17594994-854e-4589-a412-66a8e49ce7bb\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 5b16bb54-ea25-46e0-b522-e38d0fe9b272\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : bb2cf754-c176-41dd-82c8-25d245bdd36f\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 077b0f56-3713-4b1c-8a1e-1ceba5055fe9\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : ec570856-751a-4a3d-b3f5-033285aa0731\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 992b7397-5136-40c1-9138-3c6d21d1b58a\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 7e266258-44a5-4c6c-a901-fb0d347472fc\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : fba94b98-71b0-4e2d-bcf3-5903db9d0ef5\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : bd2ab91b-0aa0-4506-8206-0ef3e2a5ffed\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 87b2cf1b-07d4-49b6-890f-ef2e585d68ac\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : eafc245b-3498-4a3d-a33b-45b4f3437d09\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : a4de865c-b6b3-4b40-9a59-cab476b64966\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 4c6457dd-99ee-4be1-860a-649495b3d571\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 65d06b9d-bbc8-4a0b-86dc-55e36e6ba099\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : a1dce25d-5c5a-49ee-a8e0-463d66c6eb8b\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 1eeb199e-7c1b-427f-ad3e-6b2e42b47ff7\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 714ec161-ff75-429a-b0b2-fed8e9abb666\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : ca4d8fe2-8391-4f0c-927a-1b6a70ad6722\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 246c99e3-5fb1-4aab-9335-2a7abd7a8322\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 97e09ae3-3079-4769-ad99-83158ae4be02\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 625c6b26-2b33-4182-af9b-a755ce1ca557\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 5addf366-c524-4fee-92de-92191dcd3574\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : eb7a556b-7f79-4f91-87bc-cb3dd4acc669\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s5-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : b1529bac-5761-48a6-9ba1-01270894ebeb\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 00c8796c-be7c-44e2-8176-cbdcd956ed58\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : f6f3002c-76e2-4d36-b8b3-52364cdbb786\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : d22e386d-27f2-44e3-90a5-ff072f63508e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 327b39ae-604c-47db-b94d-09bef94b9b90\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : b32826af-9ed4-4e03-80f5-c0f9a7572c4e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : c4481070-5bf6-438d-9c9d-fa93918fada1\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : 14773bb1-b194-4960-af32-72f0f41e91df\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 08cbb0b2-c18e-4c8d-8965-9c51cadb698c\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 87fa8af4-7d11-4dc3-9a32-ba75f4865505\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : f570d034-e95e-496d-9df3-f1cfddc43de9\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 1a85e1f4-7626-45e1-92ae-b4a88ee54945\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s3-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : d4199b35-83c3-407d-b9bc-de32d6f37352\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : fad3e935-2173-4e08-a4b0-ce99f23fce9e\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth4}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 6f2d2c76-5ae7-46f1-83de-c5f1238b8d22\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s6-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 6cd164ba-9519-4520-a628-30599bafc8c0\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : fe3e9abd-f8ba-4822-9b1c-e97d889303dd\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : fc35f87d-02ef-48ae-8bc1-f79268da86a1\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth3}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : b5a1d63d-a391-462b-b5ac-7c5e6b328034\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth5}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 8e10b27e-dbec-4324-84bf-df23a9f94491\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s1-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n\n_uuid               : feb2bbfe-38cf-4ea0-bff7-a6d2313b7527\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"10000000\"}\n\n_uuid               : 35db14be-33e0-4986-b9b7-e3ca965bb5f2\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s2-eth1}\nother_config        : {max-rate=\"100000000\", min-rate=\"20000000\"}\n\n_uuid               : 4239777f-51c5-4cde-860a-8ad50c65ae81\ndscp                : []\nexternal_ids        : {managed-by=ddmn-phase7, port=s4-eth2}\nother_config        : {max-rate=\"100000000\", min-rate=\"30000000\"}\n"
+    }
+  },
+  "pingall": {
+    "duration_seconds": 56.21,
+    "packet_delivery_percent": 0.0,
+    "packet_loss_percent": 100.0,
+    "stdout": ""
+  },
+  "processes": [
+    {
+      "command": "/home/mahati/miniconda3/envs/sdn-ryu/bin/python /home/mahati/miniconda3/envs/sdn-ryu/bin/ryu-manager --observe-links --ofp-listen-host 127.0.0.1 --ofp-tcp-listen-port 6653 --wsapi-host 127.0.0.1 --wsapi-port 8080 controller/emergency_controller.py",
+      "pid": 2150
+    },
+    {
+      "command": "sudo env python3 topology/disaster_topology.py",
+      "pid": 2216
+    },
+    {
+      "command": "sudo env python3 topology/disaster_topology.py",
+      "pid": 2219
+    },
+    {
+      "command": "python3 topology/disaster_topology.py",
+      "pid": 2220
+    }
+  ],
+  "queue_stats": {
+    "s1": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s1"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 20 queues\n  port 4 queue 0: bytes=54640852, pkts=616727, errors=0, duration=999642913.3563967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 4 queue 2: bytes=882, pkts=9, errors=0, duration=999642913.3563967296s\n  port 4 queue 3: bytes=1078, pkts=11, errors=0, duration=999642913.3563967296s\n  port 1 queue 0: bytes=107805576, pkts=1215795, errors=0, duration=999642913.3563967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 1 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3563967296s\n  port 1 queue 3: bytes=294, pkts=3, errors=0, duration=999642913.3563967296s\n  port 5 queue 0: bytes=324497506, pkts=7040180, errors=0, duration=999642913.3563967296s\n  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 5 queue 2: bytes=784, pkts=8, errors=0, duration=999642913.3563967296s\n  port 5 queue 3: bytes=588, pkts=6, errors=0, duration=999642913.3563967296s\n  port 2 queue 0: bytes=108257230, pkts=1220822, errors=0, duration=999642913.3563967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 2 queue 2: bytes=784, pkts=8, errors=0, duration=999642913.3563967296s\n  port 2 queue 3: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 3 queue 0: bytes=108267988, pkts=1220959, errors=0, duration=999642913.3563967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3563967296s\n  port 3 queue 2: bytes=294, pkts=3, errors=0, duration=999642913.3563967296s\n  port 3 queue 3: bytes=490, pkts=5, errors=0, duration=999642913.3563967296s\n"
+    },
+    "s2": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s2"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 1 queue 0: bytes=110507460, pkts=1246063, errors=0, duration=999642913.3572967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3572967296s\n  port 1 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3572967296s\n  port 1 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3572967296s\n  port 4 queue 0: bytes=73113408, pkts=824679, errors=0, duration=999642913.3572967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3572967296s\n  port 4 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3572967296s\n  port 4 queue 3: bytes=196, pkts=2, errors=0, duration=999642913.3572967296s\n  port 2 queue 0: bytes=351602518, pkts=7345621, errors=0, duration=999642913.3572967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3572967296s\n  port 2 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3572967296s\n  port 2 queue 3: bytes=392, pkts=4, errors=0, duration=999642913.3572967296s\n  port 3 queue 0: bytes=292788238, pkts=6136089, errors=0, duration=999642913.3572967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3572967296s\n  port 3 queue 2: bytes=392, pkts=4, errors=0, duration=999642913.3572967296s\n  port 3 queue 3: bytes=588, pkts=6, errors=0, duration=999642913.3572967296s\n"
+    },
+    "s3": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s3"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 4 queue 0: bytes=184108858, pkts=3494449, errors=0, duration=999642913.3580967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 4 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3580967296s\n  port 4 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3580967296s\n  port 1 queue 0: bytes=108217776, pkts=1220210, errors=0, duration=999642913.3580967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 1 queue 2: bytes=392, pkts=4, errors=0, duration=999642913.3580967296s\n  port 1 queue 3: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 2 queue 0: bytes=80218184, pkts=904589, errors=0, duration=999642913.3580967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 2 queue 2: bytes=588, pkts=6, errors=0, duration=999642913.3580967296s\n  port 2 queue 3: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 3 queue 0: bytes=783401722, pkts=17825937, errors=0, duration=999642913.3580967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3580967296s\n  port 3 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3580967296s\n  port 3 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3580967296s\n"
+    },
+    "s4": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s4"
+      ],
+      "duration_seconds": 0.003,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 20 queues\n  port 1 queue 0: bytes=110509194, pkts=1246162, errors=0, duration=999642913.3588967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 1 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 1 queue 3: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 4 queue 0: bytes=891167128, pkts=20183834, errors=0, duration=999642913.3588967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 4 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3588967296s\n  port 4 queue 3: bytes=294, pkts=3, errors=0, duration=999642913.3588967296s\n  port 2 queue 0: bytes=219175388, pkts=4162923, errors=0, duration=999642913.3588967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 2 queue 2: bytes=196, pkts=2, errors=0, duration=999642913.3588967296s\n  port 2 queue 3: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 5 queue 0: bytes=81992848, pkts=934424, errors=0, duration=999642913.3588967296s\n  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 5 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3588967296s\n  port 5 queue 3: bytes=196, pkts=2, errors=0, duration=999642913.3588967296s\n  port 3 queue 0: bytes=83756270, pkts=944470, errors=0, duration=999642913.3588967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 3 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3588967296s\n  port 3 queue 3: bytes=294, pkts=3, errors=0, duration=999642913.3588967296s\n"
+    },
+    "s5": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s5"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 4 queue 0: bytes=635090496, pkts=14191039, errors=0, duration=999642913.3595967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 4 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 4 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3595967296s\n  port 1 queue 0: bytes=108391012, pkts=1222216, errors=0, duration=999642913.3595967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 1 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 1 queue 3: bytes=196, pkts=2, errors=0, duration=999642913.3595967296s\n  port 2 queue 0: bytes=434088694, pkts=9418426, errors=0, duration=999642913.3595967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 2 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 2 queue 3: bytes=392, pkts=4, errors=0, duration=999642913.3595967296s\n  port 3 queue 0: bytes=70476928, pkts=804717, errors=0, duration=999642913.3595967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3595967296s\n  port 3 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3595967296s\n  port 3 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3595967296s\n"
+    },
+    "s6": {
+      "command": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s6"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 1 queue 0: bytes=110680418, pkts=1247990, errors=0, duration=999642913.3602967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 1 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3602967296s\n  port 1 queue 3: bytes=196, pkts=2, errors=0, duration=999642913.3602967296s\n  port 4 queue 0: bytes=188370674, pkts=3552033, errors=0, duration=999642913.3602967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 4 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 4 queue 3: bytes=196, pkts=2, errors=0, duration=999642913.3602967296s\n  port 2 queue 0: bytes=636352564, pkts=14205118, errors=0, duration=999642913.3602967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 2 queue 2: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 2 queue 3: bytes=98, pkts=1, errors=0, duration=999642913.3602967296s\n  port 3 queue 0: bytes=71503658, pkts=806459, errors=0, duration=999642913.3602967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999642913.3602967296s\n  port 3 queue 2: bytes=98, pkts=1, errors=0, duration=999642913.3602967296s\n  port 3 queue 3: bytes=294, pkts=3, errors=0, duration=999642913.3602967296s\n"
+    }
+  },
+  "runtime": {
+    "effective_uid": 0,
+    "path": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "tcp_listeners": {
+      "command": [
+        "ss",
+        "-ltn"
+      ],
+      "duration_seconds": 0.004,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "State   Recv-Q  Send-Q    Local Address:Port               Peer Address:Port              \nLISTEN  0       50            127.0.0.1:8080                    0.0.0.0:*                 \nLISTEN  0       1000     10.255.255.254:53                      0.0.0.0:*                 \nLISTEN  0       50            127.0.0.1:6653                    0.0.0.0:*                 \nLISTEN  0       4096      127.0.0.53%lo:53                      0.0.0.0:*                 \nLISTEN  0       4096         127.0.0.54:53                      0.0.0.0:*                 \n"
+    },
+    "versions": {
+      "iperf": {
+        "command": [
+          "iperf",
+          "-v"
+        ],
+        "duration_seconds": 0.011,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "iperf version 2.2.1 (4 Nov 2024) pthreads\n"
+      },
+      "iperf3": {
+        "command": [
+          "iperf3",
+          "--version"
+        ],
+        "duration_seconds": 0.001,
+        "returncode": null,
+        "stderr": "FileNotFoundError: [Errno 2] No such file or directory: 'iperf3'",
+        "stdout": ""
+      },
+      "mininet": {
+        "command": [
+          "mn",
+          "--version"
+        ],
+        "duration_seconds": 0.093,
+        "returncode": 0,
+        "stderr": "2.3.0\n",
+        "stdout": ""
+      },
+      "ovs_ofctl": {
+        "command": [
+          "ovs-ofctl",
+          "--version"
+        ],
+        "duration_seconds": 0.003,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "ovs-ofctl (Open vSwitch) 3.7.1\nOpenFlow versions 0x1:0x6\n"
+      },
+      "ovs_vsctl": {
+        "command": [
+          "ovs-vsctl",
+          "--version"
+        ],
+        "duration_seconds": 0.003,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "ovs-vsctl (Open vSwitch) 3.7.1\nDB Schema 8.8.0\n"
+      },
+      "python3": {
+        "command": [
+          "python3",
+          "--version"
+        ],
+        "duration_seconds": 0.002,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "Python 3.14.4\n"
+      },
+      "ryu_manager": {
+        "command": [
+          "ryu-manager",
+          "--version"
+        ],
+        "duration_seconds": 0.001,
+        "returncode": null,
+        "stderr": "FileNotFoundError: [Errno 2] No such file or directory: 'ryu-manager'",
+        "stdout": ""
+      }
+    }
+  },
+  "scope": "read-only diagnostics plus ICMP connectivity probes",
+  "switches": [
+    {
+      "dpid": "0000000000000001",
+      "name": "s1"
+    },
+    {
+      "dpid": "0000000000000002",
+      "name": "s2"
+    },
+    {
+      "dpid": "0000000000000003",
+      "name": "s3"
+    },
+    {
+      "dpid": "0000000000000004",
+      "name": "s4"
+    },
+    {
+      "dpid": "0000000000000005",
+      "name": "s5"
+    },
+    {
+      "dpid": "0000000000000006",
+      "name": "s6"
+    }
+  ],
+  "targeted_pings_from_h1": {
+    "h2": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1000ms\r\n\r\n",
+    "p1": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1013ms\r\n\r\n",
+    "p2": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1012ms\r\n\r\n",
+    "r1": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1013ms\r\n\r\n",
+    "r2": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1013ms\r\n\r\n",
+    "srv1": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1013ms\r\n\r\n",
+    "srv2": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n2 packets transmitted, 0 received, 100% packet loss, time 1014ms\r\n\r\n"
+  },
+  "timestamp_utc": "2026-11-20T15:46:23.545174+00:00"
+}

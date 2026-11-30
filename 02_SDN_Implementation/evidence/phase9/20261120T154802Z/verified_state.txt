@@ -1,0 +1,7 @@
+﻿Codex read-only verification after the user-reported pingall result:
+Ryu PID 2150 active with --ofp-tcp-listen-port 6653 and --wsapi-port 8080.
+Topology process PID 2220 active: python3 topology/disaster_topology.py.
+127.0.0.1:6653 and 127.0.0.1:8080 are listening.
+GET /emergency/status returned {"emergency_mode":"OFF"}.
+No existing process was started, stopped, or restarted by this check.
+Codex-launched WSL OVS database access remains denied without the interactive sudo terminal.

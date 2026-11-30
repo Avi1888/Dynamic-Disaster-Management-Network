@@ -1,0 +1,12 @@
+$ pytest
+........................................................................ [ 50%]
+........................................................................ [100%]
+144 passed in 1.29s
+exit_code=0
+$ compileall
+exit_code=0
+$ bash -n scripts/start_controller.sh
+exit_code=0
+$ bash -n scripts/run_topology.sh
+exit_code=0
+Python 3.9 grammar: PASS (35 files)

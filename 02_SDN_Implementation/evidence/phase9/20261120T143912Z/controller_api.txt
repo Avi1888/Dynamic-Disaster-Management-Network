@@ -1,0 +1,20 @@
+﻿Phase 9 controller/API runtime observations
+Launched using scripts/start_controller.sh after the fixes documented in launcher_checks.txt.
+Observed Ryu output:
+loading app controller/emergency_controller.py
+loading app ryu.topology.switches
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app controller/emergency_controller.py of EmergencySDNController
+Routing algorithm selected: DIJKSTRA; OVS QoS actions enabled
+instantiating app ryu.topology.switches of Switches
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(1675) wsgi starting up on http://127.0.0.1:8080
+
+Live requests at 2026-11-20 14:38:15-16 GMT:
+GET /emergency/status -> HTTP 200, {"emergency_mode":"OFF"}
+POST /emergency/on -> HTTP 503, {"error": "No connected OpenFlow switch; mode was not changed."}
+GET /emergency/status -> HTTP 200, {"emergency_mode":"OFF"}
+POST /emergency/off -> HTTP 503, {"error": "No connected OpenFlow switch; mode was not changed."}
+GET /emergency/status -> HTTP 200, {"emergency_mode":"OFF"}
+Ctrl+C did not terminate the Ryu subprocesses. PIDs 1591 and 1675, both started by this run, were identified and sent TERM; TCP ports 6653 and 8080 were confirmed closed afterwards.

@@ -1,0 +1,1362 @@
+{
+  "captured_utc": "2026-11-21T05:20:17.014300+00:00",
+  "controller": {
+    "active_directed_links": 10,
+    "available": true,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "log_path": "/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261120T175449Z_runtime_matrix/final_restored_dijkstra_ryu.log",
+    "no_active_route_count": 72,
+    "route_decisions": [
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:01: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:01: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:01: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:01: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:01: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:03: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:04: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:02: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:05: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:06: 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:02: 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:08: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:02: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:03: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:03: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:03: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:03: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:05: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:06: 0000000000000004 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:04: 0000000000000003 -> 0000000000000004 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:04: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:08: 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:04: 0000000000000006 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:05: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:05: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:05: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:06: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:08: 0000000000000003 -> 0000000000000006 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:06: 0000000000000006 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:07: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:01: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:01: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000006 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000004 and 0000000000000002; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:03: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000002 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000006; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000003 and 0000000000000002; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:01: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:03: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:03: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:03: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:06: 0000000000000004 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:05: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:08: 0000000000000003 -> 0000000000000006 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:05: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:04: 0000000000000003 -> 0000000000000004 cost=1.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000003 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000006; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000004 and 0000000000000005; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:08: 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:06: 0000000000000006 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:05: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000006 and 0000000000000005; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:04: 0000000000000006 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:06: 0000000000000006 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000004 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000006; packet will not receive a learned path",
+      "No active route between switches 0000000000000003 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000006 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000004 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000006 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000006; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000003 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000004 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000003 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000006; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000002 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000006 and 0000000000000002; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000004 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000003; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000001; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000004; packet will not receive a learned path",
+      "No active route between switches 0000000000000005 and 0000000000000006; packet will not receive a learned path",
+      "No active route between switches 0000000000000001 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000003 and 0000000000000005; packet will not receive a learned path",
+      "No active route between switches 0000000000000006 and 0000000000000005; packet will not receive a learned path",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:01: 0000000000000002 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:01: 0000000000000005 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:03: 0000000000000002 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:02: 0000000000000004 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:04: 0000000000000002 -> 0000000000000004 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:05: 0000000000000002 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:02: 0000000000000003 -> 0000000000000004 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:06: 0000000000000002 -> 0000000000000004 -> 0000000000000003 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000004 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000004 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:02: 0000000000000006 -> 0000000000000003 -> 0000000000000004 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:08: 0000000000000002 -> 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:03: 0000000000000005 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:04: 0000000000000005 -> 0000000000000004 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:05: 0000000000000005 -> 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000003 -> 0000000000000004 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:06: 0000000000000005 -> 0000000000000004 -> 0000000000000003 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000004 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:07: 0000000000000006 -> 0000000000000003 -> 0000000000000004 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000004 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000004 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:01: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:03: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:04: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:02: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:05: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:06: 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:02: 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:08: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:02: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:04: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:05: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:06: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:01: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:03: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:07: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1"
+    ],
+    "topology_events": [
+      "Topology change reason=port unavailable failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=48 active_directed_links=10",
+      "Topology change reason=link delete/failure failed_links=2 restored_or_added_links=0 changed_ports=2 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=link delete/failure failed_links=0 restored_or_added_links=0 changed_ports=0 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=port restored/changed failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=port unavailable failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=link delete/failure failed_links=2 restored_or_added_links=0 changed_ports=2 invalidated_flows=4 active_directed_links=6",
+      "Topology change reason=link delete/failure failed_links=0 restored_or_added_links=0 changed_ports=0 invalidated_flows=0 active_directed_links=6",
+      "Topology change reason=link add/restoration failed_links=0 restored_or_added_links=2 changed_ports=0 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=link add/restoration failed_links=0 restored_or_added_links=2 changed_ports=0 invalidated_flows=0 active_directed_links=10",
+      "Topology change reason=port unavailable failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=0 active_directed_links=10",
+      "Topology change reason=port restored/changed failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=0 active_directed_links=10",
+      "Topology change reason=port restored/changed failed_links=0 restored_or_added_links=0 changed_ports=1 invalidated_flows=0 active_directed_links=10",
+      "Topology change reason=link delete/failure failed_links=2 restored_or_added_links=0 changed_ports=2 invalidated_flows=16 active_directed_links=8",
+      "Topology change reason=link delete/failure failed_links=2 restored_or_added_links=0 changed_ports=2 invalidated_flows=12 active_directed_links=6",
+      "Topology change reason=link delete/failure failed_links=0 restored_or_added_links=0 changed_ports=0 invalidated_flows=0 active_directed_links=6",
+      "Topology change reason=link delete/failure failed_links=0 restored_or_added_links=0 changed_ports=0 invalidated_flows=0 active_directed_links=6",
+      "Topology change reason=link add/restoration failed_links=0 restored_or_added_links=2 changed_ports=0 invalidated_flows=0 active_directed_links=8",
+      "Topology change reason=link add/restoration failed_links=0 restored_or_added_links=2 changed_ports=0 invalidated_flows=0 active_directed_links=10"
+    ]
+  },
+  "convergence": {
+    "active_directed_links": 10,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "stable": true,
+    "stable_samples": 8,
+    "stp_ports": {
+      "s1": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s1-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth3": {
+        "raw": "{stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"7\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth5": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s2-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth2": {
+        "raw": "{stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"7\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth3": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth4": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"6\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s3-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s4-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth2": {
+        "raw": "{stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"35\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"35\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth5": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s5-eth1": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth3": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth4": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"6\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s6-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15968\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth3": {
+        "raw": "{stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"15996\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s6-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"35\", stp_state=blocking}",
+        "stp_state": "blocking"
+      }
+    },
+    "target_link_interfaces": [
+      "s1-eth4",
+      "s2-eth2"
+    ],
+    "target_link_up": [
+      true,
+      true
+    ],
+    "topology_event_count": 18,
+    "wait_seconds": 37.98
+  },
+  "link_state": {
+    "flows": {
+      "s1": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s1"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.501s, table=0, n_packets=18539, n_bytes=1112340, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=105.741s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.735s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.726s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.1,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=105.715s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.6,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.703s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.697s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.690s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.1,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=105.679s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.5,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.649s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.1,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=105.638s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.8,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.512s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.3,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=105.502s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.6,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.492s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.3,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.487s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.2,nw_dst=10.0.0.3 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.479s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.3,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=105.469s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.5,nw_dst=10.0.0.3 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.443s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.3,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=105.432s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.8,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.414s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.6,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.405s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.2,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=105.322s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.2,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=105.311s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.5,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.282s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.2,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=105.273s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.8,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=4.461s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=4.439s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=4.417s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.1,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.403s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=3.397s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.383s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.4,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=3.377s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.6,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.367s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.4,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=3.361s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.2,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=3.352s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.4,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=3.346s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.5,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=3.321s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=3.314s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.8,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.286s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.3,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=2.262s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.6,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=2.243s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.7,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=2.217s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.2,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=2.196s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.7,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.169s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.5,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=2.150s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.7,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=2.127s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.7,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=1.112s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.7,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=0.111s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.7,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=0.103s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.8,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=100.693s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.688s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.680s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=100.674s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04 actions=output:5\n cookie=0xd15a5701, duration=100.671s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=100.668s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=100.433s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:06 actions=output:5\n cookie=0xd15a5701, duration=100.424s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=100.410s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06 actions=output:5\n cookie=0xd15a5701, duration=100.407s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04 actions=output:5\n cookie=0xd15a5701, duration=100.401s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:5\n cookie=0xd15a5701, duration=100.394s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.383s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.362s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=100.355s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08 actions=output:5\n cookie=0xd15a5701, duration=100.347s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.344s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.340s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.172s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.165s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.149s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08 actions=output:5\n cookie=0xd15a5701, duration=100.140s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04 actions=output:5\n cookie=0xd15a5701, duration=100.130s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.113s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:06 actions=output:5\n cookie=0xd15a5701, duration=4.449s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:4\n cookie=0xd15a5701, duration=2.250s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.203s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.158s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.135s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=1.122s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0x0, duration=9437.493s, table=0, n_packets=776, n_bytes=32592, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.493s, table=0, n_packets=109264, n_bytes=164435801, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s2": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s2"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.506s, table=0, n_packets=18574, n_bytes=1114440, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=105.583s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.2,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=4.462s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=4.444s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=4.419s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.1,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=3.408s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=3.399s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.388s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.4,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=3.382s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.6,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.371s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.4,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=3.366s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.2,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=3.357s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.4,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=3.351s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.5,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=3.334s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.4,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.325s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=3.318s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.8,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.289s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.3,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=2.267s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.6,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=2.248s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.7,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=2.222s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.2,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=2.218s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.2,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=2.201s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.7,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.174s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.5,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=2.155s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.7,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.132s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.7,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=1.117s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.7,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.116s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.7,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.108s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.8,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=4.450s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:1\n cookie=0xd15a5701, duration=3.339s, table=0, n_packets=3, n_bytes=238, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:02 actions=output:1\n cookie=0xd15a5701, duration=2.255s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.206s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.163s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=2.138s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0xd15a5701, duration=1.124s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07 actions=output:4\n cookie=0x0, duration=9437.513s, table=0, n_packets=592, n_bytes=24864, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.513s, table=0, n_packets=8864, n_bytes=2148180, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s3": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s3"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.510s, table=0, n_packets=28216, n_bytes=1692960, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=105.731s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.1,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.720s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.6,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.698s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.1,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.694s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.1,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.688s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.5,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.653s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.1,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=105.647s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.8,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.518s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.3,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.508s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.6,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.487s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.3,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.485s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.3,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.478s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.5,nw_dst=10.0.0.3 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.448s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.3,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=105.441s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.8,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.423s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.6,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.420s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.6,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.413s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.2,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.409s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.2,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.401s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.6,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.398s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.6,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.390s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.5,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.358s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.6,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=105.352s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.8,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.331s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.2,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.325s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.2,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.320s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.5,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.291s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.2,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=105.287s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.2,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=105.281s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.8,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.240s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.5,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:4\n cookie=0xd15a5701, duration=105.233s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=200,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.8,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.229s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.8,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=3.392s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.4,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=3.386s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.6,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=3.361s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.4,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=3.355s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.5,nw_dst=10.0.0.4 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=3.329s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.322s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.8,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=2.271s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.6,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=2.252s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.7,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=2.178s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.5,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.159s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.7,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=0.120s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.7,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=0.109s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.8,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=100.676s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0xd15a5701, duration=100.676s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04 actions=output:3\n cookie=0xd15a5701, duration=100.433s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0xd15a5701, duration=100.371s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0xd15a5701, duration=100.368s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:06 actions=output:1\n cookie=0xd15a5701, duration=100.360s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06 actions=output:1\n cookie=0xd15a5701, duration=100.360s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04 actions=output:3\n cookie=0xd15a5701, duration=100.360s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0xd15a5701, duration=100.356s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0xd15a5701, duration=100.356s, table=0, n_packets=3, n_bytes=182, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:02 actions=output:2\n cookie=0xd15a5701, duration=100.356s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03 actions=output:2\n cookie=0xd15a5701, duration=100.353s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:03 actions=output:2\n cookie=0xd15a5701, duration=100.349s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03 actions=output:2\n cookie=0xd15a5701, duration=100.177s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0xd15a5701, duration=100.174s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.172s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:04 actions=output:3\n cookie=0xd15a5701, duration=100.139s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.133s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:06 actions=output:1\n cookie=0xd15a5701, duration=100.133s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:06 actions=output:1\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04 actions=output:3\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08 actions=output:4\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:06 actions=output:1\n cookie=0xd15a5701, duration=100.122s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04 actions=output:3\n cookie=0xd15a5701, duration=2.259s, table=0, n_packets=4, n_bytes=224, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07 actions=output:2\n cookie=0xd15a5701, duration=2.167s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07 actions=output:2\n cookie=0x0, duration=9437.496s, table=0, n_packets=696, n_bytes=29232, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.496s, table=0, n_packets=62613, n_bytes=83351246, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s4": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s4"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.522s, table=0, n_packets=28206, n_bytes=1692360, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=105.740s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.1,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.729s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.6,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.526s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.3,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.516s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.6,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.428s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.6,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.419s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.2,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.407s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.6,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:3\n cookie=0xd15a5701, duration=105.395s, table=0, n_packets=6, n_bytes=588, idle_timeout=300, priority=200,icmp,in_port=3,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.5,nw_dst=10.0.0.6 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.366s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.6,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=105.357s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.8,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.398s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.4,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.391s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.6,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=2.277s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.6,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=2.257s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.7,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=100.694s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:01 actions=output:3\n cookie=0xd15a5701, duration=100.688s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:04 actions=output:1\n cookie=0xd15a5701, duration=100.421s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:04 actions=output:1\n cookie=0xd15a5701, duration=100.397s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=100.190s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:06 actions=output:3\n cookie=0xd15a5701, duration=100.186s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:05 actions=output:3\n cookie=0xd15a5701, duration=100.155s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:04 actions=output:1\n cookie=0xd15a5701, duration=100.150s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08 actions=output:3\n cookie=0xd15a5701, duration=100.139s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04 actions=output:1\n cookie=0xd15a5701, duration=100.127s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=3,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:04 actions=output:1\n cookie=0xd15a5701, duration=2.264s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07 actions=output:3\n cookie=0x0, duration=9437.532s, table=0, n_packets=1010, n_bytes=42420, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.532s, table=0, n_packets=25159, n_bytes=5826702, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s5": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s5"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.518s, table=0, n_packets=9265, n_bytes=555900, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=43.682s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.5,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=4.435s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.1,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.347s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.4,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.304s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.3,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=2.280s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.6,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=2.261s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.7,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=2.235s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.2,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=2.214s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.7,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.187s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.5,nw_dst=10.0.0.7 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=2.168s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.7,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=2.145s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.7,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=1.130s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.7,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.129s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.7,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.121s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.8,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.352s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:02 actions=output:2\n cookie=0xd15a5701, duration=2.268s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0xd15a5701, duration=2.221s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0xd15a5701, duration=2.176s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0xd15a5701, duration=2.153s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0xd15a5701, duration=1.139s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0x0, duration=9437.500s, table=0, n_packets=564, n_bytes=23688, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.500s, table=0, n_packets=8659, n_bytes=1961306, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s6": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s6"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=9437.522s, table=0, n_packets=27993, n_bytes=1679580, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=105.669s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.1,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.659s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.8,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.464s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.3,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.453s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.8,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.373s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.6,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=105.364s, table=0, n_packets=4, n_bytes=392, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04,nw_src=10.0.0.8,nw_dst=10.0.0.6 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=105.303s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.2,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.294s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.8,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=105.252s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.5,nw_dst=10.0.0.8 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=105.246s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.8,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=3.342s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.335s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.8,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.132s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:07,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.7,nw_dst=10.0.0.8 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=0.124s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.8,nw_dst=10.0.0.7 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=100.445s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0xd15a5701, duration=100.422s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0xd15a5701, duration=100.375s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0xd15a5701, duration=100.361s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:03 actions=output:2\n cookie=0xd15a5701, duration=100.189s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0xd15a5701, duration=100.170s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0xd15a5701, duration=100.156s, table=0, n_packets=4, n_bytes=168, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:04,dl_dst=00:00:00:00:00:08 actions=output:1\n cookie=0xd15a5701, duration=100.151s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=100.146s, table=0, n_packets=3, n_bytes=126, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:04 actions=output:2\n cookie=0xd15a5701, duration=100.141s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:06 actions=output:2\n cookie=0x0, duration=9437.522s, table=0, n_packets=947, n_bytes=39774, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=9437.522s, table=0, n_packets=25166, n_bytes=5777240, priority=0 actions=CONTROLLER:65535\n"
+      }
+    },
+    "mininet_link_interfaces": [
+      {
+        "intf1": "h1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth1",
+        "intf2_up": true,
+        "node1": "h1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "h2-eth0",
+        "intf1_up": true,
+        "intf2": "s2-eth1",
+        "intf2_up": true,
+        "node1": "h2",
+        "node2": "s2"
+      },
+      {
+        "intf1": "p1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth3",
+        "intf2_up": true,
+        "node1": "p1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "p2-eth0",
+        "intf1_up": true,
+        "intf2": "s4-eth1",
+        "intf2_up": true,
+        "node1": "p2",
+        "node2": "s4"
+      },
+      {
+        "intf1": "r1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth2",
+        "intf2_up": true,
+        "node1": "r1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "r2-eth0",
+        "intf1_up": true,
+        "intf2": "s3-eth1",
+        "intf2_up": true,
+        "node1": "r2",
+        "node2": "s3"
+      },
+      {
+        "intf1": "s1-eth4",
+        "intf1_up": true,
+        "intf2": "s2-eth2",
+        "intf2_up": true,
+        "node1": "s1",
+        "node2": "s2"
+      },
+      {
+        "intf1": "s1-eth5",
+        "intf1_up": true,
+        "intf2": "s3-eth2",
+        "intf2_up": true,
+        "node1": "s1",
+        "node2": "s3"
+      },
+      {
+        "intf1": "s2-eth3",
+        "intf1_up": true,
+        "intf2": "s4-eth2",
+        "intf2_up": true,
+        "node1": "s2",
+        "node2": "s4"
+      },
+      {
+        "intf1": "s2-eth4",
+        "intf1_up": true,
+        "intf2": "s5-eth2",
+        "intf2_up": true,
+        "node1": "s2",
+        "node2": "s5"
+      },
+      {
+        "intf1": "s3-eth3",
+        "intf1_up": true,
+        "intf2": "s4-eth3",
+        "intf2_up": true,
+        "node1": "s3",
+        "node2": "s4"
+      },
+      {
+        "intf1": "s3-eth4",
+        "intf1_up": true,
+        "intf2": "s6-eth2",
+        "intf2_up": true,
+        "node1": "s3",
+        "node2": "s6"
+      },
+      {
+        "intf1": "s4-eth4",
+        "intf1_up": true,
+        "intf2": "s5-eth3",
+        "intf2_up": true,
+        "node1": "s4",
+        "node2": "s5"
+      },
+      {
+        "intf1": "s4-eth5",
+        "intf1_up": true,
+        "intf2": "s6-eth3",
+        "intf2_up": true,
+        "node1": "s4",
+        "node2": "s6"
+      },
+      {
+        "intf1": "s5-eth4",
+        "intf1_up": true,
+        "intf2": "s6-eth4",
+        "intf2_up": true,
+        "node1": "s5",
+        "node2": "s6"
+      },
+      {
+        "intf1": "srv1-eth0",
+        "intf1_up": true,
+        "intf2": "s5-eth1",
+        "intf2_up": true,
+        "node1": "srv1",
+        "node2": "s5"
+      },
+      {
+        "intf1": "srv2-eth0",
+        "intf1_up": true,
+        "intf2": "s6-eth1",
+        "intf2_up": true,
+        "node1": "srv2",
+        "node2": "s6"
+      }
+    ],
+    "ovs_port_command": {
+      "argv": [
+        "ovs-vsctl",
+        "--columns=name,status",
+        "list",
+        "Port"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "name                : s6\nstatus              : {}\n\nname                : s6-eth4\nstatus              : {stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}\n\nname                : s5-eth4\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"10\", stp_state=forwarding}\n\nname                : s3-eth1\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s4-eth4\nstatus              : {stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}\n\nname                : s6-eth3\nstatus              : {stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"16000\", stp_state=blocking}\n\nname                : s2-eth4\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"10\", stp_state=forwarding}\n\nname                : s5\nstatus              : {}\n\nname                : s5-eth1\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s1-eth1\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s1\nstatus              : {}\n\nname                : s4-eth3\nstatus              : {stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s6-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s1-eth3\nstatus              : {stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s4\nstatus              : {}\n\nname                : s1-eth5\nstatus              : {stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s2\nstatus              : {}\n\nname                : s3-eth3\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s3-eth2\nstatus              : {stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s2-eth2\nstatus              : {stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"11\", stp_state=forwarding}\n\nname                : s5-eth3\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s1-eth4\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"11\", stp_state=forwarding}\n\nname                : s3\nstatus              : {}\n\nname                : s3-eth4\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s2-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s4-eth5\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s5-eth2\nstatus              : {stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s1-eth2\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s6-eth2\nstatus              : {stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s2-eth3\nstatus              : {stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n\nname                : s4-eth2\nstatus              : {stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}\n\nname                : s4-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}\n"
+    },
+    "stp_ports": {
+      "s1": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s1-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth3": {
+        "raw": "{stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"11\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth5": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s2-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth2": {
+        "raw": "{stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"11\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth3": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth4": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"10\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s3-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s4-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth2": {
+        "raw": "{stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth5": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s5-eth1": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth3": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth4": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"10\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s6-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"15972\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth3": {
+        "raw": "{stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"16000\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s6-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"39\", stp_state=blocking}",
+        "stp_state": "blocking"
+      }
+    }
+  },
+  "pairwise_pings": [
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=27.5 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 27.481/27.481/27.481/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.482 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.482/0.482/0.482/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.918 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.918/0.918/0.918/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.555 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.555/0.555/0.555/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.516 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.516/0.516/0.516/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 100.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\r\n\r\n",
+      "received": 0,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=1.81 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 1.805/1.805/1.805/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.577 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.577/0.577/0.577/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=14.6 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 14.598/14.598/14.598/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=15.3 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 15.268/15.268/15.268/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=13.1 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 13.145/13.145/13.145/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=13.0 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 12.962/12.962/12.962/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=14.3 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 14.283/14.283/14.283/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=13.4 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 13.397/13.397/13.397/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.028 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.028/0.028/0.028/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.494 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.494/0.494/0.494/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=1.32 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 1.318/1.318/1.318/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.415 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.415/0.415/0.415/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.726 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.726/0.726/0.726/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 100.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\r\n\r\n",
+      "received": 0,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=2.04 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 2.038/2.038/2.038/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.061 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.061/0.061/0.061/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.622 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.622/0.622/0.622/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.033 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.711 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.711/0.711/0.711/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.528 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.528/0.528/0.528/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=26.3 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 26.256/26.256/26.256/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.714 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.714/0.714/0.714/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.419 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.419/0.419/0.419/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.329 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.329/0.329/0.329/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.364 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.364/0.364/0.364/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.433 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.433/0.433/0.433/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.485 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.485/0.485/0.485/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=28.7 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 28.666/28.666/28.666/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.913 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.913/0.913/0.913/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.326 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.326/0.326/0.326/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.460 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.460/0.460/0.460/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.430 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.430/0.430/0.430/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.395 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.395/0.395/0.395/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.324 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.324/0.324/0.324/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=26.3 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 26.295/26.295/26.295/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.598 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.598/0.598/0.598/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 100.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\r\n\r\n",
+      "received": 0,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.428 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.428/0.428/0.428/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 100.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\r\n\r\n",
+      "received": 0,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=1.05 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 1.054/1.054/1.054/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.526 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.526/0.526/0.526/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.523 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.523/0.523/0.523/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=17.5 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 17.549/17.549/17.549/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.039 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.039/0.039/0.039/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.445 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.445/0.445/0.445/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.032 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.084 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.084/0.084/0.084/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.378 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.378/0.378/0.378/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.378 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.378/0.378/0.378/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.417 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.417/0.417/0.417/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    }
+  ],
+  "pingall": {
+    "failed_pairs": [
+      {
+        "dst": "srv1",
+        "src": "h1"
+      },
+      {
+        "dst": "srv1",
+        "src": "p1"
+      },
+      {
+        "dst": "h1",
+        "src": "srv1"
+      },
+      {
+        "dst": "p1",
+        "src": "srv1"
+      }
+    ],
+    "loss_percent": 7.142857142857143,
+    "pair_failures": 4,
+    "received": 52,
+    "transmitted": 56
+  }
+}

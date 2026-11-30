@@ -1,23 +1,68 @@
-"""One OVS switch with hospital, rescue, and public Mininet hosts."""
+"""Six-switch, eight-host partially meshed Mininet disaster network.
+
+Switch names are lowercase Mininet IDs (s1 through s6), corresponding to the
+project labels S1 through S6. All switch-side ports are explicit and documented
+in 02_SDN_Implementation/README.md.
+"""
 
 from mininet.cli import CLI
 from mininet.net import Mininet
 from mininet.node import OVSSwitch, RemoteController
 from mininet.topo import Topo
+from pathlib import Path
+import os
+import subprocess
+import sys
+import time
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from controller.fabric import FABRIC_LINKS, SWITCH_DPID_BY_NAME, SWITCH_NAME_BY_DPID
+from topology.stp import disable_ovs_stp
 
 
 class DisasterTopology(Topo):
+    """Build the documented S1-S6 network with redundant switch paths."""
+
     def build(self):
-        # Explicit ports keep the controller's host-to-port map easy to follow.
-        switch = self.addSwitch(
-            "s1", protocols="OpenFlow13", failMode="secure"
+        switches = {
+            f"s{number}": self.addSwitch(
+                f"s{number}",
+                dpid="%016x" % SWITCH_DPID_BY_NAME[f"s{number}"],
+                protocols="OpenFlow13",
+                failMode="secure",
+                stp=False,
+            )
+            for number in range(1, 7)
+        }
+
+        # Host names are lowercase Mininet node IDs; logical names and IPs are
+        # H1=.1, R1=.2, P1=.3, H2=.4, R2=.5, P2=.6, Srv1=.7, Srv2=.8.
+        hosts = (
+            ("h1", "10.0.0.1/24", "s1", 1),
+            ("r1", "10.0.0.2/24", "s1", 2),
+            ("p1", "10.0.0.3/24", "s1", 3),
+            ("h2", "10.0.0.4/24", "s2", 1),
+            ("r2", "10.0.0.5/24", "s3", 1),
+            ("p2", "10.0.0.6/24", "s4", 1),
+            ("srv1", "10.0.0.7/24", "s5", 1),
+            ("srv2", "10.0.0.8/24", "s6", 1),
         )
-        hospital = self.addHost("hospital", ip="10.0.0.1/24")
-        rescue = self.addHost("rescue", ip="10.0.0.2/24")
-        public = self.addHost("public", ip="10.0.0.3/24")
-        self.addLink(hospital, switch, port2=1)
-        self.addLink(rescue, switch, port2=2)
-        self.addLink(public, switch, port2=3)
+        for name, address, switch_name, switch_port in hosts:
+            host = self.addHost(name, ip=address)
+            # Explicitly assign host NIC port 0 and its switch-facing port.
+            self.addLink(host, switches[switch_name], port1=0, port2=switch_port)
+
+        # Redundant partially meshed fabric. Each tuple is
+        # (switch A, A port, switch B, B port).
+        for dpid_a, port_a, dpid_b, port_b in FABRIC_LINKS:
+            switch_a = SWITCH_NAME_BY_DPID[dpid_a]
+            switch_b = SWITCH_NAME_BY_DPID[dpid_b]
+            self.addLink(
+                switches[switch_a],
+                switches[switch_b],
+                port1=port_a,
+                port2=port_b,
+            )
 
 
 def main():
@@ -36,9 +81,29 @@ def main():
     )
     net.build()
     net.start()
-    print("Topology running: hospital=.1, rescue=.2, public=.3; switch=s1")
-    print("At the Mininet prompt, try: pingall")
     try:
+        configured = disable_ovs_stp(
+            [switch.name for switch in net.switches], subprocess.run
+        )
+        print("Explicitly disabled OVS STP; controller-managed broadcast tree is required on: %s" % ", ".join(configured))
+        # Allow controller link discovery and port-state inventory to settle
+        # before any host traffic is generated at the CLI.
+        time.sleep(float(os.environ.get("SDN_STP_STARTUP_WAIT", "30")))
+        print("Six-switch disaster topology running: S1-S6, H1/H2, R1/R2, P1/P2, Srv1/Srv2.")
+        if os.environ.get("SDN_QOS_ENABLED", "1").strip().lower() not in ("0", "false", "no", "off"):
+            data_ports = [
+                intf.name
+                for switch in net.switches
+                for port_no, intf in switch.intfs.items()
+                if port_no != 0 and intf.name != "lo"
+            ]
+            qos_script = Path(__file__).resolve().parents[1] / "scripts" / "configure_ovs_qos.py"
+            result = subprocess.run([sys.executable, str(qos_script), "--ports", *data_ports])
+            if result.returncode:
+                print("WARNING: OVS QoS setup was incomplete; inspect the messages above and verify queues before relying on queue actions.")
+        else:
+            print("OVS QoS setup disabled by SDN_QOS_ENABLED.")
+        print("At the Mininet prompt, use: nodes; net; dump; pingall")
         CLI(net)
     finally:
         net.stop()

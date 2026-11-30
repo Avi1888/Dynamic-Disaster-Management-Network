@@ -1,0 +1,4 @@
+﻿WSL sudo access context for this Codex process
+`sudo -n true` from the Codex-launched WSL process returned `sudo: interactive authentication is required`.
+This process does not share the user's authenticated interactive terminal. No privilege bypass or Mininet/OVS mutation was attempted.
+Waiting for topology command output from the user's authenticated Ubuntu terminal.

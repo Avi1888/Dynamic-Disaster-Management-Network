@@ -1,0 +1,26 @@
+{
+  "controller_status": {
+    "body": "{\"emergency_mode\":\"OFF\"}\n",
+    "status": 200
+  },
+  "evidence_dir": "/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261120T173113Z",
+  "flow_tables_captured": 6,
+  "host_count": 8,
+  "link_count": 17,
+  "pingall_loss_percent": 0.0,
+  "pingall_status": "PASS",
+  "queue_stats_captured": 6,
+  "ryu_processes": [
+    {
+      "command": "/home/mahati/miniconda3/envs/sdn-ryu/bin/python /home/mahati/miniconda3/envs/sdn-ryu/bin/ryu-manager --observe-links --ofp-listen-host 127.0.0.1 --ofp-tcp-listen-port 6653 --wsapi-host 127.0.0.1 --wsapi-port 8080 controller/emergency_controller.py",
+      "flow_error_count": 0,
+      "match_inconsistent_count": 0,
+      "pid": 7755,
+      "snapshot": "ryu_log_snapshot.log",
+      "stdout": "/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261120T172432Z_fix_validation/ryu.log"
+    }
+  ],
+  "scope_note": "This probe does not validate algorithm comparison, QoS bandwidth enforcement, or link failure/recovery. Flow-table and queue-stat command failures remain visible in live_diagnostics.json.",
+  "switch_count": 6,
+  "timestamp_utc": "2026-11-20T17:31:13.257432+00:00"
+}
