@@ -1,0 +1,4 @@
+frame.number,frame.time,ip.src,ip.dst,_ws.col.protocol,tcp.srcport,udp.srcport,tcp.dstport,udp.dstport,frame.len,icmp.type,icmp.code
+"1","2017-10-02T17:33:32.535132000+0530","2.1.1.2","2.1.1.1","IPv4",,,,,"1010",,
+"2","2017-10-02T17:33:32.535197000+0530","2.1.1.2","2.1.1.1","ICMP",,,,,"466","8","0"
+"3","2017-10-02T17:33:32.535641000+0530","2.1.1.1","2.1.1.2","ICMP",,,,,"1442","0","0"

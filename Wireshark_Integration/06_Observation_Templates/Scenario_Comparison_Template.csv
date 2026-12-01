@@ -1,0 +1,9 @@
+Scenario,Date and time,Capture filename,Capture interface,Traffic command or description,Source IP,Destination IP,Protocol,Source port,Destination port,DSCP,VLAN presence,Packet count,Observed route/interface,Controller status or logs,OVS flow/queue evidence,Member 3 measurement reference,Observations,Limitations
+Normal,,,,,,,,,,,,,,,,,,
+Emergency,,,,,,,,,,,,,,,,,,
+Congestion,,,,,,,,,,,,,,,,,,
+Hybrid transition,,,,,,,,,,,,,,,,,,
+Link failure,,,,,,,,,,,,,,,,,,
+Recovery,,,,,,,,,,,,,,,,,,
+QoS enabled,,,,,,,,,,,,,,,,,,
+QoS disabled,,,,,,,,,,,,,,,,,,
