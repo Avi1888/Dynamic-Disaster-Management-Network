@@ -1,0 +1,288 @@
+{
+  "checks": {
+    "emergency": {
+      "client_completed": true,
+      "matching_flows": [
+        " cookie=0xd15a57e, duration=2.669s, table=0, n_packets=33, n_bytes=49896, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1"
+      ],
+      "matching_set_queue_flow_found": true,
+      "minimum_mbps": 20.0,
+      "minimum_throughput_check": true,
+      "pass": false,
+      "queue_counter_available": false,
+      "queue_counter_delta": {},
+      "queue_counter_increased": false,
+      "queue_counter_reset": false,
+      "queue_error_delta": null,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": false,
+      "queue_id": 1,
+      "receiver_throughput_mbps": 40.7
+    },
+    "public": {
+      "client_completed": true,
+      "matching_flows": [
+        " cookie=0xd15a5701, duration=1.958s, table=0, n_packets=20059, n_bytes=30329208, idle_timeout=300, priority=100,udp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1,tp_src=39295,tp_dst=5203 actions=set_field:0->ip_dscp,set_queue:3,output:1"
+      ],
+      "matching_set_queue_flow_found": true,
+      "minimum_mbps": 10.0,
+      "minimum_throughput_check": true,
+      "pass": false,
+      "queue_counter_available": false,
+      "queue_counter_delta": {},
+      "queue_counter_increased": false,
+      "queue_counter_reset": false,
+      "queue_error_delta": null,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": false,
+      "queue_id": 3,
+      "receiver_throughput_mbps": 20.4
+    },
+    "rescue": {
+      "client_completed": true,
+      "matching_flows": [],
+      "matching_set_queue_flow_found": false,
+      "minimum_mbps": 30.0,
+      "minimum_throughput_check": true,
+      "pass": false,
+      "queue_counter_available": false,
+      "queue_counter_delta": {},
+      "queue_counter_increased": false,
+      "queue_counter_reset": false,
+      "queue_error_delta": null,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": false,
+      "queue_id": 2,
+      "receiver_throughput_mbps": 34.3
+    }
+  },
+  "cleanup_error": "Could not restore original emergency mode: timed out",
+  "configured_queue_minimums_mbps": {
+    "emergency": 20.0,
+    "public": 10.0,
+    "rescue": 30.0
+  },
+  "controller_initial_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": {
+      "algorithm": "dijkstra",
+      "candidate_paths": [
+        [
+          1
+        ]
+      ],
+      "candidate_utilization": 0.0,
+      "destination_dpid": "0000000000000001",
+      "equal_path_count": 1,
+      "fabric_max_utilization": 3.830665218944854e-06,
+      "fallback_used": false,
+      "reason": "normal conditions; one shortest path",
+      "source_dpid": "0000000000000001",
+      "stats_valid": true
+    },
+    "latest_sample_time_monotonic": 1504.259671265,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.33541689599997,
+        "dst_utilization": 3.824825196509048e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.337135015000058,
+        "src_utilization": 3.820476237855946e-06
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.335157866000145,
+        "dst_utilization": 3.82233420105953e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.337135015000058,
+        "src_utilization": 2.8653571783919594e-06
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.3282587040000635,
+        "dst_utilization": 3.83371279076441e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.33541689599997,
+        "src_utilization": 3.824825196509048e-06
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.3282587040000635,
+        "dst_utilization": 3.83371279076441e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.335157866000145,
+        "src_utilization": 3.82233420105953e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.332254130000138,
+        "dst_utilization": 3.825915919713061e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.33541689599997,
+        "src_utilization": 3.824825196509048e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.327882832000114,
+        "dst_utilization": 3.82763296077328e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.335157866000145,
+        "src_utilization": 3.82233420105953e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.332254130000138,
+        "dst_utilization": 3.825915919713061e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.3282587040000635,
+        "src_utilization": 3.83371279076441e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.327882832000114,
+        "dst_utilization": 2.87072472057996e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.3282587040000635,
+        "src_utilization": 3.83371279076441e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 4.327882832000114,
+        "dst_utilization": 2.87072472057996e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.332254130000138,
+        "src_utilization": 3.825915919713061e-06
+      }
+    ],
+    "max_utilization": 3.83371279076441e-06,
+    "max_utilization_sample_time_monotonic": 1504.259295393,
+    "qos_enabled": true,
+    "routing_algorithm": "hybrid",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "duration_seconds": 20,
+  "emergency_on": {
+    "emergency_mode": "ON"
+  },
+  "finished_utc": "2026-12-02T17:29:12.505408+00:00",
+  "offered_rate_per_class": "50M",
+  "original_emergency_mode": "OFF",
+  "queue_counter_deltas": {},
+  "queue_counter_regressions": {},
+  "queue_error_policy": "any nonzero queue-error delta fails validation",
+  "queue_stats_after": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "queue-stats",
+      "s1",
+      "1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 4 queues\n  port 1 queue 0: bytes=39611100, pkts=26521, errors=0, duration=1001469635.3795967296s\n  port 1 queue 1: bytes=104935824, pkts=69402, errors=0, duration=1001469635.3795967296s\n  port 1 queue 2: bytes=68992560, pkts=45630, errors=0, duration=1001469635.3795967296s\n  port 1 queue 3: bytes=33347160, pkts=22055, errors=0, duration=1001469635.3795967296s\n"
+  },
+  "queue_stats_before": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "queue-stats",
+      "s1",
+      "1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 4 queues\n  port 1 queue 0: bytes=19430, pkts=311, errors=0, duration=1001469610.3614967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=1001469610.3614967296s\n  port 1 queue 2: bytes=0, pkts=0, errors=0, duration=1001469610.3614967296s\n  port 1 queue 3: bytes=0, pkts=0, errors=0, duration=1001469610.3614967296s\n"
+  },
+  "s1_flow_dump": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "dump-flows",
+      "s1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=314.361s, table=0, n_packets=474, n_bytes=28440, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a57e, duration=2.669s, table=0, n_packets=33, n_bytes=49896, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1\n cookie=0xd15a5701, duration=1.958s, table=0, n_packets=20059, n_bytes=30329208, idle_timeout=300, priority=100,udp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1,tp_src=39295,tp_dst=5203 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0x0, duration=314.375s, table=0, n_packets=51, n_bytes=2142, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=314.375s, table=0, n_packets=6133, n_bytes=8440094, priority=0 actions=CONTROLLER:65535\n"
+  },
+  "shared_egress": "s1 port 1 (s1-eth1)",
+  "started_utc": "2026-12-02T17:28:34.252093+00:00",
+  "status": "NOT DEMONSTRATED",
+  "traffic": {
+    "emergency": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5001\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.2 port 49908 connected with 10.0.0.1 port 5001\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0089 sec  97.0 MBytes  40.7 Mbits/sec\n[  1] Sent 69203 datagrams\n[  5] WARNING: did not receive ack of last datagram after 10 tries.\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 0.404,
+        "loss_percent": 0.0,
+        "lost_datagrams": 0,
+        "received_mbps": 40.7,
+        "total_datagrams": 69202
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5001\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 49908\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-20.0184 sec  97.0 MBytes  40.7 Mbits/sec   0.404 ms 0/69202 (0%)\n[  1] 0.0000-20.0184 sec  40 datagrams received out-of-order\n[  5] WARNING: ack of last datagram failed.\n"
+    },
+    "public": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5203\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.3 port 39295 connected with 10.0.0.1 port 5203\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0208 sec  53.2 MBytes  22.3 Mbits/sec\n[  1] Sent 37916 datagrams\n[  5] WARNING: did not receive ack of last datagram after 10 tries.\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 1.16,
+        "loss_percent": 8.6,
+        "lost_datagrams": 3245,
+        "received_mbps": 20.4,
+        "total_datagrams": 37915
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5203\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-20.0275 sec  48.6 MBytes  20.4 Mbits/sec   1.160 ms 3245/37915 (8.6%)\n[  1] 0.0000-20.0275 sec  1732 datagrams received out-of-order\n[  5] WARNING: ack of last datagram failed.\n[  2] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  2] 0.0000-0.9535 sec   158 KBytes  1.36 Mbits/sec  14.837 ms 37806/37916 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  3] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  3] 0.0000-0.0024 sec  2.87 KBytes  9.91 Mbits/sec    -nan ms 37920/37922 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  4] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  4] 0.0000-0.0027 sec  2.87 KBytes  8.62 Mbits/sec    -nan ms 37926/37928 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  5] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  5] 0.0000-0.0030 sec  2.87 KBytes  7.92 Mbits/sec    -nan ms 37930/37932 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  6] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  6] 0.0000-0.0028 sec  2.87 KBytes  8.31 Mbits/sec    -nan ms 37934/37936 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  7] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  7] 0.0000-0.0018 sec  2.87 KBytes  13.2 Mbits/sec    -nan ms 37938/37940 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  8] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  8] 0.0000-0.0020 sec  2.87 KBytes  11.7 Mbits/sec    -nan ms 37943/37945 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  9] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  9] 0.0000-0.0078 sec  2.87 KBytes  3.00 Mbits/sec    -nan ms 37952/37954 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 10] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 10] 0.0000-0.0004 sec  2.87 KBytes  64.8 Mbits/sec    -nan ms 37960/37962 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 11] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 11] 0.0000-0.0060 sec  2.87 KBytes  3.89 Mbits/sec    -nan ms 37966/37968 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 12] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 12] 0.0000-0.0092 sec  2.87 KBytes  2.57 Mbits/sec    -nan ms 37972/37974 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 13] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 13] 0.0000-0.0003 sec  2.87 KBytes  81.7 Mbits/sec    -nan ms 37978/37980 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 14] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 14] 0.0000-0.0034 sec  2.87 KBytes  6.99 Mbits/sec    -nan ms 37983/37985 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 15] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 15] 0.0000-0.0058 sec  4.31 KBytes  6.07 Mbits/sec  819.005 ms 37986/37989 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 16] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 16] 0.0000-0.0085 sec  4.31 KBytes  4.16 Mbits/sec  818.976 ms 37991/37994 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 17] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 17] 0.0000-0.0100 sec  4.31 KBytes  3.52 Mbits/sec  818.816 ms 37997/38000 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 18] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 18] 0.0000-0.0070 sec  2.87 KBytes  3.37 Mbits/sec    -nan ms 38003/38005 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 19] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 19] 0.0000-0.0074 sec  2.87 KBytes  3.16 Mbits/sec    -nan ms 38011/38013 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 20] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 20] 0.0000-0.0020 sec  2.87 KBytes  11.9 Mbits/sec    -nan ms 38017/38019 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 21] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 21] 0.0000-0.0051 sec  2.87 KBytes  4.59 Mbits/sec    -nan ms 38022/38024 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 22] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 22] 0.0000-0.0059 sec  4.31 KBytes  5.96 Mbits/sec  819.051 ms 38026/38029 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 23] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 23] 0.0000-0.0029 sec  2.87 KBytes  8.25 Mbits/sec    -nan ms 38031/38033 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 24] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 24] 0.0000-0.0031 sec  2.87 KBytes  7.59 Mbits/sec    -nan ms 38035/38037 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 25] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 25] 0.0000-0.0060 sec  4.31 KBytes  5.86 Mbits/sec  818.986 ms 38039/38042 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 26] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 39295\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 26] 0.0000-0.0018 sec  2.87 KBytes  13.4 Mbits/sec    -nan ms 38044/38046 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n"
+    },
+    "rescue": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5204\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.5 port 49357 connected with 10.0.0.1 port 5204\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0050 sec  89.9 MBytes  37.7 Mbits/sec\n[  1] Sent 64150 datagrams\n[  5] WARNING: did not receive ack of last datagram after 10 tries.\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 0.641,
+        "loss_percent": 9.0,
+        "lost_datagrams": 5786,
+        "received_mbps": 34.3,
+        "total_datagrams": 64149
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5204\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-20.0208 sec  81.8 MBytes  34.3 Mbits/sec   0.641 ms 5786/64149 (9%)\n[  1] 0.0000-20.0208 sec  1660 datagrams received out-of-order\n[  5] WARNING: ack of last datagram failed.\n[  2] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  2] 0.0000-0.0086 sec  4.31 KBytes  4.11 Mbits/sec  817.115 ms 64150/64153 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  3] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  3] 0.0000-0.0050 sec  2.87 KBytes  4.72 Mbits/sec    -nan ms 64156/64158 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  4] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  4] 0.0000-0.0078 sec  2.87 KBytes  3.03 Mbits/sec    -nan ms 64161/64163 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  5] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  5] 0.0000-0.0067 sec  2.87 KBytes  3.52 Mbits/sec    -nan ms 64167/64169 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  6] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  6] 0.0000-0.0070 sec  4.31 KBytes  5.07 Mbits/sec  817.083 ms 64170/64173 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  7] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  7] 0.0000-0.0049 sec  2.87 KBytes  4.85 Mbits/sec    -nan ms 64175/64177 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  8] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  8] 0.0000-0.0052 sec  2.87 KBytes  4.49 Mbits/sec    -nan ms 64179/64181 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  9] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  9] 0.0000-0.0015 sec  2.87 KBytes  15.5 Mbits/sec    -nan ms 64183/64185 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 10] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 10] 0.0000-0.0010 sec  2.87 KBytes  22.8 Mbits/sec    -nan ms 64187/64189 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 11] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 11] 0.0000-0.0088 sec  4.31 KBytes  4.00 Mbits/sec  816.967 ms 64191/64194 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 12] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 12] 0.0000-0.0097 sec  4.31 KBytes  3.63 Mbits/sec  816.938 ms 64196/64199 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 13] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 13] 0.0000-0.0061 sec  2.87 KBytes  3.89 Mbits/sec    -nan ms 64204/64206 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 14] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 14] 0.0000-0.0060 sec  2.87 KBytes  3.92 Mbits/sec    -nan ms 64303/64305 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 15] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 49357\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 15] 0.0000-0.0079 sec  2.87 KBytes  2.99 Mbits/sec    -nan ms 64310/64312 (1e+02%)\n"
+    }
+  },
+  "traffic_destination": "h1 / 10.0.0.1"
+}

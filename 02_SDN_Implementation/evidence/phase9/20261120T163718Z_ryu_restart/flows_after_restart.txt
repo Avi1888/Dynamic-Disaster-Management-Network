@@ -1,0 +1,30 @@
+===== s1 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.687s, table=0, n_packets=426, n_bytes=25560, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.677s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.677s, table=0, n_packets=2, n_bytes=140, priority=0 actions=CONTROLLER:65535
+===== s2 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.688s, table=0, n_packets=425, n_bytes=25500, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.688s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.688s, table=0, n_packets=144, n_bytes=7524, priority=0 actions=CONTROLLER:65535
+===== s3 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.698s, table=0, n_packets=638, n_bytes=38280, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.684s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.684s, table=0, n_packets=144, n_bytes=7524, priority=0 actions=CONTROLLER:65535
+===== s4 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.714s, table=0, n_packets=639, n_bytes=38340, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.720s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.720s, table=0, n_packets=431, n_bytes=22502, priority=0 actions=CONTROLLER:65535
+===== s5 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.714s, table=0, n_packets=213, n_bytes=12780, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.724s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.724s, table=0, n_packets=144, n_bytes=7524, priority=0 actions=CONTROLLER:65535
+===== s6 =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=282.720s, table=0, n_packets=638, n_bytes=38280, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0x0, duration=282.702s, table=0, n_packets=0, n_bytes=0, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=282.702s, table=0, n_packets=431, n_bytes=22502, priority=0 actions=CONTROLLER:65535

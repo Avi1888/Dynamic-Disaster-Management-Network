@@ -1,0 +1,150 @@
+{
+  "flows": {
+    "s1": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s1"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.421s, table=0, n_packets=7087, n_bytes=425220, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=60.401s, table=0, n_packets=279, n_bytes=11718, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.401s, table=0, n_packets=132, n_bytes=11984, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s2": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s2"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.432s, table=0, n_packets=7086, n_bytes=425160, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=58.217s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:1\n cookie=0x0, duration=60.416s, table=0, n_packets=173, n_bytes=7266, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.416s, table=0, n_packets=2471, n_bytes=132186, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s3": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s3"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.443s, table=0, n_packets=10634, n_bytes=638040, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=60.443s, table=0, n_packets=253, n_bytes=10626, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.443s, table=0, n_packets=2533, n_bytes=138262, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s4": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s4"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.460s, table=0, n_packets=10630, n_bytes=637800, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=60.466s, table=0, n_packets=400, n_bytes=16800, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.466s, table=0, n_packets=7316, n_bytes=387052, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s5": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.463s, table=0, n_packets=3544, n_bytes=212640, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=57.935s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:07 actions=output:1\n cookie=0x0, duration=60.457s, table=0, n_packets=193, n_bytes=8106, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.457s, table=0, n_packets=2455, n_bytes=130618, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s6": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s6"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=60.471s, table=0, n_packets=10629, n_bytes=637740, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=60.475s, table=0, n_packets=398, n_bytes=16716, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=60.475s, table=0, n_packets=7309, n_bytes=386366, priority=0 actions=CONTROLLER:65535\n"
+    }
+  },
+  "queues": {
+    "s1": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s1"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 20 queues\n  port 4 queue 0: bytes=388860, pkts=6924, errors=0, duration=999650617.4250967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 4 queue 2: bytes=2744, pkts=28, errors=0, duration=999650617.4250967296s\n  port 4 queue 3: bytes=5782, pkts=59, errors=0, duration=999650617.4250967296s\n  port 1 queue 0: bytes=387116, pkts=6898, errors=0, duration=999650617.4250967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 1 queue 2: bytes=1960, pkts=20, errors=0, duration=999650617.4250967296s\n  port 1 queue 3: bytes=4900, pkts=50, errors=0, duration=999650617.4250967296s\n  port 2 queue 0: bytes=388572, pkts=6918, errors=0, duration=999650617.4250967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 2 queue 2: bytes=4998, pkts=51, errors=0, duration=999650617.4250967296s\n  port 2 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 5 queue 0: bytes=389046, pkts=6936, errors=0, duration=999650617.4250967296s\n  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 5 queue 2: bytes=5194, pkts=53, errors=0, duration=999650617.4250967296s\n  port 5 queue 3: bytes=6370, pkts=65, errors=0, duration=999650617.4250967296s\n  port 3 queue 0: bytes=388712, pkts=6916, errors=0, duration=999650617.4250967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4250967296s\n  port 3 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4250967296s\n  port 3 queue 3: bytes=3430, pkts=35, errors=0, duration=999650617.4250967296s\n"
+    },
+    "s2": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s2"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 1 queue 0: bytes=390014, pkts=6929, errors=0, duration=999650617.4261967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n  port 1 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4261967296s\n  port 1 queue 3: bytes=3332, pkts=34, errors=0, duration=999650617.4261967296s\n  port 4 queue 0: bytes=389224, pkts=6926, errors=0, duration=999650617.4261967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n  port 4 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4261967296s\n  port 4 queue 3: bytes=3038, pkts=31, errors=0, duration=999650617.4261967296s\n  port 2 queue 0: bytes=219206, pkts=3671, errors=0, duration=999650617.4261967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n  port 2 queue 2: bytes=2744, pkts=28, errors=0, duration=999650617.4261967296s\n  port 2 queue 3: bytes=6272, pkts=64, errors=0, duration=999650617.4261967296s\n  port 3 queue 0: bytes=388254, pkts=6902, errors=0, duration=999650617.4261967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n  port 3 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n  port 3 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4261967296s\n"
+    },
+    "s3": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s3"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 4 queue 0: bytes=389210, pkts=6931, errors=0, duration=999650617.4275967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4275967296s\n  port 4 queue 2: bytes=1568, pkts=16, errors=0, duration=999650617.4275967296s\n  port 4 queue 3: bytes=4116, pkts=42, errors=0, duration=999650617.4275967296s\n  port 1 queue 0: bytes=389888, pkts=6936, errors=0, duration=999650617.4275967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4275967296s\n  port 1 queue 2: bytes=5194, pkts=53, errors=0, duration=999650617.4275967296s\n  port 1 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4275967296s\n  port 2 queue 0: bytes=222170, pkts=3710, errors=0, duration=999650617.4275967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4275967296s\n  port 2 queue 2: bytes=4606, pkts=47, errors=0, duration=999650617.4275967296s\n  port 2 queue 3: bytes=4802, pkts=49, errors=0, duration=999650617.4275967296s\n  port 3 queue 0: bytes=388948, pkts=6921, errors=0, duration=999650617.4275967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4275967296s\n  port 3 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4275967296s\n  port 3 queue 3: bytes=3626, pkts=37, errors=0, duration=999650617.4275967296s\n"
+    },
+    "s4": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s4"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 20 queues\n  port 4 queue 0: bytes=560, pkts=8, errors=0, duration=999650617.4282967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 4 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 4 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 1 queue 0: bytes=389010, pkts=6922, errors=0, duration=999650617.4282967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 1 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4282967296s\n  port 1 queue 3: bytes=3626, pkts=37, errors=0, duration=999650617.4282967296s\n  port 2 queue 0: bytes=490, pkts=7, errors=0, duration=999650617.4282967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 2 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 2 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 5 queue 0: bytes=387176, pkts=6889, errors=0, duration=999650617.4282967296s\n  port 5 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 5 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 5 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 3 queue 0: bytes=216554, pkts=3619, errors=0, duration=999650617.4282967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4282967296s\n  port 3 queue 2: bytes=1568, pkts=16, errors=0, duration=999650617.4282967296s\n  port 3 queue 3: bytes=3626, pkts=37, errors=0, duration=999650617.4282967296s\n"
+    },
+    "s5": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 4 queue 0: bytes=386756, pkts=6883, errors=0, duration=999650617.4292967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 4 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 4 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 1 queue 0: bytes=388408, pkts=6919, errors=0, duration=999650617.4292967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 1 queue 2: bytes=1568, pkts=16, errors=0, duration=999650617.4292967296s\n  port 1 queue 3: bytes=3822, pkts=39, errors=0, duration=999650617.4292967296s\n  port 2 queue 0: bytes=216556, pkts=3613, errors=0, duration=999650617.4292967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 2 queue 2: bytes=1176, pkts=12, errors=0, duration=999650617.4292967296s\n  port 2 queue 3: bytes=3528, pkts=36, errors=0, duration=999650617.4292967296s\n  port 3 queue 0: bytes=386826, pkts=6884, errors=0, duration=999650617.4292967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 3 queue 2: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n  port 3 queue 3: bytes=0, pkts=0, errors=0, duration=999650617.4292967296s\n"
+    },
+    "s6": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "queue-stats",
+        "s6"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 16 queues\n  port 1 queue 0: bytes=389220, pkts=6931, errors=0, duration=999650618.3299967296s\n  port 1 queue 1: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 1 queue 2: bytes=1568, pkts=16, errors=0, duration=999650618.3299967296s\n  port 1 queue 3: bytes=4116, pkts=42, errors=0, duration=999650618.3299967296s\n  port 4 queue 0: bytes=560, pkts=8, errors=0, duration=999650618.3299967296s\n  port 4 queue 1: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 4 queue 2: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 4 queue 3: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 2 queue 0: bytes=216466, pkts=3610, errors=0, duration=999650618.3299967296s\n  port 2 queue 1: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 2 queue 2: bytes=1176, pkts=12, errors=0, duration=999650618.3299967296s\n  port 2 queue 3: bytes=3332, pkts=34, errors=0, duration=999650618.3299967296s\n  port 3 queue 0: bytes=490, pkts=7, errors=0, duration=999650618.3299967296s\n  port 3 queue 1: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 3 queue 2: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n  port 3 queue 3: bytes=0, pkts=0, errors=0, duration=999650618.3299967296s\n"
+    }
+  }
+}

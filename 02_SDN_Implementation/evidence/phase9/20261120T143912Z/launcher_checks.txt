@@ -1,0 +1,7 @@
+﻿Phase 9 launcher diagnostics and fixes
+Initial bash scripts/start_controller.sh failed because CRLF line endings corrupted Bash parsing.
+Initial bash -n scripts/run_topology.sh failed at the continued SDN_QOS_* list for the same CRLF reason.
+Direct ryu-manager launch initially failed with ModuleNotFoundError: No module named 'controller' because the implementation root was not on Python's import path.
+Minimal fixes inside 02_SDN_Implementation/: normalize line endings in scripts/start_controller.sh and scripts/run_topology.sh; export the current implementation root in PYTHONPATH in scripts/start_controller.sh.
+After fixes, bash -n scripts/start_controller.sh and bash -n scripts/run_topology.sh both exited successfully.
+The controller then started successfully through scripts/start_controller.sh.

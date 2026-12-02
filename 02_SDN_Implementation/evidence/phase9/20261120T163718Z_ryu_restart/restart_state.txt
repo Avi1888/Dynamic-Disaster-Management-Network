@@ -1,0 +1,7 @@
+timestamp_utc=20261120T163718Z
+old_ryu_pid=6620
+mininet_pid=5187
+old_command=absent
+mininet_command=python3 topology/disaster_topology.py
+new_ryu_pid=6675
+log_file=evidence/phase9/20261120T163718Z_ryu_restart/ryu.log

@@ -1,0 +1,480 @@
+{
+  "background_destination": "srv1",
+  "baseline_link_sample": {
+    "elapsed_seconds": 5.0,
+    "measured_bps": 383.9845397072631,
+    "port": 4,
+    "sample_age_seconds": 0.0,
+    "switch": "s2",
+    "tx_bytes_after": 287626,
+    "tx_bytes_before": 287386,
+    "utilization": 3.839845397072631e-06
+  },
+  "baseline_route": {
+    "flow_entries": {
+      "s2": "cookie=0xd15a5701, duration=2.279s, table=0, n_packets=179, n_bytes=270648, idle_timeout=300, priority=100,udp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:4",
+      "s5": "cookie=0xd15a5701, duration=2.300s, table=0, n_packets=181, n_bytes=273672, idle_timeout=300, priority=100,udp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:4",
+      "s6": "cookie=0xd15a5701, duration=2.308s, table=0, n_packets=181, n_bytes=273672, idle_timeout=300, priority=100,udp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:1"
+    },
+    "flow_tables": {
+      "s2": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=49.261s, table=0, n_packets=111, n_bytes=6660, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=2.296s, table=0, n_packets=2, n_bytes=212, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02 actions=output:1\n cookie=0xd15a5701, duration=2.279s, table=0, n_packets=179, n_bytes=270648, idle_timeout=300, priority=100,udp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0x0, duration=49.264s, table=0, n_packets=1, n_bytes=42, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=49.264s, table=0, n_packets=165, n_bytes=16078, priority=0 actions=CONTROLLER:65535",
+      "s4": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=49.270s, table=0, n_packets=151, n_bytes=9060, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=49.270s, table=0, n_packets=1, n_bytes=42, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=49.270s, table=0, n_packets=164, n_bytes=13140, priority=0 actions=CONTROLLER:65535",
+      "s5": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=49.282s, table=0, n_packets=112, n_bytes=6720, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=2.317s, table=0, n_packets=2, n_bytes=212, idle_timeout=300, priority=100,in_port=4,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02 actions=output:2\n cookie=0xd15a5701, duration=2.300s, table=0, n_packets=181, n_bytes=273672, idle_timeout=300, priority=100,udp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0x0, duration=49.276s, table=0, n_packets=1, n_bytes=42, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=49.276s, table=0, n_packets=163, n_bytes=13054, priority=0 actions=CONTROLLER:65535",
+      "s6": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=49.294s, table=0, n_packets=112, n_bytes=6720, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=2.325s, table=0, n_packets=1, n_bytes=170, idle_timeout=300, priority=100,in_port=1,dl_src=00:00:00:00:00:08,dl_dst=00:00:00:00:00:02 actions=output:4\n cookie=0xd15a5701, duration=2.308s, table=0, n_packets=181, n_bytes=273672, idle_timeout=300, priority=100,udp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:08,nw_src=10.0.0.4,nw_dst=10.0.0.8,tp_src=47528,tp_dst=60991 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0x0, duration=49.298s, table=0, n_packets=2, n_bytes=84, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=49.298s, table=0, n_packets=162, n_bytes=12964, priority=0 actions=CONTROLLER:65535"
+    },
+    "path": [
+      "s2",
+      "s5",
+      "s6"
+    ],
+    "s2_egress_port": 4,
+    "udp_destination_port": 60991
+  },
+  "controller_baseline_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 5971.098821763,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.617215424000278,
+        "dst_utilization": 1.1643360976733212e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.612292482000157,
+        "src_utilization": 1.2766459620251143e-05
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.609775611000259,
+        "dst_utilization": 8.297344742395692e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.612292482000157,
+        "src_utilization": 1.5160170799048232e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.615989787000217,
+        "dst_utilization": 6.218140258501631e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.617215424000278,
+        "src_utilization": 1.7225794321742288e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.615989787000217,
+        "dst_utilization": 4.942624308039758e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.609775611000259,
+        "src_utilization": 4.946493981043586e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.612823433000813,
+        "dst_utilization": 7.180827136970331e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.617215424000278,
+        "src_utilization": 1.8342280990744102e-05
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.619888013000491,
+        "dst_utilization": 4.944657515906709e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.609775611000259,
+        "src_utilization": 1.7392511094637124e-05
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.612823433000813,
+        "dst_utilization": 3.829774473050843e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.615989787000217,
+        "src_utilization": 3.985987345193353e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.619888013000491,
+        "dst_utilization": 4.944657515906709e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.615989787000217,
+        "src_utilization": 3.826547851385619e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 4.619888013000491,
+        "dst_utilization": 3.828121947798743e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.612823433000813,
+        "src_utilization": 4.946792027690673e-06
+      }
+    ],
+    "max_utilization": 1.8342280990744102e-05,
+    "max_utilization_sample_time_monotonic": 5971.09138195,
+    "qos_enabled": true,
+    "routing_algorithm": "congestion",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "controller_config": {
+    "algorithm": "congestion",
+    "congestion_weight": 10.0,
+    "link_capacity_bps": 100000000,
+    "route_invalidation_change_threshold": 0.3,
+    "stats_interval_seconds": 5.0,
+    "stats_max_age_seconds": 15.0
+  },
+  "controller_freshness_note": "Confirm the Ryu terminal reports usable=18/18 and no missing/stale fallback for the post-load S2-to-S6 route.",
+  "controller_loaded_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 6006.48042523,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 8.416116848000456,
+        "dst_utilization": 0.005190078684835793,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.2717619790000754,
+        "src_utilization": 6.999491507940605e-06
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.269136355000228,
+        "dst_utilization": 4.823075580372307e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 3.2717619790000754,
+        "src_utilization": 6.999491507940605e-06
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.2720788249998805,
+        "dst_utilization": 3.7327193741989088e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 8.416116848000456,
+        "src_utilization": 0.7870494693432538
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.2720788249998805,
+        "dst_utilization": 0.00031053114593856425,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 3.269136355000228,
+        "src_utilization": 2.8004954982806945e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.2693153860000166,
+        "dst_utilization": 5.90854842545302e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 8.416116848000456,
+        "src_utilization": 0.0070857283064267125
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.272253985000134,
+        "dst_utilization": 4.82091253321668e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.269136355000228,
+        "src_utilization": 7.0012387457017365e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.2693153860000166,
+        "dst_utilization": 0.0005444571885938499,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.2720788249998805,
+        "src_utilization": 0.026719147446458424
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.272253985000134,
+        "dst_utilization": 2.799239535416137e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 3.2720788249998805,
+        "src_utilization": 0.0005916360208105271
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 3.272253985000134,
+        "dst_utilization": 0.0005915726218179436,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.2693153860000166,
+        "src_utilization": 3.8872029114822505e-06
+      }
+    ],
+    "max_utilization": 0.7870494693432538,
+    "max_utilization_sample_time_monotonic": 6001.333444737,
+    "qos_enabled": true,
+    "routing_algorithm": "congestion",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "controller_ready_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 5971.098821763,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.6153075339998395,
+        "dst_utilization": 1.1643360976733212e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.610384591999718,
+        "src_utilization": 1.2766459620251143e-05
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.6078677209998204,
+        "dst_utilization": 8.297344742395692e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.610384591999718,
+        "src_utilization": 1.5160170799048232e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.614081896999778,
+        "dst_utilization": 6.218140258501631e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.6153075339998395,
+        "src_utilization": 1.7225794321742288e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.614081896999778,
+        "dst_utilization": 4.942624308039758e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.6078677209998204,
+        "src_utilization": 4.946493981043586e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.610915543000374,
+        "dst_utilization": 7.180827136970331e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.6153075339998395,
+        "src_utilization": 1.8342280990744102e-05
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.617980123000052,
+        "dst_utilization": 4.944657515906709e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.6078677209998204,
+        "src_utilization": 1.7392511094637124e-05
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.610915543000374,
+        "dst_utilization": 3.829774473050843e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.614081896999778,
+        "src_utilization": 3.985987345193353e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.617980123000052,
+        "dst_utilization": 4.944657515906709e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.614081896999778,
+        "src_utilization": 3.826547851385619e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 4.617980123000052,
+        "dst_utilization": 3.828121947798743e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.610915543000374,
+        "src_utilization": 4.946792027690673e-06
+      }
+    ],
+    "max_utilization": 1.8342280990744102e-05,
+    "max_utilization_sample_time_monotonic": 5971.09138195,
+    "qos_enabled": true,
+    "routing_algorithm": "congestion",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "error": "RuntimeError: measured utilization 0.562 did not reach the 0.70 validation target",
+  "evidence_dir": "/mnt/c/Users/tanvi/Downloads/Member2_SDN_Repair_Package/member2-fixed/02_SDN_Implementation/evidence/phase9/20261202T184301256055Z_congestion_reroute",
+  "finished_utc": "2026-12-02T18:43:35.791050+00:00",
+  "link_settings_changed": false,
+  "load": {
+    "destination": "srv1",
+    "destination_ip": "10.0.0.7",
+    "duration_seconds": 40,
+    "expected_s2_egress_port": 4,
+    "offered_rate": "75M",
+    "s2_flow": {
+      "entry": "cookie=0xd15a5701, duration=0.140s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, priority=100,udp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:07,nw_src=10.0.0.4,nw_dst=10.0.0.7,tp_src=45009,tp_dst=60992 actions=set_field:0->ip_dscp,set_queue:3,output:4",
+      "in_port": 2,
+      "out_port": 4
+    },
+    "source": "h2",
+    "udp_port": 60992
+  },
+  "loaded_link_sample": {
+    "elapsed_seconds": 5.0,
+    "measured_bps": 56155448.80622627,
+    "meets_target": false,
+    "port": 4,
+    "sample_age_seconds": 0.0,
+    "switch": "s2",
+    "tx_bytes_after": 55203206,
+    "tx_bytes_before": 20104910,
+    "utilization": 0.5615544880622627
+  },
+  "ovs_link_capacities": {
+    "s2-eth3": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s2-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s4-eth2": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s4-eth5": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s5-eth2": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s5-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s6-eth3": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s6-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    }
+  },
+  "route_probes": [
+    {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.8, UDP port 60991\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.4 port 47528 connected with 10.0.0.8 port 60991\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-2.0192 sec   260 KBytes  1.05 Mbits/sec\n[  1] Sent 182 datagrams\n[  1] Server Report:\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-1.9944 sec   260 KBytes  1.07 Mbits/sec   0.000 ms 0/181 (0%)\n",
+      "client_returncode": 0,
+      "port": 60991
+    }
+  ],
+  "selected_link": {
+    "egress_interface": "s2-eth4",
+    "egress_port": 4,
+    "from": "s2",
+    "to": "s5"
+  },
+  "started_utc": "2026-12-02T18:43:01.263370+00:00",
+  "status": "NOT DEMONSTRATED",
+  "traffic_shaping_changed": false,
+  "validation_target_note": "0.70 is a conservative measurement target, not a congestion-mode route cutoff; congestion routing uses the configured continuous cost.",
+  "validation_target_utilization": 0.7
+}

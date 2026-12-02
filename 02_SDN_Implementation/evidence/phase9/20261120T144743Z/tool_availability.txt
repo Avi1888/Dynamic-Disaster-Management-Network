@@ -1,0 +1,8 @@
+﻿Phase 9 continuation tool availability
+Observed in Ubuntu WSL on 2026-11-20:
+iperf3: not found.
+iperf: /usr/bin/iperf.
+ovs-vsctl: /usr/bin/ovs-vsctl.
+ovs-ofctl: /usr/bin/ovs-ofctl.
+mn: /usr/bin/mn.
+No package installation was attempted.

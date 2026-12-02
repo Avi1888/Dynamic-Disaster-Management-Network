@@ -1,0 +1,5 @@
+﻿Phase 9 live topology validation status
+The user approved sudo for this test session. WSL nevertheless reports interactive sudo authentication is required; no sudo password was supplied or bypassed.
+The Mininet topology launcher was not run. The OVS DB was not read or modified by the test session.
+Therefore NOT TESTED: topology construction, host IP/interface verification, 9-link and STP state, host discovery, connectivity, routing-mode comparisons, flow tables, QoS queues/enforcement, emergency flow installation/counters, link failover/restoration, iperf performance, and Mininet cleanup.
+No topology, OVS bridges, or network interfaces were changed by the validation session.

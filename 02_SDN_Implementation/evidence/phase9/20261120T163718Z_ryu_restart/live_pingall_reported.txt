@@ -1,0 +1,15 @@
+Phase 9 live connectivity result
+===============================
+
+Result reported by the user from the existing Mininet session after the
+Ryu-only restart:
+
+0% packet loss (56/56 received)
+All eight hosts reached all seven other hosts.
+
+Status: PASS for basic all-host topology connectivity.
+Source: user-reported latest `pingall` output; a raw terminal transcript and
+exact command timestamp were not supplied to this evidence folder.
+
+Related controller log: `ryu.log`.
+Related flow-table snapshot: `flows_after_restart.txt`.

@@ -1,0 +1,9 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0xd15a57e, duration=23.629s, table=0, n_packets=0, n_bytes=0, priority=300,udp,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=output:1
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=output:2
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.1,nw_dst=10.0.0.3 actions=output:3
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=output:1
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.2,nw_dst=10.0.0.3 actions=output:3
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.3,nw_dst=10.0.0.1 actions=output:1
+ cookie=0x0, duration=165.627s, table=0, n_packets=6, n_bytes=588, priority=100,ip,nw_src=10.0.0.3,nw_dst=10.0.0.2 actions=output:2
+ cookie=0x0, duration=165.626s, table=0, n_packets=24, n_bytes=1008, priority=10,arp actions=FLOOD
