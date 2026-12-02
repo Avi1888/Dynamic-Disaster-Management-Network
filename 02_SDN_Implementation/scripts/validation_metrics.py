@@ -52,12 +52,54 @@ def parse_ovs_queue_stats(output):
 
 
 def queue_counter_deltas(before, after):
-    """Return nonnegative per-queue counter deltas, omitting absent queues."""
+    """Return nonnegative per-queue counter deltas, omitting absent queues.
+
+    A counter reset would otherwise produce a negative delta. Clamping keeps
+    the documented return contract, while ``queue_counter_regressions`` lets a
+    validation caller reject the reset instead of treating it as fresh traffic.
+    """
     deltas = {}
     for queue_id, current in after.items():
         previous = before.get(queue_id, {"bytes": 0, "packets": 0, "errors": 0})
         deltas[queue_id] = {
-            key: current[key] - previous.get(key, 0)
+            key: max(0, current[key] - previous.get(key, 0))
             for key in ("bytes", "packets", "errors")
         }
     return deltas
+
+
+def queue_counter_regressions(before, after):
+    """Return queue IDs and counter names that decreased between samples."""
+    regressions = {}
+    for queue_id, current in after.items():
+        previous = before.get(queue_id, {})
+        changed = [
+            key for key in ("bytes", "packets", "errors")
+            if key in previous and current[key] < previous[key]
+        ]
+        if changed:
+            regressions[queue_id] = changed
+    return regressions
+
+
+def hybrid_decision_attribution(status):
+    """Extract route-scoped hybrid evidence from a /topology/status snapshot.
+
+    The fabric-wide maximum is retained for compatibility, but the candidate
+    utilization and candidate paths are what drove the hysteresis decision.
+    """
+    status = status if isinstance(status, dict) else {}
+    decision = status.get("hybrid_last_decision")
+    decision = decision if isinstance(decision, dict) else {}
+    return {
+        "max_utilization": status.get("max_utilization"),
+        "hybrid_congestion_active": status.get("hybrid_congestion_active"),
+        "candidate_utilization": decision.get("candidate_utilization"),
+        "fabric_max_utilization": decision.get("fabric_max_utilization"),
+        "candidate_paths": decision.get("candidate_paths"),
+        "algorithm": decision.get("algorithm"),
+        "reason": decision.get("reason"),
+        "fallback_used": decision.get("fallback_used"),
+        "source_dpid": decision.get("source_dpid"),
+        "destination_dpid": decision.get("destination_dpid"),
+    }

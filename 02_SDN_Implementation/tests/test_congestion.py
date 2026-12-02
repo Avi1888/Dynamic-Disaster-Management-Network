@@ -3,10 +3,12 @@
 import unittest
 
 from controller.congestion import (
+    candidate_path_utilization,
     congestion_change_is_significant,
     congestion_edge_cost,
     congestion_weighted_graph,
     fresh_edge_metrics,
+    path_utilization,
     sample_is_fresh,
     utilization_from_counters,
 )
@@ -133,6 +135,51 @@ class CongestionTests(unittest.TestCase):
         graph, ports = build_weighted_graph([1, 2, 3], [(1, 11, 2, 21, 1), (2, 22, 3, 31, 1)])
         route = dijkstra_shortest_path(graph, 1, 3)[0]
         self.assertEqual(path_to_port_rules(route, ports, 1, 1), [(1, 1, 11), (2, 21, 22), (3, 31, 1)])
+
+
+class PathUtilizationTests(unittest.TestCase):
+    def test_path_utilization_uses_only_edges_on_the_path(self):
+        metrics = {
+            (1, 2): {"utilization": .2},
+            (2, 4): {"utilization": .5},
+            (1, 3): {"utilization": .9},
+        }
+
+        self.assertEqual(path_utilization(metrics, [1, 2, 4]), .5)
+
+    def test_candidate_path_utilization_ignores_hot_unrelated_edge(self):
+        metrics = {
+            (1, 2): {"utilization": .2},
+            (2, 4): {"utilization": .3},
+            (1, 3): {"utilization": .25},
+            (3, 4): {"utilization": .3},
+            (5, 6): {"utilization": .95},
+        }
+
+        self.assertEqual(
+            candidate_path_utilization(metrics, [[1, 2, 4], [1, 3, 4]]), .3
+        )
+
+    def test_candidate_path_utilization_uses_max_across_candidate_paths(self):
+        metrics = {
+            (1, 2): {"utilization": .9},
+            (2, 4): {"utilization": .1},
+            (1, 3): {"utilization": .1},
+            (3, 4): {"utilization": .1},
+        }
+
+        self.assertEqual(
+            candidate_path_utilization(metrics, [[1, 2, 4], [1, 3, 4]]), .9
+        )
+
+    def test_candidate_path_utilization_missing_edge_returns_none(self):
+        metrics = {(1, 2): {"utilization": .2}}
+
+        self.assertIsNone(candidate_path_utilization(metrics, [[1, 2, 4]]))
+        self.assertIsNone(candidate_path_utilization(metrics, []))
+
+    def test_candidate_path_utilization_handles_trivial_path(self):
+        self.assertEqual(candidate_path_utilization({}, [[1]]), 0.0)
 
 
 if __name__ == "__main__":

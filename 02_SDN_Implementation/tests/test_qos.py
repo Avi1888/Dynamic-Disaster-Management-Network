@@ -94,12 +94,16 @@ class QosTests(unittest.TestCase):
         actions = build_forward_actions(FakeParser(), 7, None, 46)
         self.assertEqual([action.kind for action in actions], ["set_field", "output"])
 
-    def test_queue_disabled_keeps_dscp_classification_without_set_queue(self):
-        actions = build_forward_actions(
-            FakeParser(), 7, 2, 34, queue_enabled=False
+    def test_qos_disabled_actions_are_output_only_while_classification_remains(self):
+        traffic = classify_traffic("10.0.0.5", "10.0.0.7", 6, 1, 80)
+        self.assertEqual(
+            (traffic.name, traffic.queue_id, traffic.dscp), ("rescue", 2, 34)
         )
-        self.assertEqual([action.kind for action in actions], ["set_field", "output"])
-        self.assertEqual(actions[0].values["ip_dscp"], 34)
+        actions = build_forward_actions(
+            FakeParser(), 7, 2, 34, mark_dscp=False, queue_enabled=False
+        )
+        self.assertEqual([action.kind for action in actions], ["output"])
+        self.assertEqual(actions[0].values["port"], 7)
 
     def test_ipv4_dscp_fallback_match_includes_ipv4_ethertype(self):
         class IPv4:

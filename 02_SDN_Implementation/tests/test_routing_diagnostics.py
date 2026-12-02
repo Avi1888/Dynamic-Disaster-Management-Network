@@ -83,6 +83,8 @@ if importlib.util.find_spec("ryu") is None:
 
 from controller.emergency_controller import EmergencyRestController, EmergencySDNController
 from controller.fabric import FABRIC_LINKS, FABRIC_PORTS_BY_DPID, canonical_link
+from controller.hybrid import HybridRoutingPolicy
+from controller.routing import FlowPathSelector, build_weighted_graph
 
 
 def _discovered_directions(omitted=()):
@@ -96,6 +98,42 @@ def _discovered_directions(omitted=()):
         )
         if canonical_link(*direction) not in omitted
     )
+
+
+class _Action:
+    def __init__(self, kind, **values):
+        self.kind = kind
+        self.values = values
+
+
+class _ActionParser:
+    def OFPActionSetField(self, **values):
+        return _Action("set_field", **values)
+
+    def OFPActionSetQueue(self, queue_id):
+        return _Action("set_queue", queue_id=queue_id)
+
+    def OFPActionOutput(self, port):
+        return _Action("output", port=port)
+
+    def OFPInstructionActions(self, instruction_type, actions):
+        return SimpleNamespace(instruction_type=instruction_type, actions=actions)
+
+    def OFPFlowMod(self, **values):
+        return SimpleNamespace(**values)
+
+    def OFPMatch(self, **values):
+        return values
+
+
+class _Datapath:
+    def __init__(self, dpid=1):
+        self.id = dpid
+        self.ofproto_parser = _ActionParser()
+        self.ofproto = SimpleNamespace(OFPIT_APPLY_ACTIONS="apply-actions")
+
+    def send_msg(self, message):
+        raise AssertionError("unexpected direct send: %r" % (message,))
 
 
 def _controller():
@@ -122,7 +160,117 @@ def _diagnostic_payload(log_record):
     return json.loads(log_record.split("ROUTING_DIAGNOSTIC ", 1)[1])
 
 
+def _hybrid_controller():
+    controller = _controller()
+    controller.routing_algorithm = "hybrid"
+    controller.STATS_MAX_AGE = 2
+    controller.CONGESTION_WEIGHT = 10
+    controller.DEFAULT_LINK_WEIGHT = 1
+    controller.LINK_WEIGHTS = {}
+    controller.hybrid_policy = HybridRoutingPolicy(.70, .10)
+    controller.hybrid_last_decision = None
+    controller.flow_path_selector = FlowPathSelector()
+    controller.congestion_paths = {}
+    controller.port_stats = _fresh_fabric_samples(controller, .1, 9.5)
+    controller._weighted_network = lambda: build_weighted_graph(
+        controller.datapaths,
+        [
+            (src, src_port, dst, dst_port, 1)
+            for src, src_port, dst, dst_port in FABRIC_LINKS
+        ],
+    )
+    return controller
+
+
 class RoutingDiagnosticTests(unittest.TestCase):
+    def test_qos_disabled_forwarding_omits_dscp_and_queue_for_normal_and_emergency_flows(self):
+        controller = _controller()
+        controller.qos_enabled = False
+        controller.port_queues = {(1, 7): {1, 2, 3}}
+        controller._queue_warning_once = set()
+        datapath = _Datapath()
+        captured = []
+        controller._queue_flow_mod = lambda dp, flow_mod, transaction=None: captured.append(
+            (dp, flow_mod, transaction)
+        )
+
+        for priority, cookie, queue_id, dscp in (
+            (controller.NORMAL_PRIORITY, controller.NORMAL_COOKIE, 2, 34),
+            (controller.EMERGENCY_PRIORITY, controller.EMERGENCY_COOKIE, 1, 46),
+        ):
+            controller._add_flow(
+                datapath, priority, {"in_port": 1}, 7, cookie,
+                queue_id=queue_id, dscp=dscp,
+            )
+
+        self.assertEqual(len(captured), 2)
+        for _dp, flow_mod, transaction in captured:
+            self.assertIsNone(transaction)
+            actions = flow_mod.instructions[0].actions
+            self.assertEqual([action.kind for action in actions], ["output"])
+            self.assertEqual(actions[0].values["port"], 7)
+
+    def test_hybrid_ignores_hot_edge_outside_candidate_paths(self):
+        controller = _hybrid_controller()
+        destination_mac = "00:00:00:00:00:44"
+        controller.host_locations = {destination_mac: (4, 1, "10.0.0.6")}
+        controller.port_stats[(5, 4)] = {"utilization": .95, "time": 9.5}
+
+        with patch("controller.emergency_controller.time.monotonic", return_value=10):
+            rules, path, cost, path_count = controller._route_from_switch(
+                1, 1, destination_mac, ("flow", 1)
+            )
+
+        self.assertFalse(controller.hybrid_policy.congestion_active)
+        self.assertIn(path, ([1, 2, 4], [1, 3, 4]))
+        self.assertEqual(path_count, 2)
+        self.assertTrue(rules)
+        self.assertEqual(
+            controller.hybrid_last_decision["candidate_utilization"], .1
+        )
+        self.assertEqual(
+            controller.hybrid_last_decision["fabric_max_utilization"], .95
+        )
+
+    def test_hybrid_hot_candidate_edge_enters_congestion_and_avoids_it(self):
+        controller = _hybrid_controller()
+        destination_mac = "00:00:00:00:00:66"
+        controller.host_locations = {destination_mac: (6, 1, "10.0.0.8")}
+        controller.port_stats[(1, 5)] = {"utilization": .9, "time": 9.5}
+        controller.port_stats[(3, 4)] = {"utilization": .9, "time": 9.5}
+
+        with patch("controller.emergency_controller.time.monotonic", return_value=10):
+            rules, path, cost, path_count = controller._route_from_switch(
+                1, 1, destination_mac, ("flow", 2)
+            )
+
+        self.assertTrue(controller.hybrid_policy.congestion_active)
+        self.assertNotEqual(path, [1, 3, 6])
+        self.assertEqual(path_count, 1)
+        self.assertTrue(rules)
+        self.assertEqual(
+            controller.hybrid_last_decision["candidate_utilization"], .9
+        )
+
+    def test_hybrid_falls_back_when_unrelated_active_edge_sample_is_missing(self):
+        controller = _hybrid_controller()
+        destination_mac = "00:00:00:00:00:44"
+        controller.host_locations = {destination_mac: (4, 1, "10.0.0.6")}
+        del controller.port_stats[(5, 4)]
+
+        with patch("controller.emergency_controller.time.monotonic", return_value=10):
+            rules, path, cost, path_count = controller._route_from_switch(
+                1, 1, destination_mac, ("flow", 3)
+            )
+
+        self.assertFalse(controller.hybrid_policy.congestion_active)
+        self.assertIn(path, ([1, 2, 4], [1, 3, 4]))
+        self.assertEqual(path_count, 2)
+        self.assertTrue(rules)
+        self.assertTrue(controller.hybrid_last_decision["fallback_used"])
+        self.assertFalse(controller.hybrid_last_decision["stats_valid"])
+        self.assertIsNone(controller.hybrid_last_decision["candidate_utilization"])
+
     def test_congestion_signature_tracks_only_fresh_fabric_egress_ports(self):
         controller = _controller()
         controller.STATS_MAX_AGE = 2
@@ -204,7 +352,8 @@ class RoutingDiagnosticTests(unittest.TestCase):
         response = app.topology_status(None)
         body = response.body.decode("utf-8") if isinstance(response.body, bytes) else response.body
         payload = json.loads(body)
-        self.assertEqual(response.status, 200)
+        # Ryu normalizes an integer status to its HTTP reason string.
+        self.assertIn(str(response.status), ("200", "200 OK"))
         self.assertEqual(response.content_type, "application/json")
         self.assertEqual(payload["active_directed_links"], 18)
         self.assertTrue(payload["hybrid_congestion_active"])

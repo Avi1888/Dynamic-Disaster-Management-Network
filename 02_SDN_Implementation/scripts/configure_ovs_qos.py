@@ -32,6 +32,16 @@ def _external_id_matches(output, key, value):
     return fields.get(key) == value
 
 
+def _external_id_value(output, key):
+    fields = {}
+    for item in output.strip().strip("{}").split(","):
+        if "=" not in item:
+            continue
+        field, field_value = item.split("=", 1)
+        fields[field.strip().strip('"')] = field_value.strip().strip('"')
+    return fields.get(key)
+
+
 def managed_rows(port):
     current = vsctl("get", "Port", port, "qos")
     match = UUID_RE.search(current)
@@ -48,6 +58,86 @@ def managed_rows(port):
         if _external_id_matches(queue_external_ids, "managed-by", OWNER) and _external_id_matches(queue_external_ids, "port", port):
             queue_ids.append(queue_uuid)
     return qos_uuid, queue_ids
+
+
+def _run_cleanup_command(args, description):
+    try:
+        subprocess.run(args, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except (OSError, subprocess.CalledProcessError) as exc:
+        detail = getattr(exc, "stderr", None) or str(exc)
+        raise RuntimeError(
+            "%s failed (%s); run this script with --cleanup --sweep to "
+            "remove remaining rows managed by %s" % (description, detail.strip(), OWNER)
+        ) from exc
+
+
+def _destroy_rows(qos_uuid, queue_uuids, detach_port=None):
+    args = ["ovs-vsctl"]
+    if detach_port is not None:
+        args.extend(("--", "--if-exists", "clear", "Port", detach_port, "qos"))
+    args.extend(("--", "--if-exists", "destroy", "QoS", qos_uuid))
+    for queue_uuid in queue_uuids:
+        args.extend(("--", "--if-exists", "destroy", "Queue", queue_uuid))
+    _run_cleanup_command(args, "removing previous managed QoS rows")
+
+
+def cleanup_port(port):
+    """Remove only the owned QoS/Queue rows attached to ``port``."""
+    qos_uuid, queue_uuids = managed_rows(port)
+    if qos_uuid is None:
+        return []
+    _destroy_rows(qos_uuid, queue_uuids, detach_port=port)
+    return [qos_uuid, *queue_uuids]
+
+
+def _owned_row_ids(table):
+    output = vsctl(
+        "--format=csv", "--data=bare", "--no-heading", "--columns=_uuid",
+        "find", table, "external_ids:managed-by=" + OWNER,
+    )
+    return [
+        line.strip().strip('"') for line in output.splitlines()
+        if UUID_RE.fullmatch(line.strip().strip('"'))
+    ]
+
+
+def _port_current_qos(port):
+    try:
+        current = vsctl("get", "Port", port, "qos")
+    except subprocess.CalledProcessError:
+        return None
+    match = UUID_RE.search(current)
+    return match.group(0) if match else None
+
+
+def sweep_managed_rows():
+    """Remove every QoS/Queue row marked as owned, including stale ports."""
+    qos_ids = _owned_row_ids("QoS")
+    queue_ids = _owned_row_ids("Queue")
+    cleared_ports = []
+    for qos_uuid in qos_ids:
+        external_ids = vsctl("get", "QoS", qos_uuid, "external_ids")
+        port = _external_id_value(external_ids, "port")
+        if port and _port_current_qos(port) == qos_uuid:
+            cleared_ports.append(port)
+    if not qos_ids and not queue_ids:
+        return {"qos": [], "queues": [], "cleared_ports": []}
+    try:
+        args = ["ovs-vsctl"]
+        for port in cleared_ports:
+            args.extend(("--", "--if-exists", "clear", "Port", port, "qos"))
+        for qos_uuid in qos_ids:
+            args.extend(("--", "--if-exists", "destroy", "QoS", qos_uuid))
+        for queue_uuid in queue_ids:
+            args.extend(("--", "--if-exists", "destroy", "Queue", queue_uuid))
+        subprocess.run(args, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except (OSError, subprocess.CalledProcessError) as exc:
+        detail = getattr(exc, "stderr", None) or str(exc)
+        raise RuntimeError(
+            "sweeping managed QoS/Queue rows failed (%s); retry after checking OVSDB"
+            % detail.strip()
+        ) from exc
+    return {"qos": qos_ids, "queues": queue_ids, "cleared_ports": cleared_ports}
 
 
 def configure_port(port, capacity_bps, queue_settings):
@@ -74,16 +164,71 @@ def configure_port(port, capacity_bps, queue_settings):
                  "--", "set", "Port", port, "qos=@qos"))
     subprocess.run(args, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     if old_qos:
-        cleanup = ["ovs-vsctl", "--", "destroy", "QoS", old_qos]
-        for queue_uuid in old_queues:
-            cleanup.extend(("--", "destroy", "Queue", queue_uuid))
-        subprocess.run(cleanup, check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        try:
+            _destroy_rows(old_qos, old_queues)
+        except RuntimeError as exc:
+            raise RuntimeError(
+                "configured %s but could not remove previous managed rows "
+                "QoS=%s queues=%s: %s"
+                % (port, old_qos, ",".join(old_queues) or "none", exc)
+            ) from exc
+
+
+def _cleanup(args):
+    failures = []
+    if args.sweep:
+        try:
+            swept = sweep_managed_rows()
+            print(
+                "Swept %d QoS and %d Queue rows managed by %s"
+                % (len(swept["qos"]), len(swept["queues"]), OWNER)
+            )
+        except (OSError, subprocess.CalledProcessError, RuntimeError) as exc:
+            detail = getattr(exc, "stderr", None) or str(exc)
+            failures.append(("*", detail.strip()))
+            print("QoS sweep failed: %s" % detail.strip(), file=sys.stderr)
+    for port in args.ports:
+        try:
+            removed = cleanup_port(port)
+            print(
+                "Removed %d managed QoS/Queue rows from %s"
+                % (len(removed), port)
+            )
+        except (OSError, subprocess.CalledProcessError, RuntimeError) as exc:
+            detail = getattr(exc, "stderr", None) or str(exc)
+            failures.append((port, detail.strip()))
+            print("QoS cleanup failed on %s: %s" % (port, detail.strip()), file=sys.stderr)
+    if failures:
+        print(
+            "QoS cleanup incomplete on %d target(s); no unrelated QoS rows were changed"
+            % len(failures),
+            file=sys.stderr,
+        )
+        return 1
+    return 0
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--ports", nargs="+", required=True, help="OVS switch data-port names, e.g. s1-eth4")
+    parser.add_argument(
+        "--ports", nargs="+", default=[],
+        help="OVS switch data-port names, e.g. s1-eth4",
+    )
+    parser.add_argument(
+        "--cleanup", action="store_true",
+        help="detach and destroy only rows managed by this setup",
+    )
+    parser.add_argument(
+        "--sweep", action="store_true",
+        help="with --cleanup, remove all owned rows including stale ports",
+    )
     args = parser.parse_args(argv)
+    if args.sweep and not args.cleanup:
+        parser.error("--sweep requires --cleanup")
+    if not args.cleanup and not args.ports:
+        parser.error("--ports is required unless --cleanup --sweep is used")
+    if args.cleanup:
+        return _cleanup(args)
     if os.environ.get("SDN_QOS_ENABLED", "1").strip().lower() in ("0", "false", "no", "off"):
         print("OVS QoS setup disabled by SDN_QOS_ENABLED")
         return 0

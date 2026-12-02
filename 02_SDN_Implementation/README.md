@@ -264,6 +264,15 @@ SDN_HYBRID_CONGESTION_THRESHOLD=0.75 SDN_HYBRID_HYSTERESIS=0.10 \
   SDN_ROUTING_ALGORITHM=hybrid bash scripts/start_controller.sh
 ```
 
+Hybrid entry/exit uses the maximum utilization on the candidate equal-cost
+paths for the current source and destination, not the fabric-wide maximum.
+Congestion on an unrelated link therefore does not trigger a route change, and
+congestion on every candidate path still does. When candidate paths disagree,
+the hottest candidate is used so a hot equal-cost sibling cannot leave the
+policy in ECMP. `GET /topology/status` keeps `max_utilization` for backward
+compatibility and adds `hybrid_last_decision` with the candidate paths and
+route-scoped utilization that drove the latest decision.
+
 If any active link has missing or stale utilization, hybrid does not trust a
 partial congestion view: it falls back to static ECMP if equal-cost paths
 exist, otherwise static Dijkstra, and logs `fallback=true` with the reason.
@@ -340,8 +349,14 @@ the current R1/H1 emergency path is local to S1 and exits through H1's host
 port; configuring only inter-switch ports would not queue that traffic. The
 setup owns and marks its rows in `external_ids`, replaces only its own prior
 configuration on repeat runs, and refuses to overwrite an unrelated QoS row.
-Unsupported ports produce a warning and topology startup continues; verify
-the configuration before relying on QoS. The controller queries each switch
+`scripts/configure_ovs_qos.py --cleanup --ports <ports>` detaches and destroys
+only those owned rows, while `--cleanup --sweep` also removes owned rows left
+on stale or renamed ports. The topology runs current-port cleanup on a
+QoS-disabled start and runs the owned-row sweep when it exits, before
+`net.stop()`, so interrupted or renamed runs are reconciled without touching
+unrelated QoS configuration. Unsupported ports produce a warning and topology
+startup continues; verify the configuration before relying on QoS. The
+controller queries each switch
 port's OpenFlow queue configuration and emits `set_queue` only for queue IDs
 confirmed on that egress port; otherwise it logs a warning and forwards with
 plain output (DSCP marking remains independent). You can disable setup and
@@ -364,6 +379,17 @@ The total minimum is 60 Mbps, below the configured 100 Mbps capacity. Set
 The setup validates positive capacity, valid per-queue min/max rates, and
 minimum-rate sum before changing OVSDB. The same settings can be passed through
 `scripts/run_topology.sh` to its `sudo` process.
+
+The topology waits for controller link/port discovery before opening the
+Mininet CLI. `SDN_STP_STARTUP_WAIT` controls that delay in seconds (default
+`30`); despite the historical name, OVS STP is disabled and the wait covers
+managed-broadcast and discovery readiness. `scripts/run_topology.sh` forwards
+the variable through `sudo`, and rejects non-numeric, negative, or non-finite
+values before launching. Set it only when the default needs adjustment:
+
+```bash
+SDN_STP_STARTUP_WAIT=5 bash scripts/run_topology.sh
+```
 
 For each IPv4 forwarding rule, the controller installs the class-specific
 DSCP set-field action (46, 34, or 0), then `set_queue:<id>`, immediately
@@ -451,9 +477,11 @@ py exec(open('scripts/hybrid_hysteresis_probe.py').read(), dict(globals(), net=n
 
 The probe generates temporary H1-to-H2 UDP load to reach at least 70%, the
 60%-to-70% band, and below 60%; a fresh flow triggers a policy decision in
-each phase. It records measured utilization and the controller's actual
-`hybrid_congestion_active` state. The exact boundary assertions at 70.0%,
-60.0%, and below 60.0% remain covered by `tests/test_hybrid.py`.
+each phase. It records measured utilization, the route-scoped candidate
+utilization and candidate paths from `hybrid_last_decision`, and the
+controller's actual `hybrid_congestion_active` state. The exact boundary
+assertions at 70.0%, 60.0%, and below 60.0% remain covered by
+`tests/test_hybrid.py`.
 
 **QoS throughput enforcement** (Ryu must have QoS enabled):
 
@@ -464,10 +492,13 @@ py exec(open('scripts/qos_enforcement_probe.py').read(), dict(globals(), net=net
 The probe concurrently offers 50 Mbps each from R1, R2, and P1 to H1, then
 records iperf2 receiver throughput/loss and queue 1/2/3 counter deltas on the
 shared S1-H1 egress. It checks receiver rates against 80% of the configured
-20/30/10 Mbps queue minimums, verifies matching `set_queue` flows, and restores
-the emergency mode that was active before the probe. This validates the configured minimum-rate
-behavior under the tested load; it is not a QoS-enabled-versus-disabled
-comparison.
+20/30/10 Mbps queue minimums, verifies matching `set_queue` flows, requires
+positive queue byte/packet growth with a **zero queue-error delta**, rejects
+failed/missing queue-stat captures and counter resets, and restores the
+emergency mode that was active before the probe. Each class record includes
+the error delta and the `any nonzero queue-error delta fails validation`
+policy outcome. This validates the configured minimum-rate behavior under the
+tested load; it is not a QoS-enabled-versus-disabled comparison.
 
 **S1-S2 failover and recovery** (this is disruptive because it temporarily
 brings one physical link down):

@@ -35,6 +35,7 @@ from controller.broadcast import (
     spanning_forest_edges,
 )
 from controller.congestion import (
+    candidate_path_utilization,
     congestion_change_is_significant,
     congestion_weighted_graph,
     fresh_edge_metrics,
@@ -140,6 +141,7 @@ class EmergencySDNController(app_manager.RyuApp):
         self.hybrid_policy = HybridRoutingPolicy(
             self.HYBRID_CONGESTION_THRESHOLD, self.HYBRID_HYSTERESIS
         )
+        self.hybrid_last_decision = None
         self.emergency_enabled = False
         self._pending_flow_mods = {}
         self._pending_barriers = {}
@@ -456,7 +458,7 @@ class EmergencySDNController(app_manager.RyuApp):
             output_port,
             queue_id,
             dscp,
-            mark_dscp=True,
+            mark_dscp=self.qos_enabled,
             queue_enabled=self.qos_enabled,
         )
 
@@ -1160,6 +1162,7 @@ class EmergencySDNController(app_manager.RyuApp):
             ),
             "latest_sample_time_monotonic": max(fresh_sample_times, default=None),
             "hybrid_congestion_active": self.hybrid_policy.congestion_active,
+            "hybrid_last_decision": getattr(self, "hybrid_last_decision", None),
             "hybrid_congestion_threshold": self.HYBRID_CONGESTION_THRESHOLD,
             "hybrid_exit_threshold": self.HYBRID_CONGESTION_THRESHOLD - self.HYBRID_HYSTERESIS,
             "stats_max_age_seconds": self.STATS_MAX_AGE,
@@ -1246,6 +1249,8 @@ class EmergencySDNController(app_manager.RyuApp):
         utilization_values = []
         stats_valid = False
         fallback_reason = None
+        fabric_max_utilization = None
+        route_utilization = None
         if self.routing_algorithm in ("congestion", "hybrid"):
             now = time.monotonic()
             edge_metrics, missing = fresh_edge_metrics(
@@ -1262,20 +1267,46 @@ class EmergencySDNController(app_manager.RyuApp):
             elif edge_metrics:
                 route_graph = congestion_weighted_graph(graph, edge_metrics, self.CONGESTION_WEIGHT)
                 utilization_values = [m["utilization"] for m in edge_metrics.values()]
+                fabric_max_utilization = max(utilization_values)
                 stats_valid = True
 
-        current_utilization = max(utilization_values) if utilization_values else None
+        if stats_valid:
+            route_utilization = candidate_path_utilization(edge_metrics, equal_paths)
+            if route_utilization is None:
+                stats_valid = False
+                fallback_reason = "candidate path lacks fresh utilization"
+
+        # Hybrid must react to the routes it can choose, not to unrelated links.
+        # Congestion mode keeps reporting the fabric maximum for diagnostics.
+        current_utilization = (
+            route_utilization
+            if self.routing_algorithm == "hybrid"
+            else fabric_max_utilization
+        )
         if self.routing_algorithm == "hybrid":
             selected_algorithm, decision_reason, fallback_used = self.hybrid_policy.select(
                 len(equal_paths), current_utilization, stats_valid
             )
             if fallback_used:
                 fallback_reason = decision_reason
+            self.hybrid_last_decision = {
+                "source_dpid": "%016x" % source_dpid,
+                "destination_dpid": "%016x" % destination_dpid,
+                "candidate_utilization": route_utilization,
+                "fabric_max_utilization": fabric_max_utilization,
+                "candidate_paths": [list(path) for path in equal_paths],
+                "equal_path_count": len(equal_paths),
+                "algorithm": selected_algorithm,
+                "reason": decision_reason,
+                "fallback_used": fallback_used,
+                "stats_valid": stats_valid,
+            }
             self.logger.info(
                 "HYBRID decision src_switch=%016x dst_switch=%016x algorithm=%s "
-                "utilization=%s reason=%s fallback=%s",
+                "utilization=%s fabric_max=%s reason=%s fallback=%s",
                 source_dpid, destination_dpid, selected_algorithm.upper(),
                 "unavailable" if current_utilization is None else "%.4f" % current_utilization,
+                "unavailable" if fabric_max_utilization is None else "%.4f" % fabric_max_utilization,
                 decision_reason, fallback_used,
             )
 

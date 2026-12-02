@@ -284,3 +284,22 @@ but a cleanup path is not a substitute for verifying the final link state.
    making bandwidth-enforcement claims.
 6. Verify the live environment's Ryu/Mininet/OVS versions and perform a clean
    startup on the target machine.
+
+## Current runtime note (2026-12-02)
+
+A live read-only check found two Ryu processes sharing ports 6653 and 8080.
+PID 6411 owns the six established OpenFlow switch sessions and reports
+6 switches/9 physical links/18 directed links. PID 7707 has no switch sessions
+and reports an empty topology. Requests to the shared REST port can reach
+either process, explaining the intermittent empty /topology/status result.
+This is a duplicate-process state issue, not a failure of switch registration
+in the connected controller.
+
+scripts/start_controller.sh now serializes project starts with flock and
+refuses to start if either controller port is already listening. Regression
+tests cover all guard paths. The launcher was run against the current listeners
+and safely refused; neither Ryu process nor Mininet was stopped. Direct
+ryu-manager launches bypass the guard. The existing duplicate should be
+reconciled by the session owner when it is safe to stop the stale controller.
+Full details and exact observations are saved in
+evidence/phase9/20261202T1517Z_duplicate_ryu/observation.md.

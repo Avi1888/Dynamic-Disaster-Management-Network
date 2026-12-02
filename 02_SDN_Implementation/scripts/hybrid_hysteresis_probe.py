@@ -18,10 +18,13 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import subprocess
+import sys
 import time
 from urllib.request import Request, urlopen
 
 ROOT = Path.cwd()
+sys.path.insert(0, str(ROOT))
+from scripts.validation_metrics import hybrid_decision_attribution
 STAMP = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 OUT = ROOT / "evidence" / "phase9" / (STAMP + "_hybrid_hysteresis_probe")
 OUT.mkdir(parents=True, exist_ok=False)
@@ -192,6 +195,8 @@ def run_probe(net):
                 "offered_rate": rate,
                 "measured_utilization_before_trigger": measured.get("max_utilization"),
                 "measured_utilization_after_trigger": after_decision.get("max_utilization"),
+                "hybrid_decision_before_trigger": hybrid_decision_attribution(measured),
+                "hybrid_decision_after_trigger": hybrid_decision_attribution(after_decision),
                 "usable_utilization_ports": after_decision.get("usable_utilization_ports"),
                 "expected_congestion_active": expected_active,
                 "actual_congestion_active": actual_active,

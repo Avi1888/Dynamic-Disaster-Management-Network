@@ -75,6 +75,48 @@ def fresh_edge_metrics(
     return metrics, missing
 
 
+def path_utilization(edge_metrics, path):
+    """Return the maximum utilization on a directed path, or None if unknown.
+
+    A one-node path has no edges and therefore no utilization. A missing or
+    invalid metric on any path edge returns None so callers can retain the
+    safe static fallback instead of treating an unknown edge as idle.
+    """
+    if path is None:
+        return None
+    if len(path) < 2:
+        return 0.0
+    values = []
+    for left, right in zip(path, path[1:]):
+        metrics = edge_metrics.get((left, right))
+        if not metrics:
+            return None
+        utilization = metrics.get("utilization")
+        if not _finite_number(utilization) or utilization < 0:
+            return None
+        values.append(utilization)
+    return max(values)
+
+
+def candidate_path_utilization(edge_metrics, candidate_paths):
+    """Return utilization scoped to the candidate routes for one decision.
+
+    The maximum over all equal-cost candidate path edges is used so that a hot
+    sibling path still triggers congestion routing. Edges outside the candidates
+    are ignored, which prevents an unrelated fabric link from moving the
+    hysteresis state. Returns None if coverage is insufficient.
+    """
+    if not candidate_paths:
+        return None
+    maxima = []
+    for path in candidate_paths:
+        value = path_utilization(edge_metrics, path)
+        if value is None:
+            return None
+        maxima.append(value)
+    return max(maxima)
+
+
 def congestion_change_is_significant(previous, current, threshold):
     """Detect changed measurement coverage or utilization beyond a threshold."""
     if threshold < 0:

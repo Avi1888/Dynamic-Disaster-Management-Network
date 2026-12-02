@@ -10,6 +10,7 @@ from mininet.net import Mininet
 from mininet.node import OVSSwitch, RemoteController
 from mininet.topo import Topo
 from pathlib import Path
+import math
 import os
 import subprocess
 import sys
@@ -65,7 +66,24 @@ class DisasterTopology(Topo):
             )
 
 
+def _startup_wait_seconds(value):
+    """Parse the discovery wait with a clear error for invalid values."""
+    try:
+        seconds = float(value)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("SDN_STP_STARTUP_WAIT must be a non-negative number of seconds") from exc
+    if not math.isfinite(seconds) or seconds < 0:
+        raise ValueError("SDN_STP_STARTUP_WAIT must be a non-negative number of seconds")
+    return seconds
+
+
 def main():
+    try:
+        startup_wait = _startup_wait_seconds(
+            os.environ.get("SDN_STP_STARTUP_WAIT", "30")
+        )
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
     net = Mininet(
         topo=DisasterTopology(),
         controller=None,
@@ -81,6 +99,30 @@ def main():
     )
     net.build()
     net.start()
+    data_ports = [
+        intf.name
+        for switch in net.switches
+        for port_no, intf in switch.intfs.items()
+        if port_no != 0 and intf.name != "lo"
+    ]
+    qos_script = Path(__file__).resolve().parents[1] / "scripts" / "configure_ovs_qos.py"
+
+    def cleanup_managed_qos(sweep=False):
+        command = [sys.executable, str(qos_script), "--cleanup"]
+        if sweep:
+            command.append("--sweep")
+        command.extend(("--ports", *data_ports))
+        try:
+            result = subprocess.run(command)
+        except OSError as exc:
+            print("WARNING: could not run OVS QoS cleanup: %s" % exc)
+            return
+        if result.returncode:
+            print(
+                "WARNING: OVS QoS cleanup was incomplete; only rows marked "
+                "managed-by=ddmn-phase7 were targeted."
+            )
+
     try:
         configured = disable_ovs_stp(
             [switch.name for switch in net.switches], subprocess.run
@@ -88,24 +130,22 @@ def main():
         print("Explicitly disabled OVS STP; controller-managed broadcast tree is required on: %s" % ", ".join(configured))
         # Allow controller link discovery and port-state inventory to settle
         # before any host traffic is generated at the CLI.
-        time.sleep(float(os.environ.get("SDN_STP_STARTUP_WAIT", "30")))
+        time.sleep(startup_wait)
         print("Six-switch disaster topology running: S1-S6, H1/H2, R1/R2, P1/P2, Srv1/Srv2.")
         if os.environ.get("SDN_QOS_ENABLED", "1").strip().lower() not in ("0", "false", "no", "off"):
-            data_ports = [
-                intf.name
-                for switch in net.switches
-                for port_no, intf in switch.intfs.items()
-                if port_no != 0 and intf.name != "lo"
-            ]
-            qos_script = Path(__file__).resolve().parents[1] / "scripts" / "configure_ovs_qos.py"
             result = subprocess.run([sys.executable, str(qos_script), "--ports", *data_ports])
             if result.returncode:
                 print("WARNING: OVS QoS setup was incomplete; inspect the messages above and verify queues before relying on queue actions.")
         else:
-            print("OVS QoS setup disabled by SDN_QOS_ENABLED.")
+            print("OVS QoS setup disabled by SDN_QOS_ENABLED; removing prior managed rows.")
+            cleanup_managed_qos()
         print("At the Mininet prompt, use: nodes; net; dump; pingall")
         CLI(net)
     finally:
+        # Clean up while the bridges/ports still exist. The sweep also removes
+        # owned rows left on ports from interrupted or renamed runs. Ownership
+        # markers keep unrelated QoS configuration untouched.
+        cleanup_managed_qos(sweep=True)
         net.stop()
 
 
