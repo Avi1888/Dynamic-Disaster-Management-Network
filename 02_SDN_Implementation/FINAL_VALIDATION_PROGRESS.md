@@ -1,5 +1,10 @@
 # Member 2 final validation progress
 
+> Historical engineering log. Its dated snapshots and earlier "Remaining"
+> checklists are not current status. The final controlled validation is
+> recorded in `MEMBER_2_HANDOFF.md` under "Final controlled live-validation
+> record (2026-12-03)".
+
 Branch observed: `sdn-implementation`. Scope: `02_SDN_Implementation/` only.
 No commit or push was made.
 
@@ -343,7 +348,7 @@ Dec. 2 evidence exists. Older failures and results remain historical records.
 - Windows Python 3.12.10 regression run:
   `python -B -m pytest -p no:cacheprovider -q tests` — **201 passed**.
   `TEMP`, `TMP`, and `TMPDIR` used the external
-  `C:\Users\Mahati\sdn-member2-test-temp` directory. Launcher test helpers use
+  `%USERPROFILE%\sdn-member2-test-temp` directory. Launcher test helpers use
   installed Git Bash on Windows. No result file was written by the run.
 - All 56 Python files passed AST parsing; all 83 JSON files parsed.
 - Added a configurable `SDN_CONTROLLER_LOCK_FILE` override for launcher tests;

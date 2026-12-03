@@ -1,47 +1,43 @@
-# Member 2 SDN standalone handoff — December 3, 2026
+# Member 2 SDN handoff — December 3, 2026
 
-This ZIP contains a standalone extracted project at `02_SDN_Implementation`.
-It is not the repair overlay described in the legacy notes below. The overlay's
-`apply_fixes.py`, pinned source checkout, and `member2-fixed` output directory
-are not included. Do not run those legacy commands against this project.
+This document originated with a standalone extracted package and has been
+reconciled for the independent Git workspace described above. It is not the
+repair overlay described in the legacy notes below. Do not run those legacy
+commands against this project.
 
-## Use this standalone implementation
+## Use this independent Git workspace
 
-1. Keep this folder separate from both older GitHub branches. This project is
-   not a Git repository; do not initialize or connect it during review.
-2. For the offline regression suite on Windows, open PowerShell in
-   `02_SDN_Implementation` and run:
+The active workspace is the Git checkout on branch
+`member2-final-implementation`. Do not follow the legacy overlay workflow
+below. The current implementation, setup instructions, and final validation
+evidence are in this directory; `MEMBER_2_HANDOFF.md` is the current source of
+truth.
 
-   ```powershell
-   $testTemp = Join-Path $env:USERPROFILE 'sdn-member2-test-temp'
-   New-Item -ItemType Directory -Force -Path $testTemp | Out-Null
-   $env:TEMP = $testTemp
-   $env:TMP = $testTemp
-   $env:TMPDIR = $testTemp
-   python -B -m pytest -p no:cacheprovider -q tests
-   ```
+- Controller dependencies are installed in an isolated Python 3.9.25
+  environment. Install `requirements.txt` there, then run
+  `python scripts/patch_ryu_eventlet_compat.py` and verify with
+  `ryu-manager --version`. The version/source-checked adapter restores the
+  Eventlet WSGI compatibility Ryu 4.34 expects. Do not apply it to system
+  Python or another environment without reviewing the target environment.
+- Final automated regression: 218 passed with 8 dependency deprecation
+  warnings; focused live-probe tests: 6 passed. Compileall used an isolated
+  cache under `/tmp`; `git diff --check` passed.
+- Final live ECMP, failover, flow-expiry/emergency, and repeat-lifecycle
+  results are recorded in `MEMBER_2_HANDOFF.md` and under
+  `evidence/final_live/20261203T112027.955830Z_ecmp/`,
+  `evidence/final_live/20261203T112127.686625Z_failover/`,
+  `evidence/final_live/20261203T112423Z_flow_expiry_emergency/`, and
+  `evidence/final_live/20261203T113744Z_repeat_lifecycle/`. Failover restored
+  successfully but lost 7/176 packets; it is not lossless. Internal selector
+  and congestion state was not directly exposed by the live API.
+- The final lifecycle left OVS running and verified no project bridges,
+  QoS/Queue rows, project processes, or listeners on 6653/8080. Do not run
+  `mn -c` or broad process cleanup. Any future live link/QoS test needs its
+  own controlled validation window and evidence capture.
 
-   Git for Windows Bash is required for the launcher tests. The tests select
-   `C:\Program Files\Git\bin\bash.exe` when available. The verified run used
-   Python 3.12.10 and passed 201 tests.
-3. Live operation requires the documented Linux/WSL environment: Python 3.9,
-   Ryu 4.34, Mininet, Open vSwitch, iperf2, `ss`, and `flock`. See the setup
-   section in `README.md`; `requirements.txt` pins Ryu only.
-4. Use separate Linux terminals in this directory. Start the controller with
-   `SDN_ROUTING_ALGORITHM=dijkstra bash scripts/start_controller.sh`, then
-   start the topology with `bash scripts/run_topology.sh`. The topology
-   launcher uses sudo and changes local OVS/network state; first verify this is
-   a disposable, idle environment and that ports 6653 and 8080 are free.
-5. Confirm six connected switches and 18 directed links using
-   `curl -fsS http://127.0.0.1:8080/topology/status`. Do not run the live
-   congestion, hybrid, QoS, or link-recovery probes against a shared network.
-   The link-recovery probe deliberately takes S1-S2 down temporarily.
-6. The Dec. 2 live probe evidence is already in `evidence/phase9/`. A fresh
-   ECMP live run remains pending; see `MEMBER_2_HANDOFF.md` and the ECMP
-   instructions in `README.md` for the flow diversity procedure.
-7. For a later handoff to Member 1, review this standalone folder first, then
-   place it on a separate third branch only after the repository and branch
-   target are explicitly agreed. This runbook performs no Git operations.
+Use the README Installation section for fresh environment setup and launcher
+commands. The Windows ZIP instructions and external overlay workflow below
+are historical and do not describe this Git workspace.
 
 ## Legacy external overlay notes (not included; do not follow)
 

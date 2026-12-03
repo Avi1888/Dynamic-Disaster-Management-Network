@@ -433,6 +433,11 @@ class EmergencySDNController(app_manager.RyuApp):
                 )
             ],
             idle_timeout=idle_timeout,
+            flags=(
+                ofproto.OFPFF_SEND_FLOW_REM
+                if cookie == self.NORMAL_COOKIE and idle_timeout > 0
+                else 0
+            ),
         )
         self._queue_flow_mod(datapath, flow_mod, transaction)
 
@@ -493,6 +498,105 @@ class EmergencySDNController(app_manager.RyuApp):
             transaction["errors"].append(error)
         self.logger.error("%s", format_openflow_error(msg.datapath.id, msg))
 
+    @staticmethod
+    def _flow_match_fields(match):
+        """Return normalized OpenFlow match fields for event correlation."""
+        if isinstance(match, dict):
+            return match
+        items = getattr(match, "items", None)
+        if items is None:
+            return None
+        try:
+            return dict(items())
+        except (TypeError, ValueError):
+            return None
+
+    @set_ev_cls(ofp_event.EventOFPFlowRemoved, MAIN_DISPATCHER)
+    def flow_removed_handler(self, ev):
+        """Retire one learned flow and its path state after switch removal.
+
+        Correlation uses the exact normal-flow cookie, table, priority,
+        datapath, and match. Emergency-cookie and untracked rules are ignored.
+        """
+        msg = ev.msg
+        if getattr(msg, "cookie", None) != self.NORMAL_COOKIE:
+            return
+        if getattr(msg, "table_id", 0) != 0:
+            return
+        removed_fields = self._flow_match_fields(getattr(msg, "match", None))
+        if removed_fields is None:
+            self.logger.debug("Ignoring normal FlowRemoved with an unreadable match")
+            return
+
+        datapath_id = getattr(getattr(msg, "datapath", None), "id", None)
+        priority = getattr(msg, "priority", None)
+        matched_key = None
+        matched_record = None
+        matched_rule = None
+        for flow_key, record in list(self.normal_flow_records.items()):
+            for rule in record.get("rules", ()):
+                rule_dpid, _in_port, _out_port, rule_match, rule_priority = rule
+                if (
+                    rule_dpid == datapath_id
+                    and rule_priority == priority
+                    and self._flow_match_fields(rule_match) == removed_fields
+                ):
+                    matched_key = flow_key
+                    matched_record = record
+                    matched_rule = rule
+                    break
+            if matched_key is not None:
+                break
+
+        if matched_key is None:
+            self.logger.debug(
+                "Ignoring unknown or duplicate normal FlowRemoved cookie=%s switch=%s priority=%s",
+                msg.cookie, datapath_id, priority,
+            )
+            return
+
+        # Pop before sending deletes so resulting FlowRemoved notifications are
+        # duplicates and safely find no controller-side record.
+        self.normal_flow_records.pop(matched_key, None)
+        self.flow_path_selector.forget(matched_key)
+        self.congestion_paths.pop(matched_key, None)
+
+        # A path is installed on every switch. Remove its remaining exact rules
+        # to prevent a new route from colliding with stale downstream entries.
+        for rule in matched_record.get("rules", ()):
+            if rule is matched_rule:
+                continue
+            rule_dpid, _in_port, _out_port, rule_match, rule_priority = rule
+            datapath = self.datapaths.get(rule_dpid)
+            if datapath is None:
+                continue
+            parser, ofproto = datapath.ofproto_parser, datapath.ofproto
+            delete = parser.OFPFlowMod(
+                datapath=datapath,
+                cookie=self.NORMAL_COOKIE,
+                cookie_mask=0xFFFFFFFFFFFFFFFF,
+                table_id=0,
+                command=ofproto.OFPFC_DELETE_STRICT,
+                out_port=ofproto.OFPP_ANY,
+                out_group=ofproto.OFPG_ANY,
+                priority=rule_priority,
+                match=rule_match,
+            )
+            try:
+                datapath.send_msg(delete)
+            except Exception as exc:
+                self.logger.warning(
+                    "Could not remove stale normal flow rule on %016x after expiry: %s",
+                    rule_dpid, exc,
+                )
+
+        self.logger.debug(
+            "Retired expired normal flow key=%s path=%s reason=%s",
+            matched_key,
+            matched_record.get("path"),
+            getattr(msg, "reason", "unknown"),
+        )
+
     @set_ev_cls(ofp_event.EventOFPBarrierReply, MAIN_DISPATCHER)
     def barrier_reply_handler(self, ev):
         msg = ev.msg
@@ -505,23 +609,30 @@ class EmergencySDNController(app_manager.RyuApp):
     @set_ev_cls(ofp_event.EventOFPStateChange, [MAIN_DISPATCHER, DEAD_DISPATCHER])
     def datapath_state_change_handler(self, ev):
         datapath = ev.datapath
+        datapath_id = getattr(datapath, "id", None)
+        if datapath_id is None:
+            self.logger.warning(
+                "Ignoring datapath state change without an ID (state=%s)",
+                ev.state,
+            )
+            return
         if ev.state == MAIN_DISPATCHER:
             for port in (getattr(datapath, "ports", None) or {}).values():
                 self._record_port_availability(datapath.id, port, datapath.ofproto)
             self._refresh_effective_blocked_ports(datapath.id)
         elif ev.state == DEAD_DISPATCHER:
-            removed_links = self.link_registry.remove_switch(datapath.id)
-            self.datapaths.pop(datapath.id, None)
-            self.mac_to_port.pop(datapath.id, None)
-            self.blocked_ports.pop(datapath.id, None)
-            self.port_status_unavailable.pop(datapath.id, None)
-            self.port_status_known.pop(datapath.id, None)
-            self.topology_unavailable_ports.pop(datapath.id, None)
-            for key in [key for key in self.port_queues if key[0] == datapath.id]:
+            removed_links = self.link_registry.remove_switch(datapath_id)
+            self.datapaths.pop(datapath_id, None)
+            self.mac_to_port.pop(datapath_id, None)
+            self.blocked_ports.pop(datapath_id, None)
+            self.port_status_unavailable.pop(datapath_id, None)
+            self.port_status_known.pop(datapath_id, None)
+            self.topology_unavailable_ports.pop(datapath_id, None)
+            for key in [key for key in self.port_queues if key[0] == datapath_id]:
                 self.port_queues.pop(key, None)
-            for key in [key for key in self._queue_request_xids if key[0] == datapath.id]:
+            for key in [key for key in self._queue_request_xids if key[0] == datapath_id]:
                 self._queue_request_xids.pop(key, None)
-            for key in [key for key in self._stats_baselines if key[0] == datapath.id]:
+            for key in [key for key in self._stats_baselines if key[0] == datapath_id]:
                 self._stats_baselines.pop(key, None)
                 self.port_stats.pop(key, None)
                 self._congestion_signature.pop(key, None)
@@ -531,18 +642,18 @@ class EmergencySDNController(app_manager.RyuApp):
             stale_hosts = [
                 mac
                 for mac, location in self.host_locations.items()
-                if location[0] == datapath.id
+                if location[0] == datapath_id
             ]
             for mac in stale_hosts:
                 self._forget_host(mac)
             self.logger.warning(
                 "Switch %016x disconnected; removed %d directed link records and learned host locations",
-                datapath.id,
+                datapath_id,
                 len(removed_links),
             )
             self._topology_changed(
                 "switch disconnect", failed_links=removed_links,
-                failed_switches={datapath.id},
+                failed_switches={datapath_id},
             )
 
     @set_ev_cls(ofp_event.EventOFPPortStatus, MAIN_DISPATCHER)

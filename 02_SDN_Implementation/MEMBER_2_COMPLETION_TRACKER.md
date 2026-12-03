@@ -1,12 +1,16 @@
 # Member 2 Completion Tracker
 
+> Historical tracker from the standalone ZIP follow-up. For the current Git
+> workspace and final 2026-12-03 status, use `MEMBER_2_HANDOFF.md`. Older
+> baseline counts and pending items below are retained as historical records.
+
 Inspection date: 2026-12-03 (standalone ZIP follow-up)
 
 The Linux repository, branch, and commit below describe an earlier checkout
 used to prepare this tracker. They do not identify the current standalone ZIP,
 which has no Git metadata.
 
-Historical repository: `/home/mahati/SDN-Clean-Replacement/SDN-Push-Workspace`
+Historical repository: `$HOME/SDN-Clean-Replacement/SDN-Push-Workspace`
 
 Branch: `member2-completion`
 
@@ -59,7 +63,7 @@ installing packages:
 | Interpreter | Command | Result |
 |---|---|---:|
 | Base Python 3.14.9 | `python3 -m unittest discover -s tests` | **183 tests pass** |
-| `sdn-ryu` Python 3.9.25 | `/home/mahati/miniconda3/envs/sdn-ryu/bin/python -m unittest discover -s tests` | **183 tests pass** |
+| `sdn-ryu` Python 3.9.25 | `$HOME/miniconda3/envs/sdn-ryu/bin/python -m unittest discover -s tests` | **183 tests pass** |
 | Base Python 3.14.9 | `python3 -m compileall -q controller topology scripts tests` | PASS |
 | Base shell | `bash -n scripts/run_topology.sh && bash -n scripts/start_controller.sh` | PASS |
 | Git | `git diff --check` | PASS |
@@ -648,7 +652,7 @@ as provenance for this ZIP. Current authoritative status is in
 
 - The complete Windows Python 3.12.10 suite passed: **201 passed** using Git
   Bash and `TEMP`, `TMP`, and `TMPDIR` pointed to
-  `C:\Users\Mahati\sdn-member2-test-temp` outside the project.
+  `%USERPROFILE%\sdn-member2-test-temp` outside the project.
 - All 56 Python files parsed and all 83 JSON files validated.
 - The launcher supports a test-only `SDN_CONTROLLER_LOCK_FILE` override; its
   default Linux lock path is unchanged. Launcher tests use a temporary lock

@@ -1,0 +1,60 @@
+Script started on 2026-12-03 11:38:37+00:00 [COMMAND="/usr/bin/python3 topology/disaster_topology.py" TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="80" LINES="24"]
+Explicitly disabled OVS STP; controller-managed broadcast tree is required on: s1, s2, s3, s4, s5, s6
+Six-switch disaster topology running: S1-S6, H1/H2, R1/R2, P1/P2, Srv1/Srv2.
+Configured HTB queues on s1-eth1 (capacity=100000000 bps)
+Configured HTB queues on s1-eth3 (capacity=100000000 bps)
+Configured HTB queues on s1-eth2 (capacity=100000000 bps)
+Configured HTB queues on s1-eth4 (capacity=100000000 bps)
+Configured HTB queues on s1-eth5 (capacity=100000000 bps)
+Configured HTB queues on s2-eth1 (capacity=100000000 bps)
+Configured HTB queues on s2-eth2 (capacity=100000000 bps)
+Configured HTB queues on s2-eth3 (capacity=100000000 bps)
+Configured HTB queues on s2-eth4 (capacity=100000000 bps)
+Configured HTB queues on s3-eth1 (capacity=100000000 bps)
+Configured HTB queues on s3-eth2 (capacity=100000000 bps)
+Configured HTB queues on s3-eth3 (capacity=100000000 bps)
+Configured HTB queues on s3-eth4 (capacity=100000000 bps)
+Configured HTB queues on s4-eth1 (capacity=100000000 bps)
+Configured HTB queues on s4-eth2 (capacity=100000000 bps)
+Configured HTB queues on s4-eth3 (capacity=100000000 bps)
+Configured HTB queues on s4-eth4 (capacity=100000000 bps)
+Configured HTB queues on s4-eth5 (capacity=100000000 bps)
+Configured HTB queues on s5-eth2 (capacity=100000000 bps)
+Configured HTB queues on s5-eth3 (capacity=100000000 bps)
+Configured HTB queues on s5-eth4 (capacity=100000000 bps)
+Configured HTB queues on s5-eth1 (capacity=100000000 bps)
+Configured HTB queues on s6-eth2 (capacity=100000000 bps)
+Configured HTB queues on s6-eth3 (capacity=100000000 bps)
+Configured HTB queues on s6-eth4 (capacity=100000000 bps)
+Configured HTB queues on s6-eth1 (capacity=100000000 bps)
+At the Mininet prompt, use: nodes; net; dump; pingall
+mininet> exit
+Swept 26 QoS and 78 Queue rows managed by ddmn-phase7
+Removed 0 managed QoS/Queue rows from s1-eth1
+Removed 0 managed QoS/Queue rows from s1-eth3
+Removed 0 managed QoS/Queue rows from s1-eth2
+Removed 0 managed QoS/Queue rows from s1-eth4
+Removed 0 managed QoS/Queue rows from s1-eth5
+Removed 0 managed QoS/Queue rows from s2-eth1
+Removed 0 managed QoS/Queue rows from s2-eth2
+Removed 0 managed QoS/Queue rows from s2-eth3
+Removed 0 managed QoS/Queue rows from s2-eth4
+Removed 0 managed QoS/Queue rows from s3-eth1
+Removed 0 managed QoS/Queue rows from s3-eth2
+Removed 0 managed QoS/Queue rows from s3-eth3
+Removed 0 managed QoS/Queue rows from s3-eth4
+Removed 0 managed QoS/Queue rows from s4-eth1
+Removed 0 managed QoS/Queue rows from s4-eth2
+Removed 0 managed QoS/Queue rows from s4-eth3
+Removed 0 managed QoS/Queue rows from s4-eth4
+Removed 0 managed QoS/Queue rows from s4-eth5
+Removed 0 managed QoS/Queue rows from s5-eth2
+Removed 0 managed QoS/Queue rows from s5-eth3
+Removed 0 managed QoS/Queue rows from s5-eth4
+Removed 0 managed QoS/Queue rows from s5-eth1
+Removed 0 managed QoS/Queue rows from s6-eth2
+Removed 0 managed QoS/Queue rows from s6-eth3
+Removed 0 managed QoS/Queue rows from s6-eth4
+Removed 0 managed QoS/Queue rows from s6-eth1
+
+Script done on 2026-12-03 11:40:13+00:00 [COMMAND_EXIT_CODE="0"]

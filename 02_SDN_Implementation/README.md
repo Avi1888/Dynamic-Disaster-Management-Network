@@ -7,44 +7,51 @@ implementation's assumptions and run procedure.
 
 ## Current implementation and validation status (2026-12-03)
 
-This section is the current summary. Older dated sections below are retained as
-audit history and may describe earlier code or earlier validation states.
+This is the current summary. Older dated sections below are retained as
+historical records; final controlled results and limitations are summarized
+in `MEMBER_2_HANDOFF.md`.
 
-- **Automated tests:** 201 passed on Windows Python 3.12.10 with Git Bash.
-  `TEMP`, `TMP`, and `TMPDIR` pointed to a dedicated directory outside this
-  project. All 56 Python files parse and all 83 JSON files validate.
+- **Automated tests:** 218 passed on WSL Python 3.9.25, with 8 dependency
+  deprecation warnings. Focused live-probe regression tests passed 6/6.
+  Compileall passed using an isolated `/tmp` bytecode cache and
+  `git diff --check` passed. Root-owned cache files encountered during the
+  default compile attempt were left untouched.
+- **Dependency setup:** Ryu 4.34 with Eventlet 0.40.4 was prepared in a separate
+  Python 3.9.25 environment using `scripts/patch_ryu_eventlet_compat.py`.
+  Ryu imports, `ryu-manager --version`, and the local WSGI response check
+  passed. The adapter is version/source checked; Ryu emitted a known
+  ungreened-RLock warning at controller startup. See Installation below.
 - **Dijkstra:** implementation and earlier live baseline forwarding evidence
-  are available; no fresh live run was made for this handoff update.
-- **ECMP:** implementation and tests pass. The unit test verifies that distinct
-  H2-to-Srv2 UDP flow tuples map to both equal-cost S2 egress ports. Post-fix
-  live per-flow diversity still needs a new archived run; the earlier
-  observation has no raw flow output.
-- **Congestion-aware:** the Dec. 2 live probe records a load-induced route
-  change from S2-S4-S6 to S2-S5-S6 with fresh utilization above 70%.
-- **Hybrid:** the Dec. 2 live probe records passing entry, middle-band
-  persistence, and exit phases around the configured 70% / 60% thresholds.
-- **Emergency priority:** prior live evidence verifies REST ON/OFF, exact R1 to
-  H1 UDP/5001 classification, priority-300 forwarding, DSCP 46, queue 1, and
-  received traffic.
-- **QoS:** the Dec. 2 concurrent-load probe records emergency, rescue, and
-  public class throughput above their configured minima, matching queue flows,
-  counter increases, and zero queue-error deltas. This is evidence for that
-  tested setup; the default 100 Mbps capacity remains an assumption unless
-  configured/measured in Mininet.
-- **Failover/recovery:** the Dec. 2 API-based probe records zero loss across
-  56 directed host pairs after convergence in baseline, outage, and restored
-  phases. Older runtime-matrix failures are retained as historical results.
-  The latest probe does not measure transient packet loss during convergence.
-- **New validation tooling:** added a read-only `/topology/status` controller
-  endpoint, a live hybrid hysteresis probe, a receiver-throughput/queue-delta
-  QoS probe, and an API-based pairwise link-recovery probe. The latter three
-  have saved Dec. 2 live results. ECMP still needs new raw live flow evidence.
+  are available. The Dec. 3 final run focused on ECMP, failover, flow expiry,
+  and lifecycle, not a new Dijkstra comparison.
+- **ECMP:** live probe passed 10/10 TCP and 10/10 UDP flows. Both protocols
+  split 5/5 across S2-S4-S6 and S2-S5-S6; TCP succeeded on first attempts,
+  each flow remained consistent across hops, and counters increased. Evidence:
+  `evidence/final_live/20261203T112027.955830Z_ecmp/`.
+- **Congestion-aware and hybrid routing:** Dec. 2 live probes recorded
+  load-induced rerouting and hysteresis entry, persistence, and exit. Their
+  scope is the tested offered loads and threshold phases; see
+  `MEMBER_2_HANDOFF.md`.
+- **Emergency priority and QoS:** prior live tests verified the configured
+  emergency classification and queue actions/throughput under the tested load.
+  The Dec. 3 expiry test additionally observed that the priority-300 emergency
+  rule survived normal-flow expiry and was removed after emergency mode OFF.
+  These results do not imply a universal bandwidth guarantee.
+- **Failover/recovery:** the Dec. 3 continuous probe restored the link and
+  measured convergence, but lost 7 of 176 packets (3.97727% total; estimated
+  failure-window loss 3/91). It is not lossless. Evidence:
+  `evidence/final_live/20261203T112127.686625Z_failover/`.
+- **Flow expiry and lifecycle:** a normal H2-to-Srv2 flow expired and its
+  matching S2 rule disappeared; the emergency rule remained until OFF. Two
+  controlled controller/topology cycles shut down cleanly, with ports
+  6653/8080 released and no project bridges, QoS/Queue rows, or project
+  processes left. The OVS service remained running. Evidence paths and
+  internal-state limits are in `MEMBER_2_HANDOFF.md`.
 
-No live WSL changes were made during the Dec. 3 handoff audit. The live results
-above are saved evidence from Dec. 2, not tests performed in this audit. The
-Windows test interpreter is not the target WSL Python 3.9.25 environment.
-Current acceptance criteria and evidence locations are summarized in
-`MEMBER_2_HANDOFF.md`; older dated records below remain historical.
+No live test is implied by unit-test results. The final controlled live records
+are archived and do not establish lossless failover or direct live access to
+FlowPathSelector/congestion dictionaries. The Member 1 Wireshark procedure is
+in `MEMBER1_WIRESHARK_HANDOFF.md`; real PCAP collection remains pending.
 
 ## Phase 1 topology
 
@@ -686,54 +693,70 @@ install them with:
 
 ```bash
 sudo apt update
-sudo apt install -y mininet openvswitch-switch iperf
+sudo apt install -y mininet openvswitch-switch iperf tcpdump iproute2 util-linux
 sudo systemctl enable --now openvswitch-switch
 ```
 
-Create an isolated Conda environment for the controller and install the pinned
-Python dependency. First change to this folder; replace the placeholder with
-the location where you checked out the project:
+Create an isolated Conda environment for the controller. First change to this
+folder; replace the placeholder with the location where you checked out the
+project:
 
 ```bash
 cd /path/to/Dynamic-Disaster-Management-Network/02_SDN_Implementation
 conda create --name sdn-ryu python=3.9 -y
 conda activate sdn-ryu
 python -m pip install -r requirements.txt
-python --version
+python scripts/patch_ryu_eventlet_compat.py
+python -c 'import eventlet, ryu.app.wsgi; print(eventlet.__version__)'
 ryu-manager --version
 ```
 
-Expected controller versions in the verified environment are Python 3.9.25
-and Ryu 4.34. The topology launcher uses the system Python where Mininet is
-installed; the controller and REST helper use the active Conda environment.
+The tested Python runtime is 3.9.25. Requirements pin Ryu 4.34 and Eventlet
+0.40.4. Ryu 4.34 imports the Eventlet `ALREADY_HANDLED` symbol removed in
+Eventlet 0.30.3; the explicit, idempotent installer adapts the installed Ryu
+WSGI class to Eventlet's `WSGI_LOCAL` API. It refuses other Ryu/Eventlet
+versions or an unrecognized Ryu source file, so rerun it only after installing
+the pinned requirements. It changes only
+`<environment>/site-packages/ryu/app/wsgi.py`, not project controller code.
 
-### Current WSL2 machine-specific paths
+Eventlet 0.40.4 is above the fixed version for CVE-2023-29483, avoiding the
+known-vulnerable Eventlet 0.30.x workaround. Eventlet is in maintenance mode
+and emits a deprecation warning; Ryu 4.34 is also an older framework. A
+maintained Ryu replacement is not part of this project. The compatibility
+installer was verified by imports, the Ryu version CLI, and an in-process
+WSGI-local response check; it does not prove a live controller startup.
 
-The following paths apply to the current Windows checkout and Conda install.
-They are examples for this machine; use your own project and Conda paths on
-another computer. In each Ubuntu terminal, set the working directory:
+The topology launcher uses the system Python where Mininet is installed; the
+controller and REST helper use the active Conda environment. Do not upgrade
+packages in an environment currently serving a live network; prepare a new
+environment and switch during a planned maintenance window.
+
+### WSL2 path examples (replace for your checkout)
+
+Use your own checkout location and Conda install paths. In each Ubuntu
+terminal, set the working directory:
 
 ```bash
-cd /mnt/c/Users/Mahati/Dynamic-Disaster-Management-Network/02_SDN_Implementation
+cd /path/to/Member2-Independent-Workspace/02_SDN_Implementation
 ```
 
 In controller/helper terminals, if Conda is not initialized automatically,
 load this machine's Conda shell setup before running `conda activate`:
 
 ```bash
-source /home/mahati/miniconda3/etc/profile.d/conda.sh
+source "$HOME/miniconda3/etc/profile.d/conda.sh"
 ```
 
 ## Setup and execution
 
 Use separate Ubuntu terminals, with the working directory set to
 `02_SDN_Implementation` (the portable location depends on where you checked
-out the project; the current WSL2 path is shown above).
+out the project; the example path is shown above).
 
 **Terminal 1 — controller**
 
 ```bash
-conda activate sdn-ryu
+conda activate sdn-ryu-final-validation-20261203
 python --version
 ryu-manager --version
 bash scripts/start_controller.sh
@@ -884,7 +907,7 @@ In terminal 3, use the same working directory and Conda environment as
 Terminal 1. Generate host traffic with `pingall` first so R1 and H1 are learned.
 
 ```bash
-conda activate sdn-ryu
+conda activate sdn-ryu-final-validation-20261203
 python3 scripts/set_emergency_mode.py status
 ```
 
@@ -1010,8 +1033,8 @@ test results.
 - **`ovs-ofctl` reports a version mismatch:** include `-O OpenFlow13` exactly
   as shown.
 - **Conda command is unavailable:** source
-  `/home/mahati/miniconda3/etc/profile.d/conda.sh`, then run
-  `conda activate sdn-ryu`.
+  `$HOME/miniconda3/etc/profile.d/conda.sh`, then run
+  `conda activate sdn-ryu-final-validation-20261203`.
 
 ## Project files
 
@@ -1196,8 +1219,8 @@ To continue after authenticating sudo locally in the WSL terminal, start the
 controller and topology in separate WSL terminals from this directory:
 
 ```bash
-source /home/mahati/miniconda3/etc/profile.d/conda.sh
-conda activate sdn-ryu
+source "$HOME/miniconda3/etc/profile.d/conda.sh"
+conda activate sdn-ryu-final-validation-20261203
 bash scripts/start_controller.sh
 ```
 

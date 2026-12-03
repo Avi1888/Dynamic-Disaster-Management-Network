@@ -1,2 +1,4 @@
-# The controller implementation uses Ryu's documented OpenFlow 1.3 API.
+# Ryu 4.34 uses the legacy Eventlet WSGI sentinel; the explicit adapter below
+# bridges it to Eventlet's maintained WSGI_LOCAL API.
 ryu==4.34
+eventlet==0.40.4

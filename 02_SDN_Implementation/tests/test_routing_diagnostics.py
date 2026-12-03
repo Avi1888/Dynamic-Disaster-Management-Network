@@ -48,6 +48,7 @@ def _install_minimal_ryu_stubs():
         "EventOFPSwitchFeatures",
         "EventOFPErrorMsg",
         "EventOFPBarrierReply",
+        "EventOFPFlowRemoved",
         "EventOFPStateChange",
         "EventOFPPortStatus",
         "EventOFPPacketIn",
@@ -81,7 +82,12 @@ def _install_minimal_ryu_stubs():
 if importlib.util.find_spec("ryu") is None:
     _install_minimal_ryu_stubs()
 
-from controller.emergency_controller import EmergencyRestController, EmergencySDNController
+from controller.emergency_controller import (
+    DEAD_DISPATCHER,
+    MAIN_DISPATCHER,
+    EmergencyRestController,
+    EmergencySDNController,
+)
 from controller.fabric import FABRIC_LINKS, FABRIC_PORTS_BY_DPID, canonical_link
 from controller.hybrid import HybridRoutingPolicy
 from controller.routing import FlowPathSelector, build_weighted_graph
@@ -183,6 +189,37 @@ def _hybrid_controller():
 
 
 class RoutingDiagnosticTests(unittest.TestCase):
+    def test_datapath_state_change_without_id_is_ignored_safely(self):
+        controller = _controller()
+        original_datapaths = dict(controller.datapaths)
+        controller._topology_changed = lambda *args, **kwargs: self.fail(
+            "state change without an ID must not alter topology state"
+        )
+        event = SimpleNamespace(
+            datapath=SimpleNamespace(id=None),
+            state=DEAD_DISPATCHER,
+        )
+
+        with self.assertLogs("routing-diagnostics-test", level="WARNING") as captured:
+            controller.datapath_state_change_handler(event)
+
+        self.assertIn("without an ID", "\n".join(captured.output))
+        self.assertEqual(controller.datapaths, original_datapaths)
+
+    def test_main_state_change_without_id_is_ignored_safely(self):
+        controller = _controller()
+        controller._record_port_availability = lambda *args: self.fail(
+            "datapath without an ID cannot update port inventory"
+        )
+        event = SimpleNamespace(
+            datapath=SimpleNamespace(id=None, ports={}),
+            state=MAIN_DISPATCHER,
+        )
+
+        with self.assertLogs("routing-diagnostics-test", level="WARNING"):
+            controller.datapath_state_change_handler(event)
+
+
     def test_qos_disabled_forwarding_omits_dscp_and_queue_for_normal_and_emergency_flows(self):
         controller = _controller()
         controller.qos_enabled = False
