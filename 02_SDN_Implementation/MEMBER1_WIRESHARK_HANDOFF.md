@@ -1,6 +1,10 @@
 # Member 1 prerequisites from Member 2
 
-Status: the host and switch interface mappings below are verified from the live Mininet CLI output supplied in this conversation; no local transcript of those commands was created. PCAP collection remains pending, and no PCAPs were created during this audit. tcpdump is installed and verified (4.99.6, libpcap 1.10.6). Member 1 owns her implementation, any PCAP captures, and Wireshark analysis.
+Status: the host and switch interface mappings below are verified from live
+Mininet evidence. Genuine PCAP captures are present in the timestamped
+handover archive, with actual packet counts and SHA-256 hashes. tcpdump is
+installed and verified (4.99.6, libpcap 1.10.6). Member 1 owns Wireshark/TShark
+analysis, CSVs, screenshots, observations, and the final report.
 
 This handoff covers only the independent Member 2 WSL workspace. The original team repository was not accessed or modified.
 
@@ -237,3 +241,89 @@ Recommended integration:
 5. Preserve the three backup files as archival until the team separately agrees otherwise.
 
 No commit, push, merge, force-push, reset, or original-repository operation was performed.
+
+## Final capture archive update (2026-12-03)
+
+Member 2 refreshed a genuine Mininet capture archive at:
+
+`/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z`
+
+Start with `HANDOFF_MANIFEST.md`. Packet-bearing files include:
+
+- `normal_traffic.pcap`
+- `emergency_traffic.pcap`
+- `ecmp.pcap`
+- `link_failure_recovery.pcap`
+- `hybrid_routing.pcap`
+- `qos_enabled.pcap`
+- `qos_disabled.pcap`
+
+ECMP branch captures are in `logs/scenario_logs/s3_ecmp_s2_eth3_L3.pcap`
+and `logs/scenario_logs/s3_ecmp_s2_eth4_L5.pcap`. The failover alternate-path
+capture is `logs/scenario_logs/s5_failover_s1_eth5_alt.pcap`.
+
+Congestion is explicitly limited: fresh congestion packets were not captured
+because the probe stopped before load because OVS QoS was absent on `s2-eth3`.
+Do not use the 24-byte shell files that were removed, or the prior 3931-packet
+capture alone, as evidence of rerouting.
+
+Topology source and image:
+
+- `topology.dot`
+- `topology.svg`
+
+## Final repaired status (2026-12-03)
+
+Member 1 can use these additional packet-bearing captures and evidence:
+
+- Emergency repair capture:
+  `evidence/member2_final_repair_20261203T185930Z/emergency_traffic.pcap`
+- Congestion repair captures:
+  `evidence/member2_final_repair_20261203T185019Z/congestion_rerouting.pcap`,
+  `congestion_s2_eth3.pcap`, and `congestion_s2_eth4.pcap`
+
+Final repaired statuses:
+
+- **Congestion/rerouting:** PASS. Baseline `s2-s5-s6` port 4 changed to
+  `s2-s4-s6` port 3 under measured 86.346 Mbps load.
+- **Emergency:** PASS. R1→H1 UDP/5001, DSCP 46, priority 300, queue 1.
+- **QoS enabled:** PASS. Live queue 1/2/3 counter and throughput evidence.
+- **QoS disabled:** Existing packet-bearing capture and no-set-queue/DSCP
+  validation remain usable.
+
+Use
+`evidence/member2_final_repair_20261203T185930Z/HANDOFF_MANIFEST.md`
+for the exact repaired handoff index.
+
+## Final closeout handover (2026-12-03)
+
+Use:
+`/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/`
+
+Start with `handover_manifest.md`. The `pcaps/` directory contains all eight
+required captures, and `supporting/` contains topology images/source,
+controller/probe JSON, ping logs, flow statistics, and startup evidence.
+
+PCAP packet counts:
+
+| Capture | Packets |
+|---|---:|
+| normal_traffic.pcap | 20 |
+| emergency_traffic.pcap | 4460 |
+| ecmp.pcap | 86966 |
+| congestion_rerouting.pcap | 372 |
+| link_failure_recovery.pcap | 340 |
+| hybrid_routing.pcap | 201633 |
+| qos_enabled.pcap | 213637 |
+| qos_disabled.pcap | 165264 |
+
+The clean startup and final probe evidence is in
+`evidence/closeout_startup_20261203T192344Z/`.
+
+The topology high-resolution PNG is at
+`evidence/member1_handover_20261203T192611Z/supporting/topology.png`,
+with SVG and DOT beside it.
+
+For Windows transfer, copy the complete handover directory first, then open the
+PCAPs in Wireshark or TShark. Preserve the SHA-256 entries in
+`handover_manifest.json` for integrity checks.

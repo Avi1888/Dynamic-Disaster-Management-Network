@@ -666,3 +666,64 @@ as provenance for this ZIP. Current authoritative status is in
   failures remain preserved.
 - A current archived live ECMP per-flow run and a fresh target Linux/Ryu/
   Mininet/OVS compatibility run remain pending.
+
+## Final 2026-12-03 evidence update
+
+The genuine capture archive was refreshed at
+`evidence/member2_fresh_20261203T182134Z/`.
+
+| Deliverable | Status | Evidence |
+|---|---|---|
+| PCAP categories 1-8 | **PARTIAL / PASS** | Packet-bearing PCAPs exist for normal, emergency, ECMP, link failure, hybrid, QoS enabled, and QoS disabled. The fresh congestion PCAP was empty; the prior genuine congestion PCAP remains valid but rerouting is not proven. |
+| Fresh ECMP | **PASS** | 10 TCP and 10 UDP flows split across both S2 branches with consistent per-hop rules and counters. |
+| Congestion rerouting | **NOT DEMONSTRATED** | Probe stopped before load because OVS QoS was absent on `s2-eth3`; no threshold or rerouting claim is made. |
+| Fresh failover | **PASS for convergence and loss measurement** | 177 sent, 173 received, 4 lost; down 4.046 s, restore 4.061 s, 9.153 s down-to-restore. |
+| Topology diagram | **PASS** | `evidence/member2_fresh_20261203T182134Z/topology.svg` and `.dot` |
+| Probe return/handoff fix | **PASS (unit)** | `congestion_reroute_probe.py` now exposes `result = run_probe(net)` at CLI entry; 4 focused tests pass. |
+
+The congestion probe fix and handoff update are in
+`scripts/congestion_reroute_probe.py`. The tested fix uses the actual controller
+cookie value and accepts both OpenFlow field-name representations.
+
+## Final repair update (2026-12-03 18:59 UTC)
+
+| Deliverable | Final status | Evidence |
+|---|---|---|
+| Congestion rerouting | **PASS** | Baseline `s2-s5-s6` port 4 changed to `s2-s4-s6` port 3. Loaded utilization was 0.86346675 versus 0.70 threshold. |
+| Emergency validation | **PASS** | R1→H1 UDP/5001 capture has 4460 packets; DSCP 46, priority 300, and queue 1 are confirmed with queue counters. |
+| QoS-enabled validation | **PASS** | Probe passed emergency/rescue/public queue classes with live flow actions, queue deltas, no queue errors, and receiver throughput. |
+
+Root causes fixed:
+
+- Fresh topology starts did not reapply OVS QoS after bridge creation. The
+  capture wrapper and focused repair runner now configure every switch data
+  port immediately after topology startup.
+- Congestion UDP flow detection only matched a cookie string and one match
+  representation. It now parses the normal controller cookie and supports
+  `nw_src/nw_dst/tp_dst` and `ipv4_src/ipv4_dst/udp_dst` field forms.
+- The QoS probe's Mininet CLI entrypoint now exports `result = run_probe(net)`.
+- Emergency-only setup omitted R1/H1 host-learning warmup before `/emergency/on`;
+  the repair runner now warms both directions before changing emergency mode.
+
+Exact repair evidence:
+
+- Emergency/QoS: `evidence/member2_final_repair_20261203T185930Z/`
+- Congestion: `evidence/member2_final_repair_20261203T185019Z/`
+- Congestion JSON: `evidence/phase9/20261203T185033501915Z_congestion_reroute/congestion_reroute_results.json`
+- QoS JSON: `evidence/phase9/20261203T185951Z_qos_enforcement_probe/qos_enforcement_results.json`
+
+## Final closeout update (2026-12-03 19:26 UTC)
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| Fresh ECMP path diversity | **PASS** | 10 TCP and 10 UDP flows used both `s2-s4-s6` and `s2-s5-s6`; 20 flows, consistent per-hop rules, counters increased. |
+| Clean startup | **PASS** | 6 switches, 9 physical/18 directed links, Dijkstra/QoS active, REST status available, second warm pingall 56/56 reachable. |
+| Topology PNG/SVG/DOT | **PASS** | PNG 2400x1500, SVG, and DOT are in the Member 1 handover. |
+| Failover transient loss | **PASS** | 177 total pings, 173 received, 4 lost; estimated transition window 4/91, 9.692 s silence, first reply 0.516 s after restore. |
+| Member 1 PCAP handover | **PASS** | Eight packet-bearing PCAPs, SHA-256 manifest, supporting logs/JSON, and topology assets. |
+
+Member 1 handover:
+`evidence/member1_handover_20261203T192611Z/`
+
+Clean startup evidence:
+`evidence/closeout_startup_20261203T192344Z/`

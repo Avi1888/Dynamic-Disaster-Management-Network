@@ -311,4 +311,4 @@ def run_probe(net):
 if __name__ == "__main__":
     if "net" not in globals():
         raise RuntimeError("Execute this script from the existing Mininet CLI with net=net")
-    run_probe(net)
+    result = run_probe(net)

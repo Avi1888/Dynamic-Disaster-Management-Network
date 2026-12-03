@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111111">
+    <text x="600" y="35" text-anchor="middle" font-size="24" font-weight="bold">Six-Switch Disaster SDN Topology</text>
+
+    <g fill="#e8f1fb" stroke="#1f2937" stroke-width="2">
+      <rect x="470" y="110" width="100" height="55" rx="8"/><text x="520" y="132" text-anchor="middle" font-weight="bold">S1</text><text x="520" y="151" text-anchor="middle">DPID 1</text>
+      <rect x="280" y="300" width="100" height="55" rx="8"/><text x="330" y="322" text-anchor="middle" font-weight="bold">S2</text><text x="330" y="341" text-anchor="middle">DPID 2</text>
+      <rect x="470" y="300" width="100" height="55" rx="8"/><text x="520" y="322" text-anchor="middle" font-weight="bold">S3</text><text x="520" y="341" text-anchor="middle">DPID 3</text>
+      <rect x="280" y="500" width="100" height="55" rx="8"/><text x="330" y="522" text-anchor="middle" font-weight="bold">S4</text><text x="330" y="541" text-anchor="middle">DPID 4</text>
+      <rect x="470" y="500" width="100" height="55" rx="8"/><text x="520" y="522" text-anchor="middle" font-weight="bold">S5</text><text x="520" y="541" text-anchor="middle">DPID 5</text>
+      <rect x="660" y="500" width="100" height="55" rx="8"/><text x="710" y="522" text-anchor="middle" font-weight="bold">S6</text><text x="710" y="541" text-anchor="middle">DPID 6</text>
+    </g>
+
+    <g fill="#dff3df" stroke="#1f2937" stroke-width="1.5">
+      <rect x="80" y="80" width="150" height="55" rx="8"/><text x="155" y="102" text-anchor="middle" font-weight="bold">H1 / 10.0.0.1</text><text x="155" y="121" text-anchor="middle">h1-eth0 -> s1-eth1</text>
+      <rect x="80" y="150" width="150" height="55" rx="8"/><text x="155" y="172" text-anchor="middle" fill="#9b1c1c" font-weight="bold">R1 Emergency / 10.0.0.2</text><text x="155" y="191" text-anchor="middle">r1-eth0 -> s1-eth2</text>
+      <rect x="80" y="220" width="150" height="55" rx="8"/><text x="155" y="242" text-anchor="middle" font-weight="bold">P1 / 10.0.0.3</text><text x="155" y="261" text-anchor="middle">p1-eth0 -> s1-eth3</text>
+    </g>
+    <g fill="#dff3df" stroke="#1f2937" stroke-width="1.5">
+      <rect x="80" y="300" width="150" height="55" rx="8"/><text x="155" y="322" text-anchor="middle" font-weight="bold">H2 / 10.0.0.4</text><text x="155" y="341" text-anchor="middle">h2-eth0 -> s2-eth1</text>
+      <rect x="820" y="300" width="150" height="55" rx="8"/><text x="895" y="322" text-anchor="middle" font-weight="bold">R2 Rescue / 10.0.0.5</text><text x="895" y="341" text-anchor="middle">r2-eth0 -> s3-eth1</text>
+      <rect x="820" y="370" width="150" height="55" rx="8"/><text x="895" y="392" text-anchor="middle" font-weight="bold">P2 / 10.0.0.6</text><text x="895" y="411" text-anchor="middle">p2-eth0 -> s4-eth1</text>
+      <rect x="820" y="440" width="150" height="55" rx="8"/><text x="895" y="462" text-anchor="middle" font-weight="bold">Srv1 / 10.0.0.7</text><text x="895" y="481" text-anchor="middle">srv1-eth0 -> s5-eth1</text>
+      <rect x="820" y="510" width="150" height="55" rx="8"/><text x="895" y="532" text-anchor="middle" font-weight="bold">Srv2 / 10.0.0.8</text><text x="895" y="551" text-anchor="middle">srv2-eth0 -> s6-eth1</text>
+    </g>
+
+    <g stroke="#1f2937" stroke-width="2" fill="none">
+      <line x1="230" y1="107" x2="470" y2="137"/><line x1="230" y1="177" x2="470" y2="137"/><line x1="230" y1="247" x2="470" y2="137"/>
+      <line x1="230" y1="327" x2="280" y2="327"/>
+      <line x1="570" y1="327" x2="820" y2="327"/><line x1="380" y1="527" x2="820" y2="397"/><line x1="570" y1="527" x2="820" y2="467"/><line x1="760" y1="527" x2="820" y2="537"/>
+      <line x1="470" y1="137" x2="330" y2="300"/><line x1="520" y1="165" x2="520" y2="300"/>
+      <line x1="330" y1="355" x2="330" y2="500"/><line x1="520" y1="355" x2="330" y2="500"/>
+      <line x1="330" y1="355" x2="520" y2="500"/><line x1="520" y1="355" x2="710" y2="500"/>
+      <line x1="380" y1="527" x2="470" y2="527"/><line x1="380" y1="527" x2="660" y2="527"/><line x1="570" y1="527" x2="660" y2="527"/>
+    </g>
+    <g fill="#111111" font-size="12">
+      <text x="410" y="210">L1: s1-eth4 - s2-eth2</text><text x="525" y="230">L2: s1-eth5 - s3-eth2</text>
+      <text x="295" y="430">L3: s2-eth3 - s4-eth2</text><text x="410" y="430">L4: s3-eth3 - s4-eth3</text>
+      <text x="410" y="390">L5: s2-eth4 - s5-eth2</text><text x="600" y="390">L6: s3-eth4 - s6-eth2</text>
+      <text x="405" y="575">L7: s4-eth4 - s5-eth3</text><text x="500" y="610">L8: s4-eth5 - s6-eth3</text><text x="600" y="575">L9: s5-eth4 - s6-eth4</text>
+    </g>
+    <g font-size="13" fill="#1677c8" font-weight="bold">
+      <text x="250" y="650">ECMP path A: H2-S2-S4-S6-Srv2 (blue)</text>
+      <text x="250" y="675" fill="#7a4eb5">ECMP path B: H2-S2-S5-S6-Srv2 (purple)</text>
+    </g>
+  </g>
+</svg>

@@ -80,8 +80,10 @@ def _field_matches(line, names, expected):
 
 def _matching_udp_flow(dump, destination_port):
     for line in dump.splitlines():
+        cookie = re.search(r"\bcookie=(0x)?([0-9a-fA-F]+)", line)
         if (
-            CONTROLLER_COOKIE in line
+            cookie is not None
+            and int(cookie.group(2), 16) == 0xD15A5701
             and "priority=100" in line
             and _field_matches(line, ("nw_src", "ipv4_src"), H2_IP)
             and _field_matches(line, ("nw_dst", "ipv4_dst"), SRV2_IP)
@@ -347,8 +349,11 @@ def _capture_route(destination_port):
 def _capture_single_switch_flow(switch, source_ip, destination_ip, destination_port):
     dump = _flow_table(switch)
     for line in dump.splitlines():
+        cookie = re.search(r"\bcookie=(0x)?([0-9a-fA-F]+)", line)
         if (
-            CONTROLLER_COOKIE in line
+            cookie is not None
+            and int(cookie.group(2), 16) == 0xD15A5701
+            and "priority=100" in line
             and _field_matches(line, ("nw_src", "ipv4_src"), source_ip)
             and _field_matches(line, ("nw_dst", "ipv4_dst"), destination_ip)
             and _field_matches(line, ("tp_dst", "udp_dst"), destination_port)
@@ -626,4 +631,4 @@ def run_probe(net):
 if __name__ == "__main__":
     if "net" not in globals():
         raise RuntimeError("execute this script from the existing Mininet CLI with net=net")
-    run_probe(net)
+    result = run_probe(net)

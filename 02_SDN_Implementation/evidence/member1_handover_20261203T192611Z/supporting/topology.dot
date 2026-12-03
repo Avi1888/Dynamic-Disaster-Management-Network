@@ -1,0 +1,54 @@
+digraph SDN {
+  graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.7", ranksep="1.1"];
+  node [shape=box, style="rounded,filled", fillcolor="#e8f1fb", fontname="Arial"];
+  edge [fontname="Arial", fontsize=10];
+
+  subgraph cluster_hosts_left {
+    label="Hosts";
+    color="#dddddd";
+    h1 [label="H1\n10.0.0.1\nh1-eth0", fillcolor="#dff3df"];
+    r1 [label="R1 emergency\n10.0.0.2\nr1-eth0", fillcolor="#ffdada"];
+    p1 [label="P1 public\n10.0.0.3\np1-eth0", fillcolor="#eeeeee"];
+  }
+  subgraph cluster_hosts_right {
+    label="Hosts";
+    color="#dddddd";
+    h2 [label="H2\n10.0.0.4\nh2-eth0", fillcolor="#dff3df"];
+    r2 [label="R2 rescue\n10.0.0.5\nr2-eth0", fillcolor="#fff0cc"];
+    p2 [label="P2 public\n10.0.0.6\np2-eth0", fillcolor="#eeeeee"];
+    srv1 [label="Srv1\n10.0.0.7\nsrv1-eth0", fillcolor="#eeeeee"];
+    srv2 [label="Srv2\n10.0.0.8\nsrv2-eth0", fillcolor="#eeeeee"];
+  }
+
+  s1 [label="S1\nDPID 1"];
+  s2 [label="S2\nDPID 2"];
+  s3 [label="S3\nDPID 3"];
+  s4 [label="S4\nDPID 4"];
+  s5 [label="S5\nDPID 5"];
+  s6 [label="S6\nDPID 6"];
+
+  h1 -> s1 [label="h1-eth0 -> s1-eth1"];
+  r1 -> s1 [label="r1-eth0 -> s1-eth2"];
+  p1 -> s1 [label="p1-eth0 -> s1-eth3"];
+  h2 -> s2 [label="h2-eth0 -> s2-eth1"];
+  r2 -> s3 [label="r2-eth0 -> s3-eth1"];
+  p2 -> s4 [label="p2-eth0 -> s4-eth1"];
+  srv1 -> s5 [label="srv1-eth0 -> s5-eth1"];
+  srv2 -> s6 [label="srv2-eth0 -> s6-eth1"];
+
+  s1 -> s2 [label="L1: s1-eth4 - s2-eth2", dir=both];
+  s1 -> s3 [label="L2: s1-eth5 - s3-eth2", dir=both];
+  s2 -> s4 [label="L3: s2-eth3 - s4-eth2", dir=both];
+  s3 -> s4 [label="L4: s3-eth3 - s4-eth3", dir=both];
+  s2 -> s5 [label="L5: s2-eth4 - s5-eth2", dir=both];
+  s3 -> s6 [label="L6: s3-eth4 - s6-eth2", dir=both];
+  s4 -> s5 [label="L7: s4-eth4 - s5-eth3", dir=both];
+  s4 -> s6 [label="L8: s4-eth5 - s6-eth3", dir=both];
+  s5 -> s6 [label="L9: s5-eth4 - s6-eth4", dir=both];
+
+  h2 -> s2 [label="ECMP source"];
+  s2 -> s4 [style=bold, color="#1677c8"];
+  s4 -> s6 [style=bold, color="#1677c8"];
+  s2 -> s5 [style=bold, color="#7a4eb5"];
+  s5 -> s6 [style=bold, color="#7a4eb5"];
+}

@@ -6,8 +6,9 @@
 live-validation stages are complete and ready for handoff.** This does not mean
 failover is lossless or that internal FlowPathSelector/congestion state was
 directly inspected live. Remaining evidence limitations are listed below. The Member 1 capture procedure
-is in `MEMBER1_WIRESHARK_HANDOFF.md`; no project PCAP has been captured and
-switch-side interface names are recorded in saved startup logs; peer mapping is source-derived and host-side interface names remain unverified. This handoff is the current source
+is in `MEMBER1_WIRESHARK_HANDOFF.md`. Genuine project PCAP captures and a
+Member 1 handover bundle are present, including packet counts and SHA-256 hashes.
+Switch-side interface names are recorded in saved startup logs. This handoff is the current source
 of truth; older dated records in `README.md` and `FINAL_VALIDATION_PROGRESS.md`
 remain historical engineering evidence.
 
@@ -461,3 +462,142 @@ reconciled against the saved final evidence. Historical progress and runbook
 sections were labeled as historical, and setup examples were made portable.
 This reconciliation changed documentation only; the saved 218-test, compile,
 and diff-check results remain the latest code validation evidence.
+
+## Final Member 2 PCAP and evidence update (2026-12-03)
+
+The fresh packet-capture archive is
+`evidence/member2_fresh_20261203T182134Z/`.
+It contains genuine, packet-bearing PCAPs for normal traffic, emergency traffic,
+ECMP, link failure/recovery, hybrid routing, QoS enabled, and QoS disabled.
+All packet-bearing captures were validated by `tcpdump -r`.
+
+### Scenario status
+
+- **Normal:** PASS, 20 packets.
+- **Emergency:** PARTIAL: 4460 UDP packets and DSCP evidence exist; the fresh
+  orchestrator did not confirm a queue-1 counter delta.
+- **ECMP:** PASS. A fresh 10 TCP / 10 UDP run split flows across
+  `s2-s4-s6` and `s2-s5-s6`; per-hop rules and counters were consistent.
+- **Congestion rerouting:** NOT DEMONSTRATED. The probe stopped with
+  `OVS QoS is not configured on s2-eth3`, before an actual offered load.
+- **Link failure/recovery:** PASS for transient loss measurement. 177 pings
+  transmitted, 173 received, 4 lost; down convergence 4.046 s, restore 4.061 s,
+  down-to-restore 9.153 s, first reply 0.516 s after restore.
+- **Hybrid:** PASS for the separate probe run; the capture archive contains a
+  packet-bearing hybrid capture.
+- **QoS enabled/disabled:** packet captures are present. Enabled throughput
+  queue enforcement was not freshly proven after the final archive run.
+
+The fresh congestion capture files were 24-byte empty PCAP shells and were
+removed. The original packet-bearing congestion capture remains
+`evidence/member1_pcap_captures_20261203_153800/congestion_rerouting.pcap`;
+it does not prove rerouting.
+
+The exact environment and handoff index are in
+`evidence/member2_fresh_20261203T182134Z/HANDOFF_MANIFEST.md`.
+
+## Final repaired status (2026-12-03 18:59 UTC)
+
+### Congestion rerouting — PASS
+
+Root cause: the direct fresh topology wrapper recreated Mininet bridges without
+running `scripts/configure_ovs_qos.py`; the congestion probe then correctly
+failed because `s2-eth3` had no OVS QoS row. The wrapper and probe now apply
+QoS to every switch data port after topology creation.
+
+Measured evidence:
+
+- Baseline route: `s2-s5-s6`, S2 port 4
+- Loaded route: `s2-s5-s6` before the post-load probe
+- Post-congestion route: `s2-s4-s6`, S2 port 3
+- Baseline utilization: 0.00000832
+- Loaded utilization: 0.86346675
+- Loaded TX delta: 53,968,056 bytes / 5 seconds
+- Post-reroute utilization: 0.86303084
+- Offered UDP load: 80 Mbps for 40 seconds from H2 to Srv1
+
+Evidence:
+
+- `evidence/member2_final_repair_20261203T185019Z/`
+- `evidence/phase9/20261203T185033501915Z_congestion_reroute/congestion_reroute_results.json`
+
+### Emergency — PASS
+
+The R1→H1 UDP/5001 capture was revalidated with R1/H1 host learning, emergency
+mode ON, and live QoS. The packet capture has 4460 packets; the S1 flow has
+priority 300 and `set_queue:1`; verbose tcpdump verifies DSCP 46; queue 1
+records 60282 packets / 91146384 bytes with zero errors.
+
+Evidence:
+
+- `evidence/member2_final_repair_20261203T185930Z/emergency_traffic.pcap`
+- `evidence/member2_final_repair_20261203T185930Z/emergency_s1_flows.txt`
+- `evidence/member2_final_repair_20261203T185930Z/emergency_queue_before.txt`
+- `evidence/member2_final_repair_20261203T185930Z/emergency_queue_after.txt`
+- `evidence/member2_final_repair_20261203T185930Z/emergency_dscp_verbose.txt`
+
+### QoS enabled — PASS
+
+The fresh QoS probe passed:
+
+| Class | Queue | Receiver | Packet delta | Errors |
+|---|---:|---:|---:|---:|
+| Emergency | 1 | 35.4 Mbps | 60282 | 0 |
+| Rescue | 2 | 41.9 Mbps | 71263 | 0 |
+| Public | 3 | 19.8 Mbps | 33658 | 0 |
+
+Evidence:
+
+- `evidence/phase9/20261203T185951Z_qos_enforcement_probe/qos_enforcement_results.json`
+- `evidence/member2_final_repair_20261203T185930Z/qos_results.json`
+
+### Final repair handoff
+
+Use `evidence/member2_final_repair_20261203T185930Z/HANDOFF_MANIFEST.md`
+as the final repaired status index. The Dijkstra/QoS controller was restored
+after the experiment and REST is available; the topology and traffic processes
+were stopped.
+
+## Final closeout (2026-12-03 19:26 UTC)
+
+Member 1 handover:
+`evidence/member1_handover_20261203T192611Z/`
+
+### Verified status
+
+- **ECMP:** PASS. A fresh 20-flow run demonstrated both
+  `s2-s4-s6` and `s2-s5-s6` for TCP and UDP.
+- **Clean startup:** PASS. The target Ryu/Mininet cycle discovered 6 switches,
+  9 physical links, 18 directed links, Dijkstra routing, and QoS. After host
+  learning, pingall reached 56/56 with 0% loss; topology shutdown completed.
+- **Topology diagram:** PASS. PNG, SVG, and editable DOT are included.
+- **Failover transient loss:** PASS for measured sequence-gap evidence.
+  Overall: 177 sent, 173 received, 4 lost. Estimated transition window:
+  4 lost / 91 sent, 9.692 s silence, first reply 0.516 s after restore.
+- **Member 1 PCAP handover:** PASS. Eight genuine packet-bearing PCAPs with
+  SHA-256 hashes and supporting JSON/log files are delivered.
+
+### Handover PCAP inventory
+
+| Capture | Packets | Status |
+|---|---:|---|
+| normal_traffic.pcap | 20 | PASS |
+| emergency_traffic.pcap | 4460 | PASS |
+| ecmp.pcap | 86966 | PASS |
+| congestion_rerouting.pcap | 372 | PASS |
+| link_failure_recovery.pcap | 340 | PASS |
+| hybrid_routing.pcap | 201633 | PASS |
+| qos_enabled.pcap | 213637 | PASS |
+| qos_disabled.pcap | 165264 | PASS |
+
+Supporting evidence:
+
+- Startup: `evidence/closeout_startup_20261203T192344Z/`
+- ECMP: `evidence/final_live/20261203T182256.981364Z_ecmp/`
+- Failover: `evidence/final_live/20261203T182201.040321Z_failover/`
+- Congestion: `evidence/phase9/20261203T185033501915Z_congestion_reroute/`
+- QoS: `evidence/phase9/20261203T185951Z_qos_enforcement_probe/`
+
+Topology assets are in the handover's `supporting/` directory. Member 1 remains
+responsible for Wireshark/TShark analysis, CSVs, screenshots, observations,
+and the final report.
