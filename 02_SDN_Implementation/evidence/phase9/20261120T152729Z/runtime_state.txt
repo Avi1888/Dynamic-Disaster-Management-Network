@@ -1,0 +1,8 @@
+﻿Phase 9 live debugging continuation
+Branch: sdn-implementation.
+Observed WSL processes: Ryu PID 2150 running ryu-manager with OpenFlow port 6653 and REST port 8080; Mininet topology script PID 2220. No process was started/stopped by this inspection.
+Open listener check: 127.0.0.1:6653 and 127.0.0.1:8080 are LISTEN.
+GET http://127.0.0.1:8080/emergency/status: HTTP 200, {"emergency_mode":"OFF"}.
+Codex-launched WSL ovs-vsctl show returned database socket Permission denied. This invocation does not share the interactive sudo authentication the user reports using; no privileged command was attempted.
+No code change made. Current runtime root cause remains undetermined pending current Mininet and Ryu terminal output.
+Caution: buffered logs from a prior controller session (PID 2027, reported terminated by user) showed repeated MAC movement on switch ports. They are not treated as evidence for current PID 2150.

@@ -1,0 +1,1157 @@
+{
+  "captured_utc": "2026-11-20T18:32:31.074015+00:00",
+  "controller": {
+    "active_directed_links": null,
+    "available": true,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "log_path": "/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261120T175449Z_runtime_matrix/final_restored_dijkstra_ryu.log",
+    "no_active_route_count": 0,
+    "route_decisions": [
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:05: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:01: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:05: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:08: 0000000000000003 -> 0000000000000006 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:01: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:06: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:06: 0000000000000006 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:01: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:07: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:01: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:01: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:01: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:01: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:01: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:01 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:01: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:03: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:04: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:02: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:05: 0000000000000002 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:02: 0000000000000001 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:06: 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:02: 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:07: 0000000000000002 -> 0000000000000005 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:02: 0000000000000005 -> 0000000000000002 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:02 -> 00:00:00:00:00:08: 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:02: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:03: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:05: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:03: 0000000000000001 cost=0.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:03: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:03: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:03 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:03: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:05: 0000000000000004 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:04: 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:06: 0000000000000004 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:04: 0000000000000003 -> 0000000000000004 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:07: 0000000000000004 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:04: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000004 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:04 -> 00:00:00:00:00:08: 0000000000000004 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:04: 0000000000000006 -> 0000000000000003 -> 0000000000000004 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:06: 0000000000000001 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:05: 0000000000000003 -> 0000000000000001 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:07: 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:05: 0000000000000005 -> 0000000000000002 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:05 -> 00:00:00:00:00:08: 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:05: 0000000000000006 -> 0000000000000003 -> 0000000000000001 cost=2.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:07: 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:06: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 cost=3.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:06 -> 00:00:00:00:00:08: 0000000000000003 -> 0000000000000006 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:06: 0000000000000006 -> 0000000000000003 cost=1.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:07 -> 00:00:00:00:00:08: 0000000000000005 -> 0000000000000002 -> 0000000000000001 -> 0000000000000003 -> 0000000000000006 cost=4.000 equal_cost_paths=1",
+      "DIJKSTRA selected route for 00:00:00:00:00:08 -> 00:00:00:00:00:07: 0000000000000006 -> 0000000000000003 -> 0000000000000001 -> 0000000000000002 -> 0000000000000005 cost=4.000 equal_cost_paths=1"
+    ],
+    "topology_events": []
+  },
+  "convergence": {
+    "active_directed_links": null,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "stable": false,
+    "stable_samples": 0,
+    "stp_ports": {
+      "s1": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s1-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth3": {
+        "raw": "{stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"1995\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth5": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s2-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth2": {
+        "raw": "{stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"1995\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth3": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth4": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"1995\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s3-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s4-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth2": {
+        "raw": "{stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"2024\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2024\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth5": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s5-eth1": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth3": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth4": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"1995\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s6-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8521\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth3": {
+        "raw": "{stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"8549\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s6-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2024\", stp_state=blocking}",
+        "stp_state": "blocking"
+      }
+    },
+    "topology_event_count": 0,
+    "wait_seconds": 120
+  },
+  "link_state": {
+    "flows": {
+      "s1": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s1"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.307s, table=0, n_packets=10306, n_bytes=618360, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.299s, table=0, n_packets=495, n_bytes=20790, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.299s, table=0, n_packets=109033, n_bytes=164416554, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s2": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s2"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.312s, table=0, n_packets=10306, n_bytes=618360, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.319s, table=0, n_packets=304, n_bytes=12768, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.319s, table=0, n_packets=4867, n_bytes=1933527, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s3": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s3"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.318s, table=0, n_packets=15555, n_bytes=933300, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.304s, table=0, n_packets=458, n_bytes=19236, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.304s, table=0, n_packets=58681, n_bytes=83140928, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s4": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s4"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.333s, table=0, n_packets=15545, n_bytes=932700, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.343s, table=0, n_packets=639, n_bytes=26838, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.343s, table=0, n_packets=13878, n_bytes=5235068, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s5": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s5"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.333s, table=0, n_packets=5140, n_bytes=308400, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.315s, table=0, n_packets=297, n_bytes=12474, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.315s, table=0, n_packets=4707, n_bytes=1752105, priority=0 actions=CONTROLLER:65535\n"
+      },
+      "s6": {
+        "argv": [
+          "ovs-ofctl",
+          "-O",
+          "OpenFlow13",
+          "dump-flows",
+          "s6"
+        ],
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=1987.341s, table=0, n_packets=15498, n_bytes=929880, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=1987.341s, table=0, n_packets=643, n_bytes=27006, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=1987.341s, table=0, n_packets=13835, n_bytes=5183487, priority=0 actions=CONTROLLER:65535\n"
+      }
+    },
+    "mininet_link_interfaces": [
+      {
+        "intf1": "h1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth1",
+        "intf2_up": true,
+        "node1": "h1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "h2-eth0",
+        "intf1_up": true,
+        "intf2": "s2-eth1",
+        "intf2_up": true,
+        "node1": "h2",
+        "node2": "s2"
+      },
+      {
+        "intf1": "p1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth3",
+        "intf2_up": true,
+        "node1": "p1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "p2-eth0",
+        "intf1_up": true,
+        "intf2": "s4-eth1",
+        "intf2_up": true,
+        "node1": "p2",
+        "node2": "s4"
+      },
+      {
+        "intf1": "r1-eth0",
+        "intf1_up": true,
+        "intf2": "s1-eth2",
+        "intf2_up": true,
+        "node1": "r1",
+        "node2": "s1"
+      },
+      {
+        "intf1": "r2-eth0",
+        "intf1_up": true,
+        "intf2": "s3-eth1",
+        "intf2_up": true,
+        "node1": "r2",
+        "node2": "s3"
+      },
+      {
+        "intf1": "s1-eth4",
+        "intf1_up": true,
+        "intf2": "s2-eth2",
+        "intf2_up": true,
+        "node1": "s1",
+        "node2": "s2"
+      },
+      {
+        "intf1": "s1-eth5",
+        "intf1_up": true,
+        "intf2": "s3-eth2",
+        "intf2_up": true,
+        "node1": "s1",
+        "node2": "s3"
+      },
+      {
+        "intf1": "s2-eth3",
+        "intf1_up": true,
+        "intf2": "s4-eth2",
+        "intf2_up": true,
+        "node1": "s2",
+        "node2": "s4"
+      },
+      {
+        "intf1": "s2-eth4",
+        "intf1_up": true,
+        "intf2": "s5-eth2",
+        "intf2_up": true,
+        "node1": "s2",
+        "node2": "s5"
+      },
+      {
+        "intf1": "s3-eth3",
+        "intf1_up": true,
+        "intf2": "s4-eth3",
+        "intf2_up": true,
+        "node1": "s3",
+        "node2": "s4"
+      },
+      {
+        "intf1": "s3-eth4",
+        "intf1_up": true,
+        "intf2": "s6-eth2",
+        "intf2_up": true,
+        "node1": "s3",
+        "node2": "s6"
+      },
+      {
+        "intf1": "s4-eth4",
+        "intf1_up": true,
+        "intf2": "s5-eth3",
+        "intf2_up": true,
+        "node1": "s4",
+        "node2": "s5"
+      },
+      {
+        "intf1": "s4-eth5",
+        "intf1_up": true,
+        "intf2": "s6-eth3",
+        "intf2_up": true,
+        "node1": "s4",
+        "node2": "s6"
+      },
+      {
+        "intf1": "s5-eth4",
+        "intf1_up": true,
+        "intf2": "s6-eth4",
+        "intf2_up": true,
+        "node1": "s5",
+        "node2": "s6"
+      },
+      {
+        "intf1": "srv1-eth0",
+        "intf1_up": true,
+        "intf2": "s5-eth1",
+        "intf2_up": true,
+        "node1": "srv1",
+        "node2": "s5"
+      },
+      {
+        "intf1": "srv2-eth0",
+        "intf1_up": true,
+        "intf2": "s6-eth1",
+        "intf2_up": true,
+        "node1": "srv2",
+        "node2": "s6"
+      }
+    ],
+    "ovs_port_command": {
+      "argv": [
+        "ovs-vsctl",
+        "--columns=name,status",
+        "list",
+        "Port"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "name                : s6\nstatus              : {}\n\nname                : s6-eth4\nstatus              : {stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}\n\nname                : s5-eth4\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}\n\nname                : s3-eth1\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s4-eth4\nstatus              : {stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}\n\nname                : s6-eth3\nstatus              : {stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"8551\", stp_state=blocking}\n\nname                : s2-eth4\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}\n\nname                : s5\nstatus              : {}\n\nname                : s5-eth1\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s1-eth1\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s1\nstatus              : {}\n\nname                : s4-eth3\nstatus              : {stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s6-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s1-eth3\nstatus              : {stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s4\nstatus              : {}\n\nname                : s1-eth5\nstatus              : {stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s2\nstatus              : {}\n\nname                : s3-eth3\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s3-eth2\nstatus              : {stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s2-eth2\nstatus              : {stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"1997\", stp_state=forwarding}\n\nname                : s5-eth3\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s1-eth4\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}\n\nname                : s3\nstatus              : {}\n\nname                : s3-eth4\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s2-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s4-eth5\nstatus              : {stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s5-eth2\nstatus              : {stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s1-eth2\nstatus              : {stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s6-eth2\nstatus              : {stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s2-eth3\nstatus              : {stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n\nname                : s4-eth2\nstatus              : {stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}\n\nname                : s4-eth1\nstatus              : {stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}\n"
+    },
+    "stp_ports": {
+      "s1": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s1-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth3": {
+        "raw": "{stp_port_id=\"32773\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s1-eth5": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s2-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth2": {
+        "raw": "{stp_port_id=\"32771\", stp_role=root, stp_sec_in_state=\"1997\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth3": {
+        "raw": "{stp_port_id=\"32770\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s2-eth4": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s3-eth1": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s3-eth4": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s4-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth2": {
+        "raw": "{stp_port_id=\"32773\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth3": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s4-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s4-eth5": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s5-eth1": {
+        "raw": "{stp_port_id=\"32769\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth2": {
+        "raw": "{stp_port_id=\"32770\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth3": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s5-eth4": {
+        "raw": "{stp_port_id=\"32771\", stp_role=designated, stp_sec_in_state=\"1997\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6": {
+        "raw": "{}",
+        "stp_state": null
+      },
+      "s6-eth1": {
+        "raw": "{stp_port_id=\"32772\", stp_role=designated, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth2": {
+        "raw": "{stp_port_id=\"32769\", stp_role=root, stp_sec_in_state=\"8523\", stp_state=forwarding}",
+        "stp_state": "forwarding"
+      },
+      "s6-eth3": {
+        "raw": "{stp_port_id=\"32771\", stp_role=alternate, stp_sec_in_state=\"8551\", stp_state=blocking}",
+        "stp_state": "blocking"
+      },
+      "s6-eth4": {
+        "raw": "{stp_port_id=\"32770\", stp_role=alternate, stp_sec_in_state=\"2026\", stp_state=blocking}",
+        "stp_state": "blocking"
+      }
+    }
+  },
+  "pairwise_pings": [
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.067 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.067/0.067/0.067/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.068 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.068/0.068/0.068/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.052 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.052/0.052/0.052/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.301 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.301/0.301/0.301/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.269 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.269/0.269/0.269/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.084 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.084/0.084/0.084/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.054 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.054/0.054/0.054/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h1",
+      "src_ip": "10.0.0.1"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.045 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.101 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.101/0.101/0.101/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.050 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.050/0.050/0.050/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.360 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.360/0.360/0.360/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.324 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.324/0.324/0.324/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.079 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.079/0.079/0.079/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.046 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.046/0.046/0.046/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "h2",
+      "src_ip": "10.0.0.4"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.065 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.065/0.065/0.065/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.046 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.046/0.046/0.046/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.036 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.036/0.036/0.036/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.269 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.269/0.269/0.269/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.241 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.241/0.241/0.241/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.045 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.038 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.038/0.038/0.038/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p1",
+      "src_ip": "10.0.0.3"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.032 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.037 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.037/0.037/0.037/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.060 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.060/0.060/0.060/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.336 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.336/0.336/0.336/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.232 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.232/0.232/0.232/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.064 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.064/0.064/0.064/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.050 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.050/0.050/0.050/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "p2",
+      "src_ip": "10.0.0.6"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.024 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.024/0.024/0.024/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.032 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.032/0.032/0.032/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.027 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.027/0.027/0.027/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.081 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.081/0.081/0.081/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.272 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.272/0.272/0.272/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.337 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.337/0.337/0.337/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.281 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.281/0.281/0.281/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r1",
+      "src_ip": "10.0.0.2"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.033 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.028 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.028/0.028/0.028/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.029 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.029/0.029/0.029/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.028 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.028/0.028/0.028/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.039 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.039/0.039/0.039/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.284 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.284/0.284/0.284/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.272 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.272/0.272/0.272/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "r2",
+      "src_ip": "10.0.0.5"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.040 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.040/0.040/0.040/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.033 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.033/0.033/0.033/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.029 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.029/0.029/0.029/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.036 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.036/0.036/0.036/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.043 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.043/0.043/0.043/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.055 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.055/0.055/0.055/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "srv2",
+      "dst_ip": "10.0.0.8",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.8 (10.0.0.8) 56(84) bytes of data.\r\n64 bytes from 10.0.0.8: icmp_seq=1 ttl=64 time=0.051 ms\r\n\r\n--- 10.0.0.8 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.051/0.051/0.051/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv1",
+      "src_ip": "10.0.0.7"
+    },
+    {
+      "dst": "h1",
+      "dst_ip": "10.0.0.1",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.\r\n64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=0.030 ms\r\n\r\n--- 10.0.0.1 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.030/0.030/0.030/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "h2",
+      "dst_ip": "10.0.0.4",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.034 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.034/0.034/0.034/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "p1",
+      "dst_ip": "10.0.0.3",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.\r\n64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=0.030 ms\r\n\r\n--- 10.0.0.3 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.030/0.030/0.030/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "p2",
+      "dst_ip": "10.0.0.6",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.6 (10.0.0.6) 56(84) bytes of data.\r\n64 bytes from 10.0.0.6: icmp_seq=1 ttl=64 time=0.068 ms\r\n\r\n--- 10.0.0.6 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.068/0.068/0.068/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "r1",
+      "dst_ip": "10.0.0.2",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.047 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.047/0.047/0.047/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "r2",
+      "dst_ip": "10.0.0.5",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.5 (10.0.0.5) 56(84) bytes of data.\r\n64 bytes from 10.0.0.5: icmp_seq=1 ttl=64 time=0.041 ms\r\n\r\n--- 10.0.0.5 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.041/0.041/0.041/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    },
+    {
+      "dst": "srv1",
+      "dst_ip": "10.0.0.7",
+      "loss_percent": 0.0,
+      "output": "PING 10.0.0.7 (10.0.0.7) 56(84) bytes of data.\r\n64 bytes from 10.0.0.7: icmp_seq=1 ttl=64 time=0.045 ms\r\n\r\n--- 10.0.0.7 ping statistics ---\r\n1 packets transmitted, 1 received, 0% packet loss, time 0ms\r\nrtt min/avg/max/mdev = 0.045/0.045/0.045/0.000 ms\r\n",
+      "received": 1,
+      "sent": 1,
+      "src": "srv2",
+      "src_ip": "10.0.0.8"
+    }
+  ],
+  "pingall": {
+    "loss_percent": 0.0,
+    "output": ""
+  }
+}

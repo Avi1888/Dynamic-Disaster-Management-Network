@@ -1,0 +1,349 @@
+{
+  "bridges": {
+    "argv": [
+      "ovs-vsctl",
+      "list-br"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "s1\ns2\ns3\ns4\ns5\ns6\n"
+  },
+  "captured_utc": "2026-12-03T11:21:33.897262+00:00",
+  "controller": {
+    "active_directed_links": 16,
+    "active_inter_switch_egress_ports": 16,
+    "active_physical_links": 8,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 30706.334509186,
+    "links": [
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.098721223999746,
+        "dst_sample_time_monotonic": 30706.184442432,
+        "dst_utilization": 3.837366999074651e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 3.965739343999303,
+        "src_sample_time_monotonic": 30706.317424312,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.0979719669994665,
+        "dst_sample_time_monotonic": 30706.185191689,
+        "dst_utilization": 2.8787700547054843e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 3.948654470001202,
+        "src_sample_time_monotonic": 30706.334509186,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.0979719669994665,
+        "dst_sample_time_monotonic": 30706.185191689,
+        "dst_utilization": 2.8787700547054843e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 4.098721223999746,
+        "src_sample_time_monotonic": 30706.184442432,
+        "src_utilization": 3.837366999074651e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.107335739001428,
+        "dst_sample_time_monotonic": 30706.175827917,
+        "dst_utilization": 2.880587922235309e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.948654470001202,
+        "src_sample_time_monotonic": 30706.334509186,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 4.1043072329994175,
+        "dst_sample_time_monotonic": 30706.178856423,
+        "dst_utilization": 3.839698064574587e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.098721223999746,
+        "src_sample_time_monotonic": 30706.184442432,
+        "src_utilization": 4.508906223912715e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.107335739001428,
+        "dst_sample_time_monotonic": 30706.175827917,
+        "dst_utilization": 3.840783896313745e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.0979719669994665,
+        "src_sample_time_monotonic": 30706.185191689,
+        "src_utilization": 2.8787700547054843e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 4.1043072329994175,
+        "dst_sample_time_monotonic": 30706.178856423,
+        "dst_utilization": 3.839698064574587e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 4.0979719669994665,
+        "src_sample_time_monotonic": 30706.185191689,
+        "src_utilization": 2.8787700547054843e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 4.1043072329994175,
+        "dst_sample_time_monotonic": 30706.178856423,
+        "dst_utilization": 3.839698064574587e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 4.107335739001428,
+        "src_sample_time_monotonic": 30706.175827917,
+        "src_utilization": 3.840783896313745e-06
+      }
+    ],
+    "max_utilization": 4.508906223912715e-06,
+    "max_utilization_sample_time_monotonic": 30706.184442432,
+    "qos_enabled": true,
+    "routing_algorithm": "ecmp",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 16
+  },
+  "flows": {
+    "s1": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s1"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.758s, table=0, n_packets=169, n_bytes=10140, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.970s, table=0, n_packets=36, n_bytes=3528, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:5\n cookie=0xd15a5701, duration=3.866s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=0.772s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=5,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=0.767s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:5\n cookie=0x0, duration=113.801s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.801s, table=0, n_packets=189, n_bytes=15030, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s2": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s2"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.752s, table=0, n_packets=254, n_bytes=15240, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.973s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.869s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=0.775s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:3\n cookie=0xd15a5701, duration=0.770s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:1\n cookie=0x0, duration=113.766s, table=0, n_packets=5, n_bytes=210, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.766s, table=0, n_packets=195, n_bytes=15442, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s3": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s3"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.764s, table=0, n_packets=258, n_bytes=15480, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.976s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=3.872s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=0.778s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=3,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:2\n cookie=0xd15a5701, duration=0.773s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:3\n cookie=0x0, duration=113.790s, table=0, n_packets=3, n_bytes=126, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.790s, table=0, n_packets=183, n_bytes=14410, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s4": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s4"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.760s, table=0, n_packets=344, n_bytes=20640, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.979s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0xd15a5701, duration=3.875s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=0.781s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=2,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:3\n cookie=0xd15a5701, duration=0.776s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=3,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:2\n cookie=0x0, duration=113.792s, table=0, n_packets=3, n_bytes=126, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.792s, table=0, n_packets=182, n_bytes=14335, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s5": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.762s, table=0, n_packets=257, n_bytes=15420, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=113.774s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.774s, table=0, n_packets=194, n_bytes=15463, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s6": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s6"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=113.772s, table=0, n_packets=258, n_bytes=15480, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=113.798s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=113.798s, table=0, n_packets=201, n_bytes=15412, priority=0 actions=CONTROLLER:65535\n"
+    }
+  },
+  "links": [
+    {
+      "intf1": "h1-eth0",
+      "intf2": "s1-eth1",
+      "node1": "h1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "h2-eth0",
+      "intf2": "s2-eth1",
+      "node1": "h2",
+      "node2": "s2",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "p1-eth0",
+      "intf2": "s1-eth3",
+      "node1": "p1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "p2-eth0",
+      "intf2": "s4-eth1",
+      "node1": "p2",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "r1-eth0",
+      "intf2": "s1-eth2",
+      "node1": "r1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "r2-eth0",
+      "intf2": "s3-eth1",
+      "node1": "r2",
+      "node2": "s3",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s1-eth4",
+      "intf2": "s2-eth2",
+      "node1": "s1",
+      "node2": "s2",
+      "up1": false,
+      "up2": false
+    },
+    {
+      "intf1": "s1-eth5",
+      "intf2": "s3-eth2",
+      "node1": "s1",
+      "node2": "s3",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s2-eth3",
+      "intf2": "s4-eth2",
+      "node1": "s2",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s2-eth4",
+      "intf2": "s5-eth2",
+      "node1": "s2",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s3-eth3",
+      "intf2": "s4-eth3",
+      "node1": "s3",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s3-eth4",
+      "intf2": "s6-eth2",
+      "node1": "s3",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s4-eth4",
+      "intf2": "s5-eth3",
+      "node1": "s4",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s4-eth5",
+      "intf2": "s6-eth3",
+      "node1": "s4",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s5-eth4",
+      "intf2": "s6-eth4",
+      "node1": "s5",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "srv1-eth0",
+      "intf2": "s5-eth1",
+      "node1": "srv1",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "srv2-eth0",
+      "intf2": "s6-eth1",
+      "node1": "srv2",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    }
+  ]
+}

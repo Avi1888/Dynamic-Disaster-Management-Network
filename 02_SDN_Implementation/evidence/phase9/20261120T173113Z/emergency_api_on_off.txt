@@ -1,0 +1,49 @@
+timestamp_utc=2026-11-20T17:34:21Z
+
+--- initial status ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 25
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"OFF"}
+
+--- emergency ON ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 24
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"ON"}
+
+--- status while ON ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 24
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"ON"}
+
+--- emergency OFF ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 25
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"OFF"}
+
+--- final status ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 25
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"OFF"}
+
+--- emergency OFF cleanup ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 25
+Date: Fri, 20 Nov 2026 17:34:21 GMT
+
+{"emergency_mode":"OFF"}

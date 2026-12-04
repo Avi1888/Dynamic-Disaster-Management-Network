@@ -1,0 +1,8 @@
+mininet_pid=5187
+old_ryu_pid=7265
+new_ryu_pid=7755
+log_file=/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261120T172432Z_fix_validation/ryu.log
+mininet_pid_after=5187
+   5187 python3 topology/disaster_topology.py
+ryu_pid_after=7755
+   7755 /home/mahati/miniconda3/envs/sdn-ryu/bin/python /home/mahati/miniconda3/envs/sdn-ryu/bin/ryu-manager --observe-links --ofp-listen-host 127.0.0.1 --ofp-tcp-listen-port 6653 --wsapi-host 127.0.0.1 --wsapi-port 8080 controller/emergency_controller.py

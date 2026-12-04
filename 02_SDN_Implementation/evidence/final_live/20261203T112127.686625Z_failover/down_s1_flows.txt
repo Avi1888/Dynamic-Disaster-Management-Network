@@ -1,0 +1,8 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=113.758s, table=0, n_packets=169, n_bytes=10140, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0xd15a5701, duration=3.970s, table=0, n_packets=36, n_bytes=3528, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:5
+ cookie=0xd15a5701, duration=3.866s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=5,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1
+ cookie=0xd15a5701, duration=0.772s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=5,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0xd15a5701, duration=0.767s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02 actions=output:5
+ cookie=0x0, duration=113.801s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=113.801s, table=0, n_packets=189, n_bytes=15030, priority=0 actions=CONTROLLER:65535

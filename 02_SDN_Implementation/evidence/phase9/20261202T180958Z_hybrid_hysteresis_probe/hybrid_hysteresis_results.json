@@ -1,0 +1,434 @@
+{
+  "controller_initial_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 3992.823336946,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 0.3891084840001895,
+        "dst_utilization": 2.8705172708822403e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 0.3866597260002891,
+        "src_utilization": 4.948487456757619e-06
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 0.38753042000007554,
+        "dst_utilization": 4.939839593831568e-06,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 0.3866597260002891,
+        "src_utilization": 2.8733152974721654e-06
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 0.390580133000185,
+        "dst_utilization": 3.819732729612393e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 0.3891084840001895,
+        "src_utilization": 3.9868295428920006e-06
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 0.390580133000185,
+        "dst_utilization": 4.933821442416007e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 0.38753042000007554,
+        "src_utilization": 3.824391943611537e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 0.3856387350001569,
+        "dst_utilization": 3.833475365126535e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 0.3891084840001895,
+        "src_utilization": 3.9868295428920006e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 0.39223510300007547,
+        "dst_utilization": 3.819282034960019e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 0.38753042000007554,
+        "src_utilization": 4.939839593831568e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 0.3856387350001569,
+        "dst_utilization": 3.833475365126535e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 0.390580133000185,
+        "src_utilization": 3.819732729612393e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 0.39223510300007547,
+        "dst_utilization": 3.819282034960019e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 0.390580133000185,
+        "src_utilization": 2.8647995472092945e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 0.39223510300007547,
+        "dst_utilization": 3.819282034960019e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 0.3856387350001569,
+        "src_utilization": 3.833475365126535e-06
+      }
+    ],
+    "max_utilization": 4.948487456757619e-06,
+    "max_utilization_sample_time_monotonic": 3992.822315955,
+    "qos_enabled": true,
+    "routing_algorithm": "hybrid",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "error": "RuntimeError: entry_70_percent expected hybrid_congestion_active=True but observed False",
+  "finished_utc": "2026-12-02T18:10:19.051802+00:00",
+  "note": "The live middle phase targets the measured 60%-to-70% band; exact boundary behavior is covered by unit tests.",
+  "phases": {
+    "entry_70_percent": {
+      "actual_congestion_active": false,
+      "controller_status": {
+        "active_directed_links": 18,
+        "active_inter_switch_egress_ports": 18,
+        "active_physical_links": 9,
+        "connected_switch_count": 6,
+        "connected_switches": [
+          "0000000000000001",
+          "0000000000000002",
+          "0000000000000003",
+          "0000000000000004",
+          "0000000000000005",
+          "0000000000000006"
+        ],
+        "emergency_mode": "OFF",
+        "hybrid_congestion_active": false,
+        "hybrid_congestion_threshold": 0.7,
+        "hybrid_exit_threshold": 0.6,
+        "hybrid_last_decision": {
+          "algorithm": "dijkstra",
+          "candidate_paths": [
+            [
+              1,
+              2
+            ]
+          ],
+          "candidate_utilization": 0.0006316438008238167,
+          "decision_time_monotonic": 4013.00870598,
+          "destination_dpid": "0000000000000002",
+          "equal_path_count": 1,
+          "fabric_max_utilization": 0.8665520536943931,
+          "fallback_used": false,
+          "hybrid_congestion_active": false,
+          "reason": "normal conditions; one shortest path",
+          "source_dpid": "0000000000000001",
+          "stats_valid": true
+        },
+        "hybrid_route_decisions": {
+          "0000000000000001:0000000000000001": {
+            "algorithm": "dijkstra",
+            "candidate_paths": [
+              [
+                1
+              ]
+            ],
+            "candidate_utilization": 0.0,
+            "decision_time_monotonic": 3993.24668761,
+            "destination_dpid": "0000000000000001",
+            "equal_path_count": 1,
+            "fabric_max_utilization": 4.948487456757619e-06,
+            "fallback_used": false,
+            "hybrid_congestion_active": false,
+            "reason": "normal conditions; one shortest path",
+            "source_dpid": "0000000000000001",
+            "stats_valid": true
+          },
+          "0000000000000001:0000000000000002": {
+            "algorithm": "dijkstra",
+            "candidate_paths": [
+              [
+                1,
+                2
+              ]
+            ],
+            "candidate_utilization": 0.0006316438008238167,
+            "decision_time_monotonic": 4013.00870598,
+            "destination_dpid": "0000000000000002",
+            "equal_path_count": 1,
+            "fabric_max_utilization": 0.8665520536943931,
+            "fallback_used": false,
+            "hybrid_congestion_active": false,
+            "reason": "normal conditions; one shortest path",
+            "source_dpid": "0000000000000001",
+            "stats_valid": true
+          },
+          "0000000000000002:0000000000000001": {
+            "algorithm": "dijkstra",
+            "candidate_paths": [
+              [
+                2,
+                1
+              ]
+            ],
+            "candidate_utilization": 3.833340050063886e-06,
+            "decision_time_monotonic": 4012.238017825,
+            "destination_dpid": "0000000000000001",
+            "equal_path_count": 1,
+            "fabric_max_utilization": 0.8627496245059141,
+            "fallback_used": false,
+            "hybrid_congestion_active": false,
+            "reason": "normal conditions; one shortest path",
+            "source_dpid": "0000000000000002",
+            "stats_valid": true
+          },
+          "0000000000000002:0000000000000002": {
+            "algorithm": "dijkstra",
+            "candidate_paths": [
+              [
+                2
+              ]
+            ],
+            "candidate_utilization": 0.0,
+            "decision_time_monotonic": 4007.858675576,
+            "destination_dpid": "0000000000000002",
+            "equal_path_count": 1,
+            "fabric_max_utilization": 0.8627496245059141,
+            "fallback_used": false,
+            "hybrid_congestion_active": false,
+            "reason": "normal conditions; one shortest path",
+            "source_dpid": "0000000000000002",
+            "stats_valid": true
+          },
+          "0000000000000003:0000000000000002": {
+            "algorithm": "congestion",
+            "candidate_paths": [
+              [
+                3,
+                1,
+                2
+              ],
+              [
+                3,
+                4,
+                2
+              ]
+            ],
+            "candidate_utilization": 0.8655268505825442,
+            "decision_time_monotonic": 4012.886190916,
+            "destination_dpid": "0000000000000002",
+            "equal_path_count": 2,
+            "fabric_max_utilization": 0.8665520536943931,
+            "fallback_used": false,
+            "hybrid_congestion_active": true,
+            "reason": "utilization is above hybrid congestion threshold/hysteresis state",
+            "source_dpid": "0000000000000003",
+            "stats_valid": true
+          }
+        },
+        "latest_sample_time_monotonic": 4012.887064512,
+        "links": [
+          {
+            "dst_dpid": "0000000000000002",
+            "dst_port": 2,
+            "dst_sample_age_seconds": 0.15684631300018737,
+            "dst_utilization": 5.586601025708789e-06,
+            "src_dpid": "0000000000000001",
+            "src_port": 4,
+            "src_sample_age_seconds": 0.1555317880001894,
+            "src_utilization": 0.0006316438008238167
+          },
+          {
+            "dst_dpid": "0000000000000003",
+            "dst_port": 2,
+            "dst_sample_age_seconds": 0.141608634000022,
+            "dst_utilization": 3.820149637600997e-06,
+            "src_dpid": "0000000000000001",
+            "src_port": 5,
+            "src_sample_age_seconds": 0.1555317880001894,
+            "src_utilization": 0.8665520536943931
+          },
+          {
+            "dst_dpid": "0000000000000004",
+            "dst_port": 2,
+            "dst_sample_age_seconds": 0.16067346499994528,
+            "dst_utilization": 0.8655268505825442,
+            "src_dpid": "0000000000000002",
+            "src_port": 3,
+            "src_sample_age_seconds": 0.15684631300018737,
+            "src_utilization": 2.873109098935949e-06
+          },
+          {
+            "dst_dpid": "0000000000000004",
+            "dst_port": 3,
+            "dst_sample_age_seconds": 0.16067346499994528,
+            "dst_utilization": 3.832313483624482e-06,
+            "src_dpid": "0000000000000003",
+            "src_port": 3,
+            "src_sample_age_seconds": 0.141608634000022,
+            "src_utilization": 0.8636701264878186
+          },
+          {
+            "dst_dpid": "0000000000000005",
+            "dst_port": 2,
+            "dst_sample_age_seconds": 0.1241191770000114,
+            "dst_utilization": 3.8106323784323044e-06,
+            "src_dpid": "0000000000000002",
+            "src_port": 4,
+            "src_sample_age_seconds": 0.15684631300018737,
+            "src_utilization": 2.873109098935949e-06
+          },
+          {
+            "dst_dpid": "0000000000000006",
+            "dst_port": 2,
+            "dst_sample_age_seconds": 0.16212360899999112,
+            "dst_utilization": 3.8321199259566164e-06,
+            "src_dpid": "0000000000000003",
+            "src_port": 4,
+            "src_sample_age_seconds": 0.141608634000022,
+            "src_utilization": 3.820149637600997e-06
+          },
+          {
+            "dst_dpid": "0000000000000005",
+            "dst_port": 3,
+            "dst_sample_age_seconds": 0.1241191770000114,
+            "dst_utilization": 3.8106323784323044e-06,
+            "src_dpid": "0000000000000004",
+            "src_port": 4,
+            "src_sample_age_seconds": 0.16067346499994528,
+            "src_utilization": 3.832313483624482e-06
+          },
+          {
+            "dst_dpid": "0000000000000006",
+            "dst_port": 3,
+            "dst_sample_age_seconds": 0.16212360899999112,
+            "dst_utilization": 2.8740899444674623e-06,
+            "src_dpid": "0000000000000004",
+            "src_port": 5,
+            "src_sample_age_seconds": 0.16067346499994528,
+            "src_utilization": 3.832313483624482e-06
+          },
+          {
+            "dst_dpid": "0000000000000006",
+            "dst_port": 4,
+            "dst_sample_age_seconds": 0.16212360899999112,
+            "dst_utilization": 3.8321199259566164e-06,
+            "src_dpid": "0000000000000005",
+            "src_port": 4,
+            "src_sample_age_seconds": 0.1241191770000114,
+            "src_utilization": 3.8106323784323044e-06
+          }
+        ],
+        "max_utilization": 0.8665520536943931,
+        "max_utilization_sample_time_monotonic": 4012.855651901,
+        "qos_enabled": true,
+        "routing_algorithm": "hybrid",
+        "stats_max_age_seconds": 15.0,
+        "usable_utilization_ports": 18
+      },
+      "expected_congestion_active": true,
+      "forward_route_decision": {
+        "algorithm": "dijkstra",
+        "candidate_paths": [
+          [
+            1,
+            2
+          ]
+        ],
+        "candidate_utilization": 0.0006316438008238167,
+        "decision_time_monotonic": 4013.00870598,
+        "destination_dpid": "0000000000000002",
+        "equal_path_count": 1,
+        "fabric_max_utilization": 0.8665520536943931,
+        "fallback_used": false,
+        "hybrid_congestion_active": false,
+        "reason": "normal conditions; one shortest path",
+        "source_dpid": "0000000000000001",
+        "stats_valid": true
+      },
+      "hybrid_decision_after_trigger": {
+        "algorithm": "dijkstra",
+        "candidate_paths": [
+          [
+            1,
+            2
+          ]
+        ],
+        "candidate_utilization": 0.0006316438008238167,
+        "destination_dpid": "0000000000000002",
+        "fabric_max_utilization": 0.8665520536943931,
+        "fallback_used": false,
+        "hybrid_congestion_active": false,
+        "max_utilization": 0.8665520536943931,
+        "reason": "normal conditions; one shortest path",
+        "source_dpid": "0000000000000001"
+      },
+      "hybrid_decision_before_trigger": {
+        "algorithm": "congestion",
+        "candidate_paths": [
+          [
+            1,
+            2
+          ]
+        ],
+        "candidate_utilization": 0.8627496245059141,
+        "destination_dpid": "0000000000000002",
+        "fabric_max_utilization": 0.8627496245059141,
+        "fallback_used": false,
+        "hybrid_congestion_active": true,
+        "max_utilization": 0.8627496245059141,
+        "reason": "utilization is above hybrid congestion threshold/hysteresis state",
+        "source_dpid": "0000000000000001"
+      },
+      "load_cleanup": {
+        "client_cleanup": "terminated",
+        "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.4, UDP port 55101\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 39428 connected with 10.0.0.4 port 55101\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-13.2480 sec   132 MBytes  83.9 Mbits/sec\n[  1] Sent 94499 datagrams\n[  1] Server Report:\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-13.2472 sec   132 MBytes  83.7 Mbits/sec   0.000 ms 209/94498 (0%)\n[  1] 0.0000-13.2472 sec  397 datagrams received out-of-order\n",
+        "server_cleanup": "terminated",
+        "server_output": "------------------------------------------------------------\nServer listening on UDP port 55101\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-13.2472 sec   132 MBytes  83.7 Mbits/sec   0.025 ms 209/94498 (0.22%)\n[  1] 0.0000-13.2472 sec  397 datagrams received out-of-order\n[  5] WARNING: ack of last datagram failed.\n[  2] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  2] 0.0000-0.0004 sec  2.87 KBytes  65.9 Mbits/sec    -nan ms 94497/94499 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  3] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  3] 0.0000-0.0017 sec  2.87 KBytes  14.0 Mbits/sec    -nan ms 94499/94501 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  4] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  4] 0.0000-0.0017 sec  2.87 KBytes  13.6 Mbits/sec    -nan ms 94501/94503 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  5] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  5] 0.0000-0.0040 sec  4.31 KBytes  8.91 Mbits/sec   9.768 ms 94502/94505 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  6] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  6] 0.0000-0.0033 sec  4.31 KBytes  10.8 Mbits/sec   8.832 ms 94504/94507 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  7] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  7] 0.0000-0.0034 sec  4.31 KBytes  10.3 Mbits/sec   8.746 ms 94506/94509 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[  8] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  8] 0.0000-0.0080 sec  7.18 KBytes  7.35 Mbits/sec   3.072 ms 94507/94512 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[  9] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  9] 0.0000-0.0071 sec  5.74 KBytes  6.66 Mbits/sec   4.405 ms 94511/94515 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 10] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 10] 0.0000-0.0099 sec  8.61 KBytes  7.13 Mbits/sec   2.354 ms 94512/94518 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 11] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 11] 0.0000-0.0035 sec  4.31 KBytes  10.1 Mbits/sec   8.338 ms 94517/94520 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n[ 12] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 12] 0.0000-0.0033 sec  4.31 KBytes  10.8 Mbits/sec   8.285 ms 94519/94522 (1e+02%)\n[  6] WARNING: ack of last datagram failed.\n[ 13] local 10.0.0.4 port 55101 connected with 10.0.0.1 port 39428\nWaiting for server threads to complete. Interrupt again to force quit.\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[ 13] 0.0000-0.0400 sec  15.8 KBytes  3.24 Mbits/sec   1.037 ms 93555/93566 (1e+02%)\n[  5] WARNING: ack of last datagram failed.\n"
+      },
+      "measured_utilization_after_trigger": 0.0006316438008238167,
+      "measured_utilization_before_trigger": 0.8627496245059141,
+      "offered_rate": "80M",
+      "pass": false,
+      "trigger_flow_output": "------------------------------------------------------------\nClient connecting to 10.0.0.4, UDP port 55201\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 60372 connected with 10.0.0.4 port 55201\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-2.0193 sec   260 KBytes  1.05 Mbits/sec\n[  1] Sent 182 datagrams\n[  1] Server Report:\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-2.0114 sec   260 KBytes  1.06 Mbits/sec   0.000 ms 0/181 (0%)\n",
+      "usable_utilization_ports": 18
+    }
+  },
+  "started_utc": "2026-12-02T18:09:58.871526+00:00",
+  "status": "NOT DEMONSTRATED"
+}

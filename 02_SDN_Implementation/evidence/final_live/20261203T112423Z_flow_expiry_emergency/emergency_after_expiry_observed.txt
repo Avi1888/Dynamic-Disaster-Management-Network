@@ -1,0 +1,6 @@
+Observed during live flow-expiry stage, after normal-flow expiry and before emergency mode was switched OFF.
+Read-only command: sudo ovs-ofctl -O OpenFlow13 dump-flows s1 | grep 'cookie=0xd15a57e'
+Observed output:
+ cookie=0xd15a57e, duration=323.181s, table=0, n_packets=1, n_bytes=62, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1
+Controller API status at that time: {"emergency_mode":"ON"}
+The observation was made after the normal H2-to-Srv2 ICMP flow was absent and the controller logged its retirement. Emergency mode was subsequently switched OFF; the resulting final dumps show the emergency cookie removed.

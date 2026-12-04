@@ -1,0 +1,2 @@
+Controller could not confirm the emergency mode change.
+Controller response: {"error": "No active R1-to-H1 route is available; emergency rules were not installed. Confirm host discovery and restore an active path, then retry."}

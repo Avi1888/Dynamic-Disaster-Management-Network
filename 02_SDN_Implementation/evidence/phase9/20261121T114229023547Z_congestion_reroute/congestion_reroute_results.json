@@ -1,0 +1,61 @@
+{
+  "controller_config": {
+    "algorithm": "congestion",
+    "congestion_weight": 10.0,
+    "link_capacity_bps": 100000000,
+    "route_invalidation_change_threshold": 0.1,
+    "stats_interval_seconds": 5.0,
+    "stats_max_age_seconds": 15.0
+  },
+  "controller_freshness_note": "Confirm the Ryu terminal reports usable=18/18 and no missing/stale fallback for the post-load S2-to-S6 route.",
+  "error": "ValueError: matching H2 UDP flow rule is missing on S2",
+  "evidence_dir": "/mnt/c/Users/Mahati/OneDrive/Mahati One drive/Desktop/Dynamic-Disaster-Management-Network/02_SDN_Implementation/evidence/phase9/20261121T114229023547Z_congestion_reroute",
+  "finished_utc": "2026-11-21T11:42:45.095399+00:00",
+  "link_settings_changed": false,
+  "ovs_link_capacities": {
+    "s2-eth3": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s2-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s4-eth2": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s4-eth5": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s5-eth2": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s5-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s6-eth3": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    },
+    "s6-eth4": {
+      "queue3_max_rate_bps": 100000000,
+      "root_capacity_bps": 100000000
+    }
+  },
+  "route_probes": [
+    {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.8, UDP port 55359\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.4 port 51320 connected with 10.0.0.8 port 55359\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-2.0191 sec   260 KBytes  1.05 Mbits/sec\n[  1] Sent 182 datagrams\n[  5] WARNING: did not receive ack of last datagram after 10 tries.\n",
+      "client_returncode": 0,
+      "port": 55359
+    }
+  ],
+  "started_utc": "2026-11-21T11:42:29.029816+00:00",
+  "status": "NOT DEMONSTRATED",
+  "traffic_shaping_changed": false,
+  "validation_target_note": "0.70 is a conservative measurement target, not a congestion-mode route cutoff; congestion routing uses the configured continuous cost.",
+  "validation_target_utilization": 0.7
+}

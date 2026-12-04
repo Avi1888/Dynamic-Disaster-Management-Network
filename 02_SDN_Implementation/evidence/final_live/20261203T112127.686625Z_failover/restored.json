@@ -1,0 +1,361 @@
+{
+  "bridges": {
+    "argv": [
+      "ovs-vsctl",
+      "list-br"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "s1\ns2\ns3\ns4\ns5\ns6\n"
+  },
+  "captured_utc": "2026-12-03T11:21:43.067825+00:00",
+  "controller": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 30716.189181209,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.272541047001141,
+        "dst_sample_time_monotonic": 30716.181401669,
+        "dst_utilization": 6.176186529064401e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.2789604919998965,
+        "src_sample_time_monotonic": 30716.174982224,
+        "src_utilization": 0.00011259664033158885
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.2714674010021554,
+        "dst_sample_time_monotonic": 30716.182475315,
+        "dst_utilization": 7.608039926115826e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 3.2789604919998965,
+        "src_sample_time_monotonic": 30716.174982224,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.267486104999989,
+        "dst_sample_time_monotonic": 30716.186456611,
+        "dst_utilization": 7.752606528259095e-05,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 3.272541047001141,
+        "src_sample_time_monotonic": 30716.181401669,
+        "src_utilization": 1.8906693456319594e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.267486104999989,
+        "dst_sample_time_monotonic": 30716.186456611,
+        "dst_utilization": 7.477328179196221e-05,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 3.2714674010021554,
+        "src_sample_time_monotonic": 30716.182475315,
+        "src_utilization": 7.547201223002947e-05
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.264761507001822,
+        "dst_sample_time_monotonic": 30716.189181209,
+        "dst_utilization": 4.952792587267353e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.272541047001141,
+        "src_sample_time_monotonic": 30716.181401669,
+        "src_utilization": 1.8906693456319594e-05
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 3.2705448860033357,
+        "dst_sample_time_monotonic": 30716.18339783,
+        "dst_utilization": 4.960519210603018e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.2714674010021554,
+        "src_sample_time_monotonic": 30716.182475315,
+        "src_utilization": 1.1943598032159947e-05
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.264761507001822,
+        "dst_sample_time_monotonic": 30716.189181209,
+        "dst_utilization": 4.952792587267353e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.267486104999989,
+        "src_sample_time_monotonic": 30716.186456611,
+        "src_utilization": 1.2899671473527727e-05
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 3.2705448860033357,
+        "dst_sample_time_monotonic": 30716.18339783,
+        "dst_utilization": 3.840401969499111e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 3.267486104999989,
+        "src_sample_time_monotonic": 30716.186456611,
+        "src_utilization": 3.8410932427377845e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 3.2705448860033357,
+        "dst_sample_time_monotonic": 30716.18339783,
+        "dst_utilization": 3.840401969499111e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 3.264761507001822,
+        "src_sample_time_monotonic": 30716.189181209,
+        "src_utilization": 4.952792587267353e-06
+      }
+    ],
+    "max_utilization": 0.00011259664033158885,
+    "max_utilization_sample_time_monotonic": 30716.174982224,
+    "qos_enabled": true,
+    "routing_algorithm": "ecmp",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "flows": {
+    "s1": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s1"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.928s, table=0, n_packets=179, n_bytes=10740, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.687s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:4\n cookie=0xd15a5701, duration=3.579s, table=0, n_packets=34, n_bytes=3332, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=4,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0x0, duration=122.971s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.971s, table=0, n_packets=211, n_bytes=16870, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s2": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s2"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.922s, table=0, n_packets=272, n_bytes=16320, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a5701, duration=3.690s, table=0, n_packets=35, n_bytes=3430, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=2,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.4 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=3.582s, table=0, n_packets=34, n_bytes=3332, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.4,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:2\n cookie=0x0, duration=122.936s, table=0, n_packets=5, n_bytes=210, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.936s, table=0, n_packets=211, n_bytes=16698, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s3": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s3"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.934s, table=0, n_packets=280, n_bytes=16800, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=122.960s, table=0, n_packets=3, n_bytes=126, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.960s, table=0, n_packets=199, n_bytes=15662, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s4": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s4"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.930s, table=0, n_packets=372, n_bytes=22320, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=122.962s, table=0, n_packets=3, n_bytes=126, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.962s, table=0, n_packets=199, n_bytes=15661, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s5": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.932s, table=0, n_packets=278, n_bytes=16680, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=122.944s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.944s, table=0, n_packets=210, n_bytes=16719, priority=0 actions=CONTROLLER:65535\n"
+    },
+    "s6": {
+      "argv": [
+        "ovs-ofctl",
+        "-O",
+        "OpenFlow13",
+        "dump-flows",
+        "s6"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=122.943s, table=0, n_packets=279, n_bytes=16740, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0x0, duration=122.969s, table=0, n_packets=4, n_bytes=168, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=122.969s, table=0, n_packets=216, n_bytes=16594, priority=0 actions=CONTROLLER:65535\n"
+    }
+  },
+  "links": [
+    {
+      "intf1": "h1-eth0",
+      "intf2": "s1-eth1",
+      "node1": "h1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "h2-eth0",
+      "intf2": "s2-eth1",
+      "node1": "h2",
+      "node2": "s2",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "p1-eth0",
+      "intf2": "s1-eth3",
+      "node1": "p1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "p2-eth0",
+      "intf2": "s4-eth1",
+      "node1": "p2",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "r1-eth0",
+      "intf2": "s1-eth2",
+      "node1": "r1",
+      "node2": "s1",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "r2-eth0",
+      "intf2": "s3-eth1",
+      "node1": "r2",
+      "node2": "s3",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s1-eth4",
+      "intf2": "s2-eth2",
+      "node1": "s1",
+      "node2": "s2",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s1-eth5",
+      "intf2": "s3-eth2",
+      "node1": "s1",
+      "node2": "s3",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s2-eth3",
+      "intf2": "s4-eth2",
+      "node1": "s2",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s2-eth4",
+      "intf2": "s5-eth2",
+      "node1": "s2",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s3-eth3",
+      "intf2": "s4-eth3",
+      "node1": "s3",
+      "node2": "s4",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s3-eth4",
+      "intf2": "s6-eth2",
+      "node1": "s3",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s4-eth4",
+      "intf2": "s5-eth3",
+      "node1": "s4",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s4-eth5",
+      "intf2": "s6-eth3",
+      "node1": "s4",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "s5-eth4",
+      "intf2": "s6-eth4",
+      "node1": "s5",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "srv1-eth0",
+      "intf2": "s5-eth1",
+      "node1": "srv1",
+      "node2": "s5",
+      "up1": true,
+      "up2": true
+    },
+    {
+      "intf1": "srv2-eth0",
+      "intf2": "s6-eth1",
+      "node1": "srv2",
+      "node2": "s6",
+      "up1": true,
+      "up2": true
+    }
+  ]
+}

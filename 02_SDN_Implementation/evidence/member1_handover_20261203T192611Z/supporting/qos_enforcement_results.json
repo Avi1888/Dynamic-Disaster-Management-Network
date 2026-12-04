@@ -1,0 +1,329 @@
+{
+  "checks": {
+    "emergency": {
+      "client_completed": true,
+      "matching_flows": [
+        " cookie=0xd15a57e, duration=22.060s, table=0, n_packets=60282, n_bytes=91146384, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1"
+      ],
+      "matching_set_queue_flow_found": true,
+      "minimum_mbps": 20.0,
+      "minimum_throughput_check": true,
+      "pass": true,
+      "queue_counter_available": true,
+      "queue_counter_delta": {
+        "bytes": 91146384,
+        "errors": 0,
+        "packets": 60282
+      },
+      "queue_counter_increased": true,
+      "queue_counter_reset": false,
+      "queue_error_delta": 0,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": true,
+      "queue_id": 1,
+      "receiver_throughput_mbps": 35.4
+    },
+    "public": {
+      "client_completed": true,
+      "matching_flows": [
+        " cookie=0xd15a5701, duration=21.246s, table=0, n_packets=33793, n_bytes=51095016, idle_timeout=300, send_flow_rem priority=100,udp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1,tp_src=50419,tp_dst=5203 actions=set_field:0->ip_dscp,set_queue:3,output:1"
+      ],
+      "matching_set_queue_flow_found": true,
+      "minimum_mbps": 10.0,
+      "minimum_throughput_check": true,
+      "pass": true,
+      "queue_counter_available": true,
+      "queue_counter_delta": {
+        "bytes": 50890896,
+        "errors": 0,
+        "packets": 33658
+      },
+      "queue_counter_increased": true,
+      "queue_counter_reset": false,
+      "queue_error_delta": 0,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": true,
+      "queue_id": 3,
+      "receiver_throughput_mbps": 19.8
+    },
+    "rescue": {
+      "client_completed": true,
+      "matching_flows": [
+        " cookie=0xd15a5701, duration=21.283s, table=0, n_packets=71263, n_bytes=107749656, idle_timeout=300, send_flow_rem priority=200,udp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.5,nw_dst=10.0.0.1,tp_src=48623,tp_dst=5204 actions=set_field:34->ip_dscp,set_queue:2,output:1"
+      ],
+      "matching_set_queue_flow_found": true,
+      "minimum_mbps": 30.0,
+      "minimum_throughput_check": true,
+      "pass": true,
+      "queue_counter_available": true,
+      "queue_counter_delta": {
+        "bytes": 107749656,
+        "errors": 0,
+        "packets": 71263
+      },
+      "queue_counter_increased": true,
+      "queue_counter_reset": false,
+      "queue_error_delta": 0,
+      "queue_error_policy": "any nonzero queue-error delta fails validation",
+      "queue_errors_zero": true,
+      "queue_id": 2,
+      "receiver_throughput_mbps": 41.9
+    }
+  },
+  "configured_queue_minimums_mbps": {
+    "emergency": 20.0,
+    "public": 10.0,
+    "rescue": 30.0
+  },
+  "controller_initial_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 57780.282724978,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.9894364760039025,
+        "dst_sample_time_monotonic": 57780.282512323,
+        "dst_utilization": 1.615368919301052e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.9929193380012293,
+        "src_sample_time_monotonic": 57780.279029461,
+        "src_utilization": 1.5193423465875362e-05
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.9897471640069853,
+        "dst_sample_time_monotonic": 57780.282201635,
+        "dst_utilization": 1.1677220340458446e-05,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 2.9929193380012293,
+        "src_sample_time_monotonic": 57780.279029461,
+        "src_utilization": 1.967148511897547e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.9900284850009484,
+        "dst_sample_time_monotonic": 57780.281920314,
+        "dst_utilization": 9.440035683331852e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 2.9894364760039025,
+        "src_sample_time_monotonic": 57780.282512323,
+        "src_utilization": 2.2871064897034695e-05
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.9900284850009484,
+        "dst_sample_time_monotonic": 57780.281920314,
+        "dst_utilization": 4.960018748869278e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 2.9897471640069853,
+        "src_sample_time_monotonic": 57780.282201635,
+        "src_utilization": 4.958819596633039e-06
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.990275322001253,
+        "dst_sample_time_monotonic": 57780.281673477,
+        "dst_utilization": 8.319552384782464e-06,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.9894364760039025,
+        "src_sample_time_monotonic": 57780.282512323,
+        "src_utilization": 2.3031002413797176e-05
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.98922382100136,
+        "dst_sample_time_monotonic": 57780.282724978,
+        "dst_utilization": 8.318174396957281e-06,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.9897471640069853,
+        "src_sample_time_monotonic": 57780.282201635,
+        "src_utilization": 2.3994288370805026e-05
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.990275322001253,
+        "dst_sample_time_monotonic": 57780.281673477,
+        "dst_utilization": 4.95973315246647e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.9900284850009484,
+        "src_sample_time_monotonic": 57780.281920314,
+        "src_utilization": 4.960018748869278e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.98922382100136,
+        "dst_sample_time_monotonic": 57780.282724978,
+        "dst_utilization": 4.958911659724533e-06,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 2.9900284850009484,
+        "src_sample_time_monotonic": 57780.281920314,
+        "src_utilization": 4.960018748869278e-06
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 2.98922382100136,
+        "dst_sample_time_monotonic": 57780.282724978,
+        "dst_utilization": 4.958911659724533e-06,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.990275322001253,
+        "src_sample_time_monotonic": 57780.281673477,
+        "src_utilization": 4.95973315246647e-06
+      }
+    ],
+    "max_utilization": 2.3994288370805026e-05,
+    "max_utilization_sample_time_monotonic": 57780.282201635,
+    "qos_enabled": true,
+    "routing_algorithm": "dijkstra",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "duration_seconds": 20,
+  "emergency_mode_restored": {
+    "emergency_mode": "OFF"
+  },
+  "emergency_on": {
+    "emergency_mode": "ON"
+  },
+  "finished_utc": "2026-12-03T19:00:16.283305+00:00",
+  "offered_rate_per_class": "40M",
+  "original_emergency_mode": "OFF",
+  "queue_counter_deltas": {
+    "0": {
+      "bytes": 2616,
+      "errors": 0,
+      "packets": 41
+    },
+    "1": {
+      "bytes": 91146384,
+      "errors": 0,
+      "packets": 60282
+    },
+    "2": {
+      "bytes": 107749656,
+      "errors": 0,
+      "packets": 71263
+    },
+    "3": {
+      "bytes": 50890896,
+      "errors": 0,
+      "packets": 33658
+    }
+  },
+  "queue_counter_regressions": {},
+  "queue_error_policy": "any nonzero queue-error delta fails validation",
+  "queue_stats_after": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "queue-stats",
+      "s1",
+      "1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 4 queues\n  port 1 queue 0: bytes=2880, pkts=46, errors=0, duration=1010544011.3825967296s\n  port 1 queue 1: bytes=97889904, pkts=64742, errors=0, duration=1010544011.3825967296s\n  port 1 queue 2: bytes=107750636, pkts=71273, errors=0, duration=1010544011.3825967296s\n  port 1 queue 3: bytes=50891092, pkts=33660, errors=0, duration=1010544011.3825967296s\n"
+  },
+  "queue_stats_before": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "queue-stats",
+      "s1",
+      "1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_QUEUE reply (OF1.3) (xid=0x2): 4 queues\n  port 1 queue 0: bytes=264, pkts=5, errors=0, duration=1010543989.3767967296s\n  port 1 queue 1: bytes=6743520, pkts=4460, errors=0, duration=1010543989.3767967296s\n  port 1 queue 2: bytes=980, pkts=10, errors=0, duration=1010543989.3767967296s\n  port 1 queue 3: bytes=196, pkts=2, errors=0, duration=1010543989.3767967296s\n"
+  },
+  "s1_flow_dump": {
+    "argv": [
+      "ovs-ofctl",
+      "-O",
+      "OpenFlow13",
+      "dump-flows",
+      "s1"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "OFPST_FLOW reply (OF1.3) (xid=0x2):\n cookie=0x0, duration=42.532s, table=0, n_packets=66, n_bytes=3960, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535\n cookie=0xd15a57e, duration=22.060s, table=0, n_packets=60282, n_bytes=91146384, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1\n cookie=0xd15a5701, duration=40.042s, table=0, n_packets=7, n_bytes=686, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=40.040s, table=0, n_packets=7, n_bytes=686, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=24.061s, table=0, n_packets=2, n_bytes=196, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.5,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=24.058s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.1,nw_dst=10.0.0.5 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=23.059s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=23.057s, table=0, n_packets=1, n_bytes=98, idle_timeout=300, send_flow_rem priority=100,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=26.411s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=200,udp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=5001,tp_dst=52834 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=21.283s, table=0, n_packets=71263, n_bytes=107749656, idle_timeout=300, send_flow_rem priority=200,udp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.5,nw_dst=10.0.0.1,tp_src=48623,tp_dst=5204 actions=set_field:34->ip_dscp,set_queue:2,output:1\n cookie=0xd15a5701, duration=21.246s, table=0, n_packets=33793, n_bytes=51095016, idle_timeout=300, send_flow_rem priority=100,udp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.3,nw_dst=10.0.0.1,tp_src=50419,tp_dst=5203 actions=set_field:0->ip_dscp,set_queue:3,output:1\n cookie=0xd15a5701, duration=1.287s, table=0, n_packets=1, n_bytes=170, idle_timeout=300, send_flow_rem priority=200,udp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06,nw_src=10.0.0.1,nw_dst=10.0.0.5,tp_src=5204,tp_dst=48623 actions=set_field:34->ip_dscp,set_queue:2,output:5\n cookie=0xd15a5701, duration=1.275s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=200,udp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=5001,tp_dst=58290 actions=set_field:34->ip_dscp,set_queue:2,output:2\n cookie=0xd15a5701, duration=1.264s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=100,udp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03,nw_src=10.0.0.1,nw_dst=10.0.0.3,tp_src=5203,tp_dst=50419 actions=set_field:0->ip_dscp,set_queue:3,output:3\n cookie=0xd15a5701, duration=40.045s, table=0, n_packets=2, n_bytes=84, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05 actions=output:2\n cookie=0xd15a5701, duration=34.986s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=24.064s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:06 actions=output:5\n cookie=0xd15a5701, duration=23.062s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:3\n cookie=0xd15a5701, duration=18.861s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=5,dl_src=00:00:00:00:00:06,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0xd15a5701, duration=17.838s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=100,arp,in_port=3,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:1\n cookie=0x0, duration=42.544s, table=0, n_packets=8, n_bytes=336, priority=10,arp actions=CONTROLLER:65535\n cookie=0x0, duration=42.544s, table=0, n_packets=142, n_bytes=107394, priority=0 actions=CONTROLLER:65535\n"
+  },
+  "shared_egress": "s1 port 1 (s1-eth1)",
+  "started_utc": "2026-12-03T18:59:51.174935+00:00",
+  "status": "PASS",
+  "traffic": {
+    "emergency": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5001\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.2 port 58290 connected with 10.0.0.1 port 5001\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0121 sec  84.5 MBytes  35.4 Mbits/sec\n[  1] Sent 60283 datagrams\n[  1] Server Report:\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-20.0182 sec  84.5 MBytes  35.4 Mbits/sec   0.000 ms 0/60282 (0%)\n[  1] 0.0000-20.0182 sec  1 datagrams received out-of-order\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 0.628,
+        "loss_percent": 0.0,
+        "lost_datagrams": 0,
+        "received_mbps": 35.4,
+        "total_datagrams": 60282
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5001\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5001 connected with 10.0.0.2 port 58290\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-20.0182 sec  84.5 MBytes  35.4 Mbits/sec   0.628 ms 0/60282 (0%)\n[  1] 0.0000-20.0182 sec  1 datagrams received out-of-order\nWaiting for server threads to complete. Interrupt again to force quit.\n"
+    },
+    "public": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5203\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.3 port 50419 connected with 10.0.0.1 port 5203\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0041 sec  47.5 MBytes  19.9 Mbits/sec\n[  1] Sent 33859 datagrams\n[  1] Server Report:\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-19.9655 sec  47.2 MBytes  19.8 Mbits/sec   0.000 ms 202/33858 (0%)\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 1.136,
+        "loss_percent": 0.6,
+        "lost_datagrams": 202,
+        "received_mbps": 19.8,
+        "total_datagrams": 33858
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5203\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5203 connected with 10.0.0.3 port 50419\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-19.9655 sec  47.2 MBytes  19.8 Mbits/sec   1.136 ms 202/33858 (0.6%)\n"
+    },
+    "rescue": {
+      "client_output": "------------------------------------------------------------\nClient connecting to 10.0.0.1, UDP port 5204\nSending 1470 byte datagrams, IPG target: 0.00 us (kalman adjust)\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.5 port 48623 connected with 10.0.0.1 port 5204\n[ ID] Interval       Transfer     Bandwidth\n[  1] 0.0000-20.0003 sec   100 MBytes  41.9 Mbits/sec\n[  1] Sent 71334 datagrams\n[  1] Server Report:\n[ ID] Interval            Transfer     Bandwidth        Jitter   Lost/Total  Latency avg/min/max/stdev PPS  Rx/inP  Read/Timeo/Trunc  NetPwr\n[  1] 0.0000-0.0000 sec  4.00 GBytes  -nan bits/sec   0.000 ms 4294965296/0 (0%) -/-/-/- ms 0 pps 0/0/0\n",
+      "client_returncode": 0,
+      "receiver": {
+        "jitter_ms": 0.195,
+        "loss_percent": 0.1,
+        "lost_datagrams": 72,
+        "received_mbps": 41.9,
+        "total_datagrams": 71333
+      },
+      "server_output": "------------------------------------------------------------\nServer listening on UDP port 5204\nUDP buffer size:  208 KByte (default)\n------------------------------------------------------------\n[  1] local 10.0.0.1 port 5204 connected with 10.0.0.5 port 48623\n[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams\n[  1] 0.0000-19.9890 sec  99.9 MBytes  41.9 Mbits/sec   0.195 ms 72/71333 (0.1%)\n[  1] 0.0000-19.9890 sec  1 datagrams received out-of-order\n"
+    }
+  },
+  "traffic_destination": "h1 / 10.0.0.1"
+}
