@@ -1,5 +1,8 @@
 """OpenFlow 1.3 learning bridge with emergency-path flow support."""
+import eventlet.wsgi
 
+if not hasattr(eventlet.wsgi, "ALREADY_HANDLED"):
+    eventlet.wsgi.ALREADY_HANDLED = object()
 import json
 import math
 import os
