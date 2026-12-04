@@ -4,7 +4,7 @@ This package contains independent Wireshark preparation material for the Dynamic
 
 ## Repository context
 
-The Member 1 package is on the `packet-tracer` branch. Member 2's closeout commit is `5c7f066b8e7c04f89e90ff43c5da80585f21e665` on `member2-final-implementation`. The separate handover ZIP supplies genuine scenario PCAPs and the topology diagram outside GitHub; the branch itself has no tracked project PCAPs, and the branches have not been integrated. This package keeps the official Wireshark practice PCAP clearly separate from project evidence.
+This Member 1 contribution was developed on `packet-tracer` and is now integrated into `main`. It includes the supplied project PCAPs, TShark analyses and CSV exports, manifests, supporting evidence, and 10 user-supplied project screenshots. The official practice PCAP remains clearly separated from project evidence. The SDN implementation in `02_SDN_Implementation/` comes from Member 3 and includes Member 2's work.
 
 ## Contents
 

@@ -1,57 +1,22 @@
 # SDN Implementation: Dynamic Disaster Management Network
 
-This folder contains Member 2's isolated SDN demonstration: a Ryu OpenFlow 1.3
-controller and a six-switch, eight-host Mininet network. The repository guide
-at the root contains only the project title, so this README documents this
-implementation's assumptions and run procedure.
+This folder contains the Member 2 and Member 3 SDN implementation: a Ryu OpenFlow 1.3 controller and a six-switch, eight-host Mininet network. The root README describes the integrated project; this guide documents the SDN implementation's assumptions and run procedure.
 
-## Current implementation and validation status (2026-12-03)
+## Current implementation and validation status (2026-12-04)
 
-This is the current summary. Older dated sections below are retained as
-historical records; final controlled results and limitations are summarized
-in `MEMBER_2_HANDOFF.md`.
+This is the current summary. Older dated sections below are retained as historical records; final controlled results and limitations are summarized in `MEMBER_2_HANDOFF.md`.
 
-- **Automated tests:** 218 passed on WSL Python 3.9.25, with 8 dependency
-  deprecation warnings. Focused live-probe regression tests passed 6/6.
-  Compileall passed using an isolated `/tmp` bytecode cache and
-  `git diff --check` passed. Root-owned cache files encountered during the
-  default compile attempt were left untouched.
-- **Dependency setup:** Ryu 4.34 with Eventlet 0.40.4 was prepared in a separate
-  Python 3.9.25 environment using `scripts/patch_ryu_eventlet_compat.py`.
-  Ryu imports, `ryu-manager --version`, and the local WSGI response check
-  passed. The adapter is version/source checked; Ryu emitted a known
-  ungreened-RLock warning at controller startup. See Installation below.
-- **Dijkstra:** implementation and earlier live baseline forwarding evidence
-  are available. The Dec. 3 final run focused on ECMP, failover, flow expiry,
-  and lifecycle, not a new Dijkstra comparison.
-- **ECMP:** live probe passed 10/10 TCP and 10/10 UDP flows. Both protocols
-  split 5/5 across S2-S4-S6 and S2-S5-S6; TCP succeeded on first attempts,
-  each flow remained consistent across hops, and counters increased. Evidence:
-  `evidence/final_live/20261203T112027.955830Z_ecmp/`.
-- **Congestion-aware and hybrid routing:** Dec. 2 live probes recorded
-  load-induced rerouting and hysteresis entry, persistence, and exit. Their
-  scope is the tested offered loads and threshold phases; see
-  `MEMBER_2_HANDOFF.md`.
-- **Emergency priority and QoS:** prior live tests verified the configured
-  emergency classification and queue actions/throughput under the tested load.
-  The Dec. 3 expiry test additionally observed that the priority-300 emergency
-  rule survived normal-flow expiry and was removed after emergency mode OFF.
-  These results do not imply a universal bandwidth guarantee.
-- **Failover/recovery:** the Dec. 3 continuous probe restored the link and
-  measured convergence, but lost 7 of 176 packets (3.97727% total; estimated
-  failure-window loss 3/91). It is not lossless. Evidence:
-  `evidence/final_live/20261203T112127.686625Z_failover/`.
-- **Flow expiry and lifecycle:** a normal H2-to-Srv2 flow expired and its
-  matching S2 rule disappeared; the emergency rule remained until OFF. Two
-  controlled controller/topology cycles shut down cleanly, with ports
-  6653/8080 released and no project bridges, QoS/Queue rows, or project
-  processes left. The OVS service remained running. Evidence paths and
-  internal-state limits are in `MEMBER_2_HANDOFF.md`.
+- **Automated tests:** The full pytest command stopped during collection with two errors because `eventlet` is missing from the available Windows Python 3.13.6 environment (pytest 9.2.0); Ryu is also absent. The remaining 196 collected tests passed, including 8 unittest subtests, when the two importing modules were excluded. A historical WSL Python 3.9.25 report states 218 passed with 8 deprecation warnings, but it used Eventlet 0.30.2; this repository pins 0.40.4. The historical result does not verify the current pin, and no current full-suite pass is claimed.
+- **Dependency setup:** Requirements pin Ryu 4.34 and Eventlet 0.40.4. The version-checked compatibility adapter is documented below. Historical environment setup notes do not establish that the 218-test run used the current Eventlet pin.
+- **Dijkstra:** implementation and earlier live baseline forwarding evidence are available. The Dec. 3 final run focused on ECMP, failover, flow expiry, and lifecycle, not a new Dijkstra comparison.
+- **ECMP:** live probe passed 10/10 TCP and 10/10 UDP flows. Both protocols split 5/5 across S2-S4-S6 and S2-S5-S6; TCP succeeded on first attempts, each flow remained consistent across hops, and counters increased. Evidence: `evidence/final_live/20261203T112027.955830Z_ecmp/`.
+- **Congestion-aware and hybrid routing:** Dec. 2 live probes recorded load-induced rerouting and hysteresis entry, persistence, and exit. Congestion-aware alternate route selection applies to new flows; established flows keep their installed paths. The top-level `hybrid_congestion_active` field reflects the most recently updated switch-pair decision and does not aggregate all directional pair states.
+- **Emergency priority and QoS:** prior live tests verified configured emergency classification and queue actions/throughput under the tested load. These results do not imply a universal bandwidth guarantee; DSCP markings alone do not prove queue enforcement.
+- **Failover/recovery:** the Member 3 Dec. 3 continuous probe restored the link and measured convergence, but lost 7 of 176 packets (3.97727% total; estimated failure-window loss 3/91). Member 1's separate PCAP-backed experiment recorded 177 sent, 173 received, and 4 lost. These are distinct runs and must remain separate. Neither run demonstrates lossless failover.
+- **Flow expiry and lifecycle:** A normal H2-to-Srv2 flow expired and its S2 rule disappeared; an emergency rule remained until emergency mode OFF. Two controlled controller/topology cycles shut down cleanly. The saved evidence and direct-observation limits are recorded in `MEMBER_2_HANDOFF.md`.
+- **Member 1 evidence:** Packet Tracer assets and the Wireshark integration are included at the repository root. Project captures, analyses, CSV exports, manifests, and screenshots are under `../Wireshark_Integration/`; the practice capture is identified separately from project evidence.
 
-No live test is implied by unit-test results. The final controlled live records
-are archived and do not establish lossless failover or direct live access to
-FlowPathSelector/congestion dictionaries. The Member 1 Wireshark procedure is
-in `MEMBER1_WIRESHARK_HANDOFF.md`; real PCAP collection remains pending.
+No live test is implied by unit-test results. The final controlled live records do not establish lossless failover or direct live access to FlowPathSelector/congestion dictionaries. See `MEMBER1_WIRESHARK_HANDOFF.md` for the SDN-to-Wireshark handoff.
 
 ## Phase 1 topology
 

@@ -1,5 +1,9 @@
 # Member 2 Handoff
 
+## Test-version reconciliation (2026-12-04)
+
+The historical 218-passed report used Eventlet 0.30.2, while `requirements.txt` pins Eventlet 0.40.4. The report is retained as historical evidence and does not verify the pinned dependency set. In the final integration environment (Windows Python 3.13.6, pytest 9.2.0), the full suite stopped during collection with two errors because Eventlet was missing; Ryu was also absent. The remaining 196 collected tests passed, including 8 unittest subtests, when the two importing modules were excluded. No current full-suite pass is claimed. Existing raw test/evidence files were preserved.
+
 ## Current handoff status (2026-12-03)
 
 **Implementation, automated regression, and the documented final controlled
