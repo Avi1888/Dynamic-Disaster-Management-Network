@@ -1,0 +1,10 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=17.409s, table=0, n_packets=28, n_bytes=1680, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+ cookie=0xd15a57e, duration=7.809s, table=0, n_packets=4460, n_bytes=6743520, priority=300,udp,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1,tp_dst=5001 actions=set_field:46->ip_dscp,set_queue:1,output:1
+ cookie=0xd15a5701, duration=14.919s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=set_field:34->ip_dscp,set_queue:2,output:1
+ cookie=0xd15a5701, duration=14.917s, table=0, n_packets=5, n_bytes=490, idle_timeout=300, send_flow_rem priority=200,icmp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=set_field:34->ip_dscp,set_queue:2,output:2
+ cookie=0xd15a5701, duration=1.288s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=200,udp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05,nw_src=10.0.0.1,nw_dst=10.0.0.2,tp_src=5001,tp_dst=52834 actions=set_field:34->ip_dscp,set_queue:2,output:2
+ cookie=0xd15a5701, duration=14.922s, table=0, n_packets=1, n_bytes=42, idle_timeout=300, send_flow_rem priority=100,arp,in_port=1,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:05 actions=output:2
+ cookie=0xd15a5701, duration=9.863s, table=0, n_packets=0, n_bytes=0, idle_timeout=300, send_flow_rem priority=100,arp,in_port=2,dl_src=00:00:00:00:00:05,dl_dst=00:00:00:00:00:01 actions=output:1
+ cookie=0x0, duration=17.421s, table=0, n_packets=3, n_bytes=126, priority=10,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=17.421s, table=0, n_packets=45, n_bytes=3306, priority=0 actions=CONTROLLER:65535

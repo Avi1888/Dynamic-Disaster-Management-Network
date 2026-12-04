@@ -3,7 +3,7 @@
 ## Preparation now
 
 - REQUIRED — CAN START NOW: prepare fields for controller utilization, selected mode, capture point, and flow path.
-- WAIT FOR MEMBER 2: confirm hybrid mode, fresh utilization samples, and probe readiness.
+- EVIDENCE GAP: the handover says hybrid mode ran, but its phase summary is empty and the referenced alternate-link PCAP is not included. Do not claim the behavior or trigger is verified.
 
 ## Capture plan
 
@@ -13,7 +13,7 @@
 4. Save controller /topology/status snapshots and route-selection logs for each phase.
 5. Compare packets on verified interfaces with OVS per-hop flow entries.
 
-The repository includes hybrid_hysteresis_probe.py, which creates temporary traffic and reads controller status. Its existence is not live-pass evidence; the handoff says live threshold transitions remain untested.
+The supplied [hybrid PCAP analysis](../08_Captures/Project/Hybrid_Routing/Handover_20261203/analysis/Hybrid_Routing_Analysis.md) covers the H1 access-link capture. Handover metadata references 363 packets on an S1 alternate link, but that PCAP is missing from the ZIP; the recorded phase summary is empty. The alternate-path observation and controller trigger cannot be independently verified from the delivered artifacts.
 
 ## Interpretation limit
 
@@ -21,4 +21,4 @@ A capture can show where packets traveled. It cannot identify whether Dijkstra, 
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — requires Member 2's hybrid session and coordination. No hybrid capture or threshold result was created.
+Member 1 analyzed the supplied H1↔H2 access-link PCAP. Hybrid path selection, threshold behavior, and trigger remain unverified until the alternate-link PCAP and timestamped phase/controller logs are supplied.

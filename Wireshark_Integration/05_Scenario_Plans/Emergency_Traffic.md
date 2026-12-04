@@ -8,7 +8,7 @@ Emergency is R1 10.0.0.2 → H1 10.0.0.1, UDP destination port 5001. The control
 
 - REQUIRED — CAN START NOW: prepare endpoint and UDP destination-port filters.
 - RECOMMENDED — CAN START NOW: prepare paired OFF/ON observation rows; do not invent results.
-- WAIT FOR MEMBER 2: confirm runtime interface, mode, and queue configuration.
+- HANDOVER AVAILABLE: capture metadata identifies S1's R1-facing access link; see the scenario analysis and supporting flow/queue evidence before using those interface labels.
 
 ## Repository-provided example procedure
 
@@ -35,4 +35,4 @@ Request controller logs, emergency ON/OFF response, S1 flow dump showing priorit
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — requires Member 2's live session. The handoff reports prior live validation, but no Wireshark capture is present. Do not reuse old logs as a new PCAP.
+The supplied [`emergency_traffic.pcap`](../08_Captures/Project/Emergency_Traffic/Handover_20261203/pcaps/emergency_traffic.pcap) and [analysis](../08_Captures/Project/Emergency_Traffic/Handover_20261203/analysis/Emergency_Traffic_Analysis.md) show 4,460 packets on the R1→H1 UDP/5001 flow, all DSCP 46. Supporting S1 flow and queue snapshots show queue 1 counter growth with zero errors. DSCP marking alone is not queue enforcement evidence; the controller/OVS evidence is reported separately.

@@ -33,6 +33,6 @@ The actual fields for all three frames were exported to [`Practice_Packet_Analys
 
 ## Screenshots and limits
 
-No screenshots were created. The Windows Computer Use tool denied permission to launch Wireshark, so its GUI packet list, expanded details, and applied filter could not be captured. TShark did decode the packet details and verified the filters. To obtain the requested genuine GUI evidence, manually open this PCAP in Wireshark and save the packet list, expanded packet details, `icmp` filter, and CSV view under `07_Screenshots/Basic_Practice/`.
+No screenshots were created. TShark decoded the packet details and verified the filters. To obtain genuine GUI evidence, manually follow [Practice Screenshot Guide](../../07_Screenshots/Practice_Screenshot_Guide.md) and save the packet list, expanded packet details, `icmp` filter, and CSV view under `07_Screenshots/Basic_Practice/`.
 
 This file is sample traffic from Wireshark's collection, not traffic from the Dynamic Disaster Management Network. It does not establish anything about the project's routes, emergency policy, DSCP marking, queues, congestion, or failure recovery. Live Windows capture remains blocked by the Npcap permission/helper state described in `01_Setup/Environment_Inspection.md`; opening this saved file does not require Npcap.

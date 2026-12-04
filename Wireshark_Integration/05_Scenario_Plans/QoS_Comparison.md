@@ -3,7 +3,7 @@
 ## Preparation now
 
 - REQUIRED — CAN START NOW: prepare comparison fields for DSCP, matching flow actions, queue counters, and receiver throughput.
-- WAIT FOR MEMBER 2: clarify DSCP behavior when QoS is disabled and provide a valid matched comparison procedure.
+- HANDOVER AVAILABLE: both enabled and disabled PCAPs and their state metadata are included. The captured runs are not a controlled loss comparison.
 
 ## What to compare
 
@@ -14,12 +14,12 @@ For identical traffic, capture the same endpoint flow in both states. Record IP 
 - OVS queue configuration and counters show setup/use.
 - Controlled throughput comparison is needed for bandwidth-enforcement claims.
 
-## Known discrepancy
+## Current implementation and evidence
 
-In the inspected branch, the controller calls build_forward_actions with DSCP marking enabled independently from queue_enabled=self.qos_enabled. Turning QoS off appears to disable queue actions while DSCP marking can remain active. This conflicts with the handoff text. Do not interpret a QoS-off capture as proof markings were disabled until Member 2 confirms/fixes the behavior.
+The supplied [QoS comparison analysis](../08_Captures/Project/QoS/Handover_20261203/analysis/QoS_Comparison_Analysis.md) records both PCAPs and their documented states. Enabled packets show DSCP 46/34/0 by class; disabled packets show CS0/DSCP 0 across classes. Separate enabled OVS evidence records `set_queue` flows and increasing queue counters. Marking alone does not prove enforcement.
 
-The existing QoS enforcement probe checks an enabled run; it is not a full enabled/disabled comparison. No comparison command is supplied here.
+For a future comparison, use identical flows, offered load, capture point, and duration in both modes. Confirm the state in controller/OVS evidence, then compare observed DSCP fields and matching flow/queue state. No QoS comparison PCAP is present. Packet markings alone do not establish throughput guarantees.
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — pending Member 2 clarification and an approved repeatable procedure. No QoS comparison was run.
+Member 1 analyzed both supplied QoS PCAPs and supporting state/queue evidence. A controlled enabled-versus-disabled loss or throughput comparison remains pending: the captures and supporting validation runs do not provide matched offered-load and receiver-side measurements from both states.

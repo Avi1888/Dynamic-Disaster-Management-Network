@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-12-03T19:26:14.381532+00:00",
+  "handover_directory": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z",
+  "pcap_inventory": [
+    {
+      "filename": "normal_traffic.pcap",
+      "packet_count": 20,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/normal_traffic.pcap",
+      "sha256": "1291e6c7ae19779b2fac497f80f310024b307b7f64231acd231c5199d09d9e8b",
+      "size_bytes": 2304,
+      "scenario": "Normal H2->Srv2 ICMP baseline",
+      "source_ip": "10.0.0.4",
+      "destination_ip": "10.0.0.8",
+      "capture_interface": "s2-eth1"
+    },
+    {
+      "filename": "emergency_traffic.pcap",
+      "packet_count": 4460,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/emergency_traffic.pcap",
+      "sha256": "e757fca34c09361c9699117b6edf8ad27a892909a6cf3c0b529fcfe9ae1cb95c",
+      "size_bytes": 6814904,
+      "scenario": "Emergency R1->H1 UDP/5001",
+      "source_ip": "10.0.0.2",
+      "destination_ip": "10.0.0.1",
+      "capture_interface": "s1-eth1"
+    },
+    {
+      "filename": "ecmp.pcap",
+      "packet_count": 86966,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/ecmp.pcap",
+      "sha256": "36169e6fd1779dc5b873f2e4d983b0b0ecfb8afdb24c578d85228d46dfec2a8a",
+      "size_bytes": 11367460,
+      "scenario": "ECMP TCP/UDP H2->Srv2",
+      "source_ip": "10.0.0.4",
+      "destination_ip": "10.0.0.8",
+      "capture_interface": "any"
+    },
+    {
+      "filename": "congestion_rerouting.pcap",
+      "packet_count": 372,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/congestion_rerouting.pcap",
+      "sha256": "35b92d1ba1984481be8fa79080e6d647863728d7db69f6ce3b4bb9e2079e77f6",
+      "size_bytes": 553996,
+      "scenario": "Congestion rerouting H2->Srv1 UDP",
+      "source_ip": "10.0.0.4",
+      "destination_ip": "10.0.0.7",
+      "capture_interface": "s2-eth1"
+    },
+    {
+      "filename": "link_failure_recovery.pcap",
+      "packet_count": 340,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/link_failure_recovery.pcap",
+      "sha256": "d806133e3434dd237fe73658568d751bd79fe5559dfe336aa37589d41f8a8502",
+      "size_bytes": 38784,
+      "scenario": "S1-S2 ICMP failover/recovery",
+      "source_ip": "10.0.0.1",
+      "destination_ip": "10.0.0.4",
+      "capture_interface": "s1-eth1"
+    },
+    {
+      "filename": "hybrid_routing.pcap",
+      "packet_count": 201633,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/hybrid_routing.pcap",
+      "sha256": "452bcb51201789b989caf356d94227e1f484db3d73ba75afbbc8083bc8b58dd0",
+      "size_bytes": 308076946,
+      "scenario": "Hybrid routing H1->H2",
+      "source_ip": "10.0.0.1",
+      "destination_ip": "10.0.0.4",
+      "capture_interface": "s1-eth1"
+    },
+    {
+      "filename": "qos_enabled.pcap",
+      "packet_count": 213637,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/qos_enabled.pcap",
+      "sha256": "8b2f0f01cf3ab68697280ec29af1e8233787866c62b0024a47b526e02329fe2f",
+      "size_bytes": 326437360,
+      "scenario": "QoS enabled three UDP classes to H1",
+      "source_ip": "10.0.0.2/10.0.0.5/10.0.0.3",
+      "destination_ip": "10.0.0.1",
+      "capture_interface": "s1-eth1"
+    },
+    {
+      "filename": "qos_disabled.pcap",
+      "packet_count": 165264,
+      "exact_location": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/pcaps/qos_disabled.pcap",
+      "sha256": "ec17b21723b91885f685e4f22f8d13b6439e01b04514f7883e6b6260c396bfc7",
+      "size_bytes": 252523416,
+      "scenario": "QoS disabled three UDP classes to H1",
+      "source_ip": "10.0.0.2/10.0.0.5/10.0.0.3",
+      "destination_ip": "10.0.0.1",
+      "capture_interface": "s1-eth1"
+    }
+  ],
+  "topology_images": {
+    "png": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/supporting/topology.png",
+    "svg": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/supporting/topology.svg",
+    "dot": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member1_handover_20261203T192611Z/supporting/topology.dot"
+  },
+  "status": {
+    "ecmp": "PASS",
+    "congestion": "PASS",
+    "emergency": "PASS",
+    "qos_enabled": "PASS",
+    "qos_disabled": "PASS",
+    "failover_transient_loss": "PASS",
+    "clean_startup": "PASS"
+  },
+  "limitations": [
+    "Member 1 performs Wireshark/TShark analysis.",
+    "Failover transition loss is measured by timestamped ping sequence gaps and is 4/91 in the estimated failure window."
+  ]
+}

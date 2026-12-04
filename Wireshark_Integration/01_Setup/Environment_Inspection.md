@@ -2,11 +2,25 @@
 
 Inspection date: 2026-12-01
 
+## Recheck: 2026-12-03
+
+- Windows TShark 4.6.9 is available at `C:\Program Files\Wireshark\tshark.exe`; the official practice PCAP is readable.
+- `wsl.exe --list --verbose` still reports that WSL is not installed on this computer. No local Linux environment is available to check tcpdump, Mininet, OVS, Ryu, or runtime interfaces.
+- This checkout is on Member 1's `packet-tracer` branch. Member 2's closeout commit `5c7f066b8e7c04f89e90ff43c5da80585f21e665` on `member2-final-implementation` was verified through the connected GitHub account. That branch has no tracked PCAP/PCAPNG files and has not been integrated into this checkout; the separate handover ZIP supplies the captures.
+- Member 2's handover ZIP was supplied with all eight scenario PCAPs. Each was checked against its manifest hash/size and analyzed with TShark; packet CSV exports match the main PCAP frame counts, with branch exports for ECMP and congestion.
+- No software, system settings, or GUI were changed or used.
+
+## Handover analysis update: 2026-12-04
+
+- Member 2's handover ZIP was provided outside GitHub. All eight scenario PCAPs were preserved under `08_Captures/Project/`, hash-verified against the manifest, and parsed/exported with TShark.
+- Failover's full export contains 340 packets; its loss-window export contains the four unanswered Echo Requests (sequences 109–112) around restoration/reconvergence. See [Failover Analysis](../08_Captures/Project/Link_Failure_Recovery/Handover_20261203/analysis/Failover_Analysis.md).
+- Other scenario results and limitations are summarized in [Member 1 Results Summary](../08_Captures/Project/Member1_Results_Summary.md). The handover also supplied topology PNG/SVG/DOT assets.
+
 ## Environment
 
 - Windows 11 26H2, build 26300, as reported by the installed TShark runtime.
 - WSL is not installed. Running wsl --list --verbose returned the message that Windows Subsystem for Linux is not installed.
-- The local workspace is not the project checkout. It contains .git metadata and Wireshark_Integration/ only; Git reports an empty main branch with no commits. The remote project branch remains the source for the audit, not a local Mininet environment.
+- At the time of the initial inspection, the package was in a separate workspace. It is now present in the project checkout on Member 1's `packet-tracer` branch; that branch does not provide the Member 2 Linux runtime.
 
 ## Installed tools and checks
 
@@ -32,13 +46,13 @@ The safe test targeted only Windows loopback and did not contact an external sys
 
 It failed before capturing packets. TShark reported that the NPF driver was not running and denied permission to capture on the loopback device, stating that the helper for Admin-only Mode must be allowed to make changes. No administrator prompt was accepted and no system setting or permission was changed. The command reported 0 packets; no PCAP file was created.
 
-The live capture was blocked, but sample-file analysis was completed separately with TShark. The actual practice capture was opened and parsed by TShark, six display filters were tested, and packet fields were exported to CSV. Windows Computer Use denied permission to open Wireshark, so the GUI packet list/details panes and requested screenshots were not verified or created. No project traffic or topology was tested.
+The live capture was blocked, but sample-file analysis was completed separately with TShark. The practice capture was opened and parsed, six display filters were tested, and packet fields were exported to CSV. No GUI screenshots or project traffic captures were created. The user requested command-line-only work and manual instructions for GUI screenshots.
 
 TShark's field registry was checked with -G fields. It confirms support in version 4.6.9 for frame.number, frame.time, ip.src, ip.dst, _ws.col.protocol, tcp.srcport, udp.srcport, tcp.dstport, udp.dstport, ip.dsfield.dscp, and frame.len. This confirms available field names only; it is not packet extraction or filter verification.
 
 ## Npcap and remaining manual action
 
-Npcap is the Windows packet-capture driver used to collect live packets from network interfaces. It is not required to open a saved PCAP. Npcap 1.88 is present, but live capture is not currently working: the NPF driver was reported as not running and the helper requires Admin-only Mode approval. An administrator/device owner would need to approve the Npcap capture helper/permission and any elevation. No permission or security setting has been changed. The saved sample file was analyzed successfully with TShark, but Windows Computer Use denied launching Wireshark; if GUI screenshots are needed, open the PCAP manually and save genuine screenshots to `07_Screenshots/Basic_Practice/`.
+Npcap is the Windows packet-capture driver used to collect live packets from network interfaces. It is not required to open a saved PCAP. Npcap 1.88 is present, but live capture is not currently working: the NPF driver was reported as not running and the helper requires Admin-only Mode approval. An administrator/device owner would need to approve the Npcap capture helper/permission and any elevation. No permission or security setting has been changed. The saved sample file was analyzed successfully with TShark. If GUI screenshots are needed, follow the manual steps in `07_Screenshots/Practice_Screenshot_Guide.md`.
 
 ## Next safe step
 

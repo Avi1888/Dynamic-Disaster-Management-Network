@@ -1,0 +1,559 @@
+{
+  "baseline_pingall_loss_percent": 7.142857142857143,
+  "evidence_dir": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z",
+  "final_restored_status": {
+    "active_directed_links": 18,
+    "active_inter_switch_egress_ports": 18,
+    "active_physical_links": 9,
+    "connected_switch_count": 6,
+    "connected_switches": [
+      "0000000000000001",
+      "0000000000000002",
+      "0000000000000003",
+      "0000000000000004",
+      "0000000000000005",
+      "0000000000000006"
+    ],
+    "emergency_mode": "OFF",
+    "hybrid_congestion_active": false,
+    "hybrid_congestion_threshold": 0.7,
+    "hybrid_exit_threshold": 0.6,
+    "hybrid_last_decision": null,
+    "hybrid_route_decisions": {},
+    "latest_sample_time_monotonic": 55725.521133979,
+    "links": [
+      {
+        "dst_dpid": "0000000000000002",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.8828055990015855,
+        "dst_sample_time_monotonic": 55725.513307645,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000001",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.8753928529986297,
+        "src_sample_time_monotonic": 55725.520720391,
+        "src_utilization": 0.00039034145592075546
+      },
+      {
+        "dst_dpid": "0000000000000003",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.8757343530014623,
+        "dst_sample_time_monotonic": 55725.520378891,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000001",
+        "src_port": 5,
+        "src_sample_age_seconds": 2.8753928529986297,
+        "src_sample_time_monotonic": 55725.520720391,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.880444446003821,
+        "dst_sample_time_monotonic": 55725.515668798,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000002",
+        "src_port": 3,
+        "src_sample_age_seconds": 2.8828055990015855,
+        "src_sample_time_monotonic": 55725.513307645,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000004",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.880444446003821,
+        "dst_sample_time_monotonic": 55725.515668798,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000003",
+        "src_port": 3,
+        "src_sample_age_seconds": 2.8757343530014623,
+        "src_sample_time_monotonic": 55725.520378891,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.8814735650012153,
+        "dst_sample_time_monotonic": 55725.514639679,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000002",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.8828055990015855,
+        "src_sample_time_monotonic": 55725.513307645,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 2,
+        "dst_sample_age_seconds": 2.874979265005095,
+        "dst_sample_time_monotonic": 55725.521133979,
+        "dst_utilization": 0.0005751017605002042,
+        "src_dpid": "0000000000000003",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.8757343530014623,
+        "src_sample_time_monotonic": 55725.520378891,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000005",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.8814735650012153,
+        "dst_sample_time_monotonic": 55725.514639679,
+        "dst_utilization": 0.0,
+        "src_dpid": "0000000000000004",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.880444446003821,
+        "src_sample_time_monotonic": 55725.515668798,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 3,
+        "dst_sample_age_seconds": 2.874979265005095,
+        "dst_sample_time_monotonic": 55725.521133979,
+        "dst_utilization": 0.0005751017605002042,
+        "src_dpid": "0000000000000004",
+        "src_port": 5,
+        "src_sample_age_seconds": 2.880444446003821,
+        "src_sample_time_monotonic": 55725.515668798,
+        "src_utilization": 0.0
+      },
+      {
+        "dst_dpid": "0000000000000006",
+        "dst_port": 4,
+        "dst_sample_age_seconds": 2.874979265005095,
+        "dst_sample_time_monotonic": 55725.521133979,
+        "dst_utilization": 0.0005751017605002042,
+        "src_dpid": "0000000000000005",
+        "src_port": 4,
+        "src_sample_age_seconds": 2.8814735650012153,
+        "src_sample_time_monotonic": 55725.514639679,
+        "src_utilization": 0.0
+      }
+    ],
+    "max_utilization": 0.0005751017605002042,
+    "max_utilization_sample_time_monotonic": 55725.521133979,
+    "qos_enabled": true,
+    "routing_algorithm": "dijkstra",
+    "stats_max_age_seconds": 15.0,
+    "usable_utilization_ports": 18
+  },
+  "finally_ovs_qos_restore_rc": 0,
+  "finished_utc": "2026-12-03T18:25:36.299713+00:00",
+  "initial_ryu": {
+    "pid": 31797,
+    "status": {
+      "active_directed_links": 18,
+      "active_inter_switch_egress_ports": 18,
+      "active_physical_links": 9,
+      "connected_switch_count": 6,
+      "connected_switches": [
+        "0000000000000001",
+        "0000000000000002",
+        "0000000000000003",
+        "0000000000000004",
+        "0000000000000005",
+        "0000000000000006"
+      ],
+      "emergency_mode": "OFF",
+      "hybrid_congestion_active": false,
+      "hybrid_congestion_threshold": 0.7,
+      "hybrid_exit_threshold": 0.6,
+      "hybrid_last_decision": null,
+      "hybrid_route_decisions": {},
+      "latest_sample_time_monotonic": 55486.836021635,
+      "links": [
+        {
+          "dst_dpid": "0000000000000002",
+          "dst_port": 2,
+          "dst_sample_age_seconds": 2.9924239270039834,
+          "dst_sample_time_monotonic": 55486.83453288,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000001",
+          "src_port": 4,
+          "src_sample_age_seconds": 3.0032032349990914,
+          "src_sample_time_monotonic": 55486.823753572,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000003",
+          "dst_port": 2,
+          "dst_sample_age_seconds": 2.9996272410062375,
+          "dst_sample_time_monotonic": 55486.827329566,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000001",
+          "src_port": 5,
+          "src_sample_age_seconds": 3.0032032349990914,
+          "src_sample_time_monotonic": 55486.823753572,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000004",
+          "dst_port": 2,
+          "dst_sample_age_seconds": 2.991720431004069,
+          "dst_sample_time_monotonic": 55486.835236376,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000002",
+          "src_port": 3,
+          "src_sample_age_seconds": 2.9924239270039834,
+          "src_sample_time_monotonic": 55486.83453288,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000004",
+          "dst_port": 3,
+          "dst_sample_age_seconds": 2.991720431004069,
+          "dst_sample_time_monotonic": 55486.835236376,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000003",
+          "src_port": 3,
+          "src_sample_age_seconds": 2.9996272410062375,
+          "src_sample_time_monotonic": 55486.827329566,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000005",
+          "dst_port": 2,
+          "dst_sample_age_seconds": 2.9909351720052655,
+          "dst_sample_time_monotonic": 55486.836021635,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000002",
+          "src_port": 4,
+          "src_sample_age_seconds": 2.9924239270039834,
+          "src_sample_time_monotonic": 55486.83453288,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000006",
+          "dst_port": 2,
+          "dst_sample_age_seconds": 2.9984670580015518,
+          "dst_sample_time_monotonic": 55486.828489749,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000003",
+          "src_port": 4,
+          "src_sample_age_seconds": 2.9996272410062375,
+          "src_sample_time_monotonic": 55486.827329566,
+          "src_utilization": 0.001938064310879079
+        },
+        {
+          "dst_dpid": "0000000000000005",
+          "dst_port": 3,
+          "dst_sample_age_seconds": 2.9909351720052655,
+          "dst_sample_time_monotonic": 55486.836021635,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000004",
+          "src_port": 4,
+          "src_sample_age_seconds": 2.991720431004069,
+          "src_sample_time_monotonic": 55486.835236376,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000006",
+          "dst_port": 3,
+          "dst_sample_age_seconds": 2.9984670580015518,
+          "dst_sample_time_monotonic": 55486.828489749,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000004",
+          "src_port": 5,
+          "src_sample_age_seconds": 2.991720431004069,
+          "src_sample_time_monotonic": 55486.835236376,
+          "src_utilization": 0.0
+        },
+        {
+          "dst_dpid": "0000000000000006",
+          "dst_port": 4,
+          "dst_sample_age_seconds": 2.9984670580015518,
+          "dst_sample_time_monotonic": 55486.828489749,
+          "dst_utilization": 0.0,
+          "src_dpid": "0000000000000005",
+          "src_port": 4,
+          "src_sample_age_seconds": 2.9909351720052655,
+          "src_sample_time_monotonic": 55486.836021635,
+          "src_utilization": 0.0
+        }
+      ],
+      "max_utilization": 0.001938064310879079,
+      "max_utilization_sample_time_monotonic": 55486.827329566,
+      "qos_enabled": true,
+      "routing_algorithm": "dijkstra",
+      "stats_max_age_seconds": 15.0,
+      "usable_utilization_ports": 18
+    }
+  },
+  "scenarios": {
+    "congestion_rerouting": {
+      "after_congestion_path": null,
+      "baseline_path": null,
+      "branch_s2_eth3_L3_pcap": {
+        "command": "tcpdump -i s2-eth3 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s4_congestion_s2_eth3_L3.pcap host 10.0.0.4 and host 10.0.0.8",
+        "duration_seconds": 2.214,
+        "exists": true,
+        "filename": "s4_congestion_s2_eth3_L3.pcap",
+        "interface": "s2-eth3",
+        "packet_count": 0,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s4_congestion_s2_eth3_L3.pcap",
+        "readable": true,
+        "sample_packets": "",
+        "size_bytes": 24,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth3, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n0 packets captured\n0 packets received by filter\n0 packets dropped by kernel"
+      },
+      "branch_s2_eth4_L5_pcap": {
+        "command": "tcpdump -i s2-eth4 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s4_congestion_s2_eth4_L5.pcap host 10.0.0.4 and host 10.0.0.8",
+        "duration_seconds": 1.173,
+        "exists": true,
+        "filename": "s4_congestion_s2_eth4_L5.pcap",
+        "interface": "s2-eth4",
+        "packet_count": 0,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s4_congestion_s2_eth4_L5.pcap",
+        "readable": true,
+        "sample_packets": "",
+        "size_bytes": 24,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth4, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n0 packets captured\n0 packets received by filter\n0 packets dropped by kernel"
+      },
+      "loaded_link_sample": null,
+      "mode": "congestion",
+      "pcap": {
+        "command": "tcpdump -i s2-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/congestion_rerouting.pcap (host 10.0.0.4 and host 10.0.0.8) or (host 10.0.0.4 and (host 10.0.0.6 or host 10.0.0.7))",
+        "duration_seconds": 3.255,
+        "exists": true,
+        "filename": "congestion_rerouting.pcap",
+        "interface": "s2-eth1",
+        "packet_count": 0,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/congestion_rerouting.pcap",
+        "readable": true,
+        "sample_packets": "",
+        "size_bytes": 24,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n0 packets captured\n0 packets received by filter\n0 packets dropped by kernel"
+      },
+      "probe_status": "NOT DEMONSTRATED",
+      "rerouted": null,
+      "status": "PARTIAL"
+    },
+    "ecmp": {
+      "branch_s2_eth3_L3_pcap": {
+        "command": "tcpdump -i s2-eth3 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s3_ecmp_s2_eth3_L3.pcap host 10.0.0.4 and host 10.0.0.8 and (tcp portrange 5300-5309 or udp portrange 5300-5309)",
+        "duration_seconds": 16.731,
+        "exists": true,
+        "filename": "s3_ecmp_s2_eth3_L3.pcap",
+        "interface": "s2-eth3",
+        "packet_count": 7019,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s3_ecmp_s2_eth3_L3.pcap",
+        "readable": true,
+        "sample_packets": "18:22:57.040809 IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.055819 IP 10.0.0.8.5300 > 10.0.0.4.43000: Flags [S.], seq 1006110235, ack 3722831710, win 43440, options [mss 1460,sackOK,TS val 1026978908 ecr 722192040,nop,wscale 9], length 0\n18:22:57.060632 IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [.], ack 1, win 83, options [nop,nop,TS val 722192058 ecr 1026978908], length 0\n18:22:58.053828 IP 10.0.0.8.5300 > 10.0.0.4.43000: Flags [S.], seq 1006110235, ack 3722831710, win 43440, options [mss 1460,sackOK,TS val 1026979913 ecr 722192040,nop,wscale 9], length 0\n18:22:58.053960 IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [.], ack 1, win 83, options [nop,nop,TS val 722193056 ecr 1026978908], length 0",
+        "size_bytes": 875019,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth3, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n7019 packets captured\n7346 packets received by filter\n0 packets dropped by kernel"
+      },
+      "branch_s2_eth4_L5_pcap": {
+        "command": "tcpdump -i s2-eth4 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s3_ecmp_s2_eth4_L5.pcap host 10.0.0.4 and host 10.0.0.8 and (tcp portrange 5300-5309 or udp portrange 5300-5309)",
+        "duration_seconds": 15.642,
+        "exists": true,
+        "filename": "s3_ecmp_s2_eth4_L5.pcap",
+        "interface": "s2-eth4",
+        "packet_count": 7042,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s3_ecmp_s2_eth4_L5.pcap",
+        "readable": true,
+        "sample_packets": "18:22:57.040813 IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.103307 IP 10.0.0.4.43001 > 10.0.0.8.5301: Flags [S], seq 1124161278, win 42340, options [mss 1460,sackOK,TS val 4144942744 ecr 0,nop,wscale 9], length 0\n18:22:58.117787 IP 10.0.0.4.43001 > 10.0.0.8.5301: Flags [S], seq 1124161278, win 42340, options [mss 1460,sackOK,TS val 4144943764 ecr 0,nop,wscale 9], length 0\n18:22:58.123356 IP 10.0.0.8.5301 > 10.0.0.4.43001: Flags [S.], seq 2627299370, ack 1124161279, win 43440, options [mss 1460,sackOK,TS val 3878828818 ecr 4144943764,nop,wscale 9], length 0\n18:22:58.123593 IP 10.0.0.4.43001 > 10.0.0.8.5301: Flags [.], ack 1, win 83, options [nop,nop,TS val 4144943770 ecr 3878828818], length 0",
+        "size_bytes": 878638,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth4, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n7042 packets captured\n7370 packets received by filter\n0 packets dropped by kernel"
+      },
+      "checks": {
+        "client_success": true,
+        "counters_increased": true,
+        "paths_by_protocol": {
+          "tcp": [
+            "s2-s4-s6",
+            "s2-s5-s6"
+          ],
+          "udp": [
+            "s2-s4-s6",
+            "s2-s5-s6"
+          ]
+        },
+        "paths_consistent": true,
+        "tcp_diversity": true,
+        "udp_diversity": true
+      },
+      "mode": "ecmp",
+      "pcap": {
+        "command": "tcpdump -i any -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/ecmp.pcap host 10.0.0.4 and host 10.0.0.8 and (tcp portrange 5300-5309 or udp portrange 5300-5309)",
+        "duration_seconds": 17.819,
+        "exists": true,
+        "filename": "ecmp.pcap",
+        "interface": "any",
+        "packet_count": 86966,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/ecmp.pcap",
+        "readable": true,
+        "sample_packets": "18:22:57.038369 s2-eth1 P   IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.040804 s2-eth2 Out IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.040808 s2-eth3 Out IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.040812 s2-eth4 Out IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0\n18:22:57.040816 s1-eth4 P   IP 10.0.0.4.43000 > 10.0.0.8.5300: Flags [S], seq 3722831709, win 42340, options [mss 1460,sackOK,TS val 722192040 ecr 0,nop,wscale 9], length 0",
+        "size_bytes": 11367460,
+        "tcpdump_stderr": "tcpdump: WARNING: any: That device doesn't support promiscuous mode\n(Promiscuous mode not supported on the \"any\" device)\ntcpdump: listening on any, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144 bytes\n86966 packets captured\n88302 packets received by filter\n0 packets dropped by kernel"
+      },
+      "probe_status": "PASS",
+      "status": "PASS"
+    },
+    "emergency": {
+      "dscp_verified": true,
+      "dst_ip": "10.0.0.1",
+      "dst_port": 5001,
+      "mode": "dijkstra",
+      "pcap": {
+        "command": "tcpdump -i s1-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/emergency_traffic.pcap udp and src host 10.0.0.2 and dst host 10.0.0.1 and dst port 5001",
+        "duration_seconds": 7.319,
+        "exists": true,
+        "filename": "emergency_traffic.pcap",
+        "interface": "s1-eth1",
+        "packet_count": 4460,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/emergency_traffic.pcap",
+        "readable": true,
+        "sample_packets": "18:21:53.162303 IP 10.0.0.2.35275 > 10.0.0.1.5001: UDP, length 1470\n18:21:53.163726 IP 10.0.0.2.35275 > 10.0.0.1.5001: UDP, length 1470\n18:21:53.164997 IP 10.0.0.2.35275 > 10.0.0.1.5001: UDP, length 1470\n18:21:53.166214 IP 10.0.0.2.35275 > 10.0.0.1.5001: UDP, length 1470\n18:21:53.167213 IP 10.0.0.2.35275 > 10.0.0.1.5001: UDP, length 1470",
+        "size_bytes": 6814904,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n4460 packets captured\n4460 packets received by filter\n0 packets dropped by kernel"
+      },
+      "priority_300_set_queue_1_verified": false,
+      "protocol": "UDP",
+      "queue1_delta": {},
+      "src_ip": "10.0.0.2",
+      "status": "PARTIAL"
+    },
+    "hybrid": {
+      "alt_path_pcap": {
+        "command": "tcpdump -i s1-eth5 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s6_hybrid_s1_eth5_alt.pcap host 10.0.0.1 and host 10.0.0.4",
+        "duration_seconds": 47.384,
+        "exists": true,
+        "filename": "s6_hybrid_s1_eth5_alt.pcap",
+        "interface": "s1-eth5",
+        "packet_count": 363,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s6_hybrid_s1_eth5_alt.pcap",
+        "readable": true,
+        "sample_packets": "18:23:48.917825 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 38164, seq 1, length 64\n18:24:11.928674 IP 10.0.0.1.41325 > 10.0.0.4.57828: UDP, length 1470\n18:24:11.935642 IP 10.0.0.1.41325 > 10.0.0.4.57828: UDP, length 1470\n18:24:11.946830 IP 10.0.0.1.41325 > 10.0.0.4.57828: UDP, length 1470\n18:24:11.958108 IP 10.0.0.1.41325 > 10.0.0.4.57828: UDP, length 1470",
+        "size_bytes": 553274,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth5, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n363 packets captured\n363 packets received by filter\n0 packets dropped by kernel"
+      },
+      "mode": "hybrid",
+      "pcap": {
+        "command": "tcpdump -i s1-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/hybrid_routing.pcap host 10.0.0.1 and host 10.0.0.4",
+        "duration_seconds": 48.438,
+        "exists": true,
+        "filename": "hybrid_routing.pcap",
+        "interface": "s1-eth1",
+        "packet_count": 201633,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/hybrid_routing.pcap",
+        "readable": true,
+        "sample_packets": "18:23:48.915340 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 38164, seq 1, length 64\n18:23:48.924752 IP 10.0.0.4 > 10.0.0.1: ICMP echo reply, id 38164, seq 1, length 64\n18:23:49.917034 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 38164, seq 2, length 64\n18:23:53.957684 ARP, Request who-has 10.0.0.4 tell 10.0.0.1, length 28\n18:23:53.966659 ARP, Request who-has 10.0.0.1 tell 10.0.0.4, length 28",
+        "size_bytes": 308076946,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n201633 packets captured\n201634 packets received by filter\n0 packets dropped by kernel"
+      },
+      "phases_summary": {},
+      "probe_status": null,
+      "status": "PARTIAL"
+    },
+    "link_failure_recovery": {
+      "alt_path_pcap": {
+        "command": "tcpdump -i s1-eth5 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s5_failover_s1_eth5_alt.pcap icmp and host 10.0.0.1 and host 10.0.0.4",
+        "duration_seconds": 19.51,
+        "exists": true,
+        "filename": "s5_failover_s1_eth5_alt.pcap",
+        "interface": "s1-eth5",
+        "packet_count": 178,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/logs/scenario_logs/s5_failover_s1_eth5_alt.pcap",
+        "readable": true,
+        "sample_packets": "18:22:03.234440 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 21, length 64\n18:22:03.239510 IP 10.0.0.4 > 10.0.0.1: ICMP echo reply, id 37837, seq 21, length 64\n18:22:03.330059 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 22, length 64\n18:22:03.330082 IP 10.0.0.4 > 10.0.0.1: ICMP echo reply, id 37837, seq 22, length 64\n18:22:03.433717 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 23, length 64",
+        "size_bytes": 20316,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth5, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n178 packets captured\n178 packets received by filter\n0 packets dropped by kernel"
+      },
+      "continuous_ping_summary": {
+        "errors": 0,
+        "line": "177 packets transmitted, 173 received, 2.25989% packet loss, time 18327ms",
+        "loss_percent": 2.25989,
+        "lost": 4,
+        "received": 173,
+        "sent": 177
+      },
+      "down_convergence_seconds": 4.046,
+      "link_restored": true,
+      "mode": "dijkstra",
+      "pcap": {
+        "command": "tcpdump -i s1-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/link_failure_recovery.pcap icmp and host 10.0.0.1 and host 10.0.0.4",
+        "duration_seconds": 20.572,
+        "exists": true,
+        "filename": "link_failure_recovery.pcap",
+        "interface": "s1-eth1",
+        "packet_count": 340,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/link_failure_recovery.pcap",
+        "readable": true,
+        "sample_packets": "18:22:01.150684 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 1, length 64\n18:22:01.151424 IP 10.0.0.4 > 10.0.0.1: ICMP echo reply, id 37837, seq 1, length 64\n18:22:01.251119 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 2, length 64\n18:22:01.251157 IP 10.0.0.4 > 10.0.0.1: ICMP echo reply, id 37837, seq 2, length 64\n18:22:01.353712 IP 10.0.0.1 > 10.0.0.4: ICMP echo request, id 37837, seq 3, length 64",
+        "size_bytes": 38784,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n340 packets captured\n350 packets received by filter\n0 packets dropped by kernel"
+      },
+      "probe_status": "PASS",
+      "restore_convergence_seconds": 4.061,
+      "status": "PASS"
+    },
+    "normal": {
+      "dst_ip": "10.0.0.8",
+      "mode": "dijkstra",
+      "pcap": {
+        "command": "tcpdump -i s2-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/normal_traffic.pcap icmp and host 10.0.0.4 and host 10.0.0.8",
+        "duration_seconds": 6.121,
+        "exists": true,
+        "filename": "normal_traffic.pcap",
+        "interface": "s2-eth1",
+        "packet_count": 20,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/normal_traffic.pcap",
+        "readable": true,
+        "sample_packets": "18:21:45.445279 IP 10.0.0.4 > 10.0.0.8: ICMP echo request, id 37753, seq 1, length 64\n18:21:45.445312 IP 10.0.0.8 > 10.0.0.4: ICMP echo reply, id 37753, seq 1, length 64\n18:21:45.957577 IP 10.0.0.4 > 10.0.0.8: ICMP echo request, id 37753, seq 2, length 64\n18:21:45.957618 IP 10.0.0.8 > 10.0.0.4: ICMP echo reply, id 37753, seq 2, length 64\n18:21:46.469592 IP 10.0.0.4 > 10.0.0.8: ICMP echo request, id 37753, seq 3, length 64",
+        "size_bytes": 2304,
+        "tcpdump_stderr": "tcpdump: listening on s2-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n20 packets captured\n20 packets received by filter\n0 packets dropped by kernel"
+      },
+      "protocol": "ICMP",
+      "src_ip": "10.0.0.4",
+      "status": "PASS"
+    },
+    "qos_disabled": {
+      "mode": "dijkstra",
+      "no_set_queue_or_dscp_in_s1": true,
+      "pcap": {
+        "command": "tcpdump -i s1-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/qos_disabled.pcap udp and dst host 10.0.0.1 and (dst port 5001 or dst port 5204 or dst port 5203)",
+        "duration_seconds": 24.566,
+        "exists": true,
+        "filename": "qos_disabled.pcap",
+        "interface": "s1-eth1",
+        "packet_count": 165264,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/qos_disabled.pcap",
+        "readable": true,
+        "sample_packets": "18:24:56.973878 IP 10.0.0.2.46091 > 10.0.0.1.5001: UDP, length 1470\n18:24:56.974260 IP 10.0.0.2.46091 > 10.0.0.1.5001: UDP, length 1470\n18:24:56.974763 IP 10.0.0.2.46091 > 10.0.0.1.5001: UDP, length 1470\n18:24:56.974801 IP 10.0.0.2.46091 > 10.0.0.1.5001: UDP, length 1470\n18:24:56.975193 IP 10.0.0.2.46091 > 10.0.0.1.5001: UDP, length 1470",
+        "size_bytes": 252523416,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n165264 packets captured\n165264 packets received by filter\n0 packets dropped by kernel"
+      },
+      "qos_enabled": false,
+      "receiver_mbps": {
+        "emergency": 31.0,
+        "public": 31.0,
+        "rescue": 35.1
+      },
+      "status": "PASS"
+    },
+    "qos_enabled": {
+      "checks": null,
+      "mode": "dijkstra",
+      "pcap": {
+        "command": "tcpdump -i s1-eth1 -nn -s 0 -U -w /home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/qos_enabled.pcap udp and dst host 10.0.0.1 and (dst port 5001 or dst port 5204 or dst port 5203)",
+        "duration_seconds": 27.152,
+        "exists": true,
+        "filename": "qos_enabled.pcap",
+        "interface": "s1-eth1",
+        "packet_count": 213637,
+        "path": "/home/mahati/Member2-Independent-Workspace/02_SDN_Implementation/evidence/member2_fresh_20261203T182134Z/qos_enabled.pcap",
+        "readable": true,
+        "sample_packets": "18:22:26.410140 IP 10.0.0.2.36871 > 10.0.0.1.5001: UDP, length 1470\n18:22:26.410414 IP 10.0.0.2.36871 > 10.0.0.1.5001: UDP, length 1470\n18:22:26.410832 IP 10.0.0.2.36871 > 10.0.0.1.5001: UDP, length 1470\n18:22:26.411210 IP 10.0.0.2.36871 > 10.0.0.1.5001: UDP, length 1470\n18:22:26.411311 IP 10.0.0.2.36871 > 10.0.0.1.5001: UDP, length 1470",
+        "size_bytes": 326437360,
+        "tcpdump_stderr": "tcpdump: listening on s1-eth1, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n213637 packets captured\n213637 packets received by filter\n0 packets dropped by kernel"
+      },
+      "probe_status": null,
+      "qos_enabled": true,
+      "queue_counter_deltas": null,
+      "status": "PARTIAL"
+    }
+  },
+  "started_utc": "2026-12-03T18:21:37.729015+00:00",
+  "updated_utc": "2026-12-03T18:25:20.337049+00:00"
+}

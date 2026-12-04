@@ -16,6 +16,6 @@ Classification order is emergency, rescue, services, ordinary hospital, then pub
 
 DSCP is an IP-layer marking. Filter with ip.dsfield.dscp == 46, == 34, or == 0, then confirm endpoints and protocol. Queue IDs are OVS forwarding actions; check controller logs, ovs-ofctl flow dumps, and queue counters separately. DSCP does not prove bandwidth allocation.
 
-The inspected controller appears to keep DSCP marking enabled when SDN_QOS_ENABLED=0; queue actions are disabled separately. Member 2 must clarify before a QoS-off comparison. No VLAN tagging was found in the inspected topology; use vlan only if Member 2 confirms tagging.
+In the current `member2-final-implementation` branch, `_forward_actions` passes `self.qos_enabled` to both `mark_dscp` and `queue_enabled`, so the inspected code disables both DSCP marking and queue actions when `SDN_QOS_ENABLED=0`. The latest handoff does not establish a full enabled-versus-disabled live comparison; verify observed packet markings and OVS state during a coordinated test. The inspected topology/handoff does not report VLAN tagging; use `vlan` only if the live design and packet confirm it.
 
 Record scenario, capture filename/interface, time, source/destination IP, protocol, ports, DSCP if present, VLAN presence/ID if applicable, and related controller/OVS evidence. Write “not observed” rather than inferring a field.

@@ -20,8 +20,8 @@ The repository includes an API-based pairwise recovery probe that temporarily di
 
 ## Interpretation
 
-Correlate PCAP timestamps with link-down/up timestamps, pings, and controller events. A capture may miss packets that reroute. Captures alone cannot prove end-to-end loss or successful failover. The handoff carries earlier loss failures and says the updated pairwise probe has not run live.
+Correlate PCAP timestamps with link-down/up timestamps, pings, and controller events. A capture may miss packets that reroute. Captures alone cannot prove end-to-end loss or successful failover. Member 2's latest Dec. 2 probe reported zero loss for 56 directed host pairs after convergence; the Dec. 3 handover supplies a separate continuous-ping test that recorded 4 losses out of 177 packets (2.26%). The analyzed PCAP places those losses at ICMP sequences 109–112 shortly after the link-restore request. It does not localize the drop to a particular switch/link; see [Failover Analysis](../08_Captures/Project/Link_Failure_Recovery/Handover_20261203/analysis/Failover_Analysis.md).
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — disruptive; requires Member 2's coordination. No link was changed and no capture was run.
+Member 1 analyzed the handover failover PCAP and copied the three supplied screenshots covering sequence 109, sequence 113, and requests 109–112. The packet evidence shows successful replies after the initial down request, four unanswered requests during restoration/reconvergence, and replies resuming at sequence 113. No new failure test was run by Member 1. Do not infer a precise network drop location from this endpoint-adjacent capture.

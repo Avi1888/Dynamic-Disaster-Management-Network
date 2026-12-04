@@ -3,7 +3,7 @@
 ## Preparation now
 
 - REQUIRED — CAN START NOW: prepare fields for offered traffic, capture point, route logs, and Member 3 measurement reference.
-- WAIT FOR MEMBER 2: confirm congestion mode, fresh utilization readiness, and active route/interface.
+- HANDOVER AVAILABLE: the dedicated validation records measured S2 utilization and before/after route-probe flow outputs; see the analysis for capture scope and timestamps.
 
 ## Repository-provided example
 
@@ -28,4 +28,4 @@ Wireshark can show packet timing and which captured interface saw a packet. It c
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — requires Member 2's confirmed mode and active route; performance conclusions require Member 3. No congestion capture was run.
+The supplied [main capture and analysis](../08_Captures/Project/Congestion/Handover_20261203/analysis/Congestion_Rerouting_Analysis.md) show only route probes to Srv2. Separate load and OVS evidence records 86.35 Mbit/s on S2 port 4 and a new probe selecting port 3 after the load sample. The before/after probes are different five-tuples; no existing-flow migration is claimed. The main PCAP does not contain the high-rate Srv1 load stream or locate its reported datagram loss.

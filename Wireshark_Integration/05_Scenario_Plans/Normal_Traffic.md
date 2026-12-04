@@ -27,4 +27,4 @@ Save a filtered packet-list screenshot and a packet-details screenshot. Record t
 
 ## Status
 
-PREPARE NOW, EXECUTE LATER — requires Member 2's running topology and capture-point confirmation. No normal capture was created during preparation.
+The supplied `normal_traffic.pcap` is analyzed in [Normal Traffic Analysis](../08_Captures/Project/Normal_Traffic/Handover_20261203/analysis/Normal_Traffic_Analysis.md). It contains 10 H2↔Srv2 ICMP request/reply pairs. This brief baseline does not prove the internal path or loaded performance. Manual screenshot status is recorded in the [checklist](../07_Screenshots/Screenshot_Checklist.md).

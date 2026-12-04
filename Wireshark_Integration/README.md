@@ -4,7 +4,7 @@ This package contains independent Wireshark preparation material for the Dynamic
 
 ## Repository context
 
-The initial audit used the remote GitHub branch `sdn-implementation` at commit `938acdebbe3a2778e22d7f6428edf0370da8df85`. The package was prepared in a separate local workspace without a project checkout. It has since been integrated into the project repository under `Wireshark_Integration/` on the Member 1 `packet-tracer` branch. It includes one official Wireshark practice PCAP and a TShark-derived CSV. It contains no project PCAPs, project screenshots, logs, or experimental measurements.
+The Member 1 package is on the `packet-tracer` branch. Member 2's closeout commit is `5c7f066b8e7c04f89e90ff43c5da80585f21e665` on `member2-final-implementation`. The separate handover ZIP supplies genuine scenario PCAPs and the topology diagram outside GitHub; the branch itself has no tracked project PCAPs, and the branches have not been integrated. This package keeps the official Wireshark practice PCAP clearly separate from project evidence.
 
 ## Contents
 
@@ -12,11 +12,11 @@ The initial audit used the remote GitHub branch `sdn-implementation` at commit `
 - 01_Setup/Environment_Inspection.md: live Windows diagnostics, sample-capture analysis, and the blocked loopback-capture attempt.
 - 02_Filter_Reference: project-specific Wireshark display filters.
 - 03_Traffic_Identification: current endpoint and class rules with verification limits.
-- 04_Capture_Procedures: interface discovery, tcpdump, file opening, and naming.
-- 05_Scenario_Plans: preparation for normal, emergency, congestion, hybrid, failure/recovery, and QoS comparisons.
+- 04_Capture_Procedures: WSL readiness, tcpdump capture, PCAP transfer/analysis, and scenario command reference.
+- 05_Scenario_Plans: normal, emergency, ECMP, congestion, hybrid, failure/recovery, and QoS comparisons.
 - 06_Observation_Templates: blank scenario templates and the actual practice packet CSV.
-- 07_Screenshots: screenshot folders and a checklist. Practice screenshots were not created because Windows Computer Use denied opening Wireshark.
-- 08_Captures: one genuine official practice capture; scenario folders remain empty.
+- 07_Screenshots: practice and project screenshot guides plus checklist. Ten user-supplied project screenshots are included; the two additional ECMP branch screenshots were omitted per user direction.
+- 08_Captures: the official practice capture and the supplied project handover PCAPs, analysis notes, CSV exports, metadata, and evidence summary.
 - 09_Report: report outline with placeholders for future evidence.
 
 ## Status labels
@@ -25,12 +25,17 @@ The initial audit used the remote GitHub branch `sdn-implementation` at commit `
 - PREPARE NOW, EXECUTE LATER: procedure is ready but depends on the actual Mininet session.
 - WAIT FOR MEMBER 2: requires implementation details, live state, or coordinated execution.
 
-## Known items to resolve with Member 2
+## Current handoff checkpoint (2026-12-04)
 
-1. The controller code appears to keep DSCP marking enabled when SDN_QOS_ENABLED=0, although the handoff says queue and DSCP actions are both disabled.
-2. scripts/run_topology.sh does not forward SDN_STP_STARTUP_WAIT through sudo.
-3. Confirm whether VLAN tagging is used. It was not found in the inspected SDN topology.
+- Member 2's latest handoff reports automated regression tests passing (201 tests) and saved live evidence for congestion rerouting, hybrid hysteresis, emergency priority, QoS under a tested load, and link recovery. Those tests support controller/performance claims, while the separately supplied PCAPs provide packet-level evidence.
+- The supplied handover manifest marks ECMP, congestion, emergency, QoS enabled/disabled, failover transient loss, and clean startup `PASS`. Member 1 audited all eight supplied scenario PCAPs, SHA-256 hashes, TShark frame counts, CSV row counts, and supporting analysis.
+- The current Member 2 controller gates DSCP marking and queue actions on `SDN_QOS_ENABLED`; the old QoS discrepancy note was stale and has been corrected in the traffic guide. A full QoS enabled/disabled comparison is still not established by the handoff.
+- This Windows environment still has no WSL distribution, so no new live captures were made. The separate handover ZIP enabled offline analysis of all supplied scenario PCAPs. Hybrid path/trigger evidence remains incomplete because the alternate-link PCAP and phase summary are missing. QoS packet markings and separate queue evidence are documented, but the enabled/disabled loss comparison is not controlled.
+
+## Member 1 handover and screenshot update (2026-12-04)
+
+The supplied handover PCAPs match their manifest hashes and sizes. TShark CSV exports match each main capture's frame count; ECMP and congestion branch exports were also checked. See [Member 1 Results Summary](08_Captures/Project/Member1_Results_Summary.md) for scenario findings and evidence limitations. The failover PCAP shows unanswered sequences 109–112 during restoration/reconvergence; replies resume at sequence 113. It does not show zero packet loss or localize the drop inside the fabric.
 
 **Practice using a trusted sample capture – not actual SDN project evidence.** The capture is `08_Captures/Practice/wireshark_sample_ipv4frags.pcap`; its source, packet summary, filter results, and limitations are recorded in `08_Captures/Practice/Practice_Capture_Notes.md`. The exported packet rows are in `06_Observation_Templates/Practice_Packet_Analysis.csv`.
 
-No project experiments were run while preparing this package. No screenshots were fabricated; actual project evidence remains pending Member 2's Mininet/Ryu environment and coordination.
+Ten genuine Wireshark screenshots supplied by Member 1 have been copied without editing into the scenario folders under `07_Screenshots/Project/`. The 03 ECMP image is from the multi-interface `any` capture and does not by itself prove path diversity. Per Member 1's latest direction, the two additional branch-specific screenshots are omitted. See [Project Screenshot Guide](07_Screenshots/Project_Screenshot_Guide.md) for the exact filters, frames, filenames, and omissions. No screenshots were generated by Codex. Do not treat controller logs, flow dumps, probe JSON, or the practice PCAP as substitutes for project packet-capture evidence.

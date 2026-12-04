@@ -14,7 +14,7 @@ Terminal 2, topology (requires sudo):
     conda activate sdn-ryu
     bash scripts/run_topology.sh
 
-These are repository-provided commands, not commands to run from this empty local workspace. Do not start another controller/topology if the team already has a live session. Wait for the Mininet prompt and controller readiness.
+These are repository-provided commands from Member 2's current implementation. Run them only in its Linux checkout and only if Member 2 confirms that no matching controller/topology is already running. Wait for the Mininet prompt and controller discovery/readiness. The current Windows computer has no WSL installation, so this guide is not executable here.
 
 ## Discover interfaces
 
